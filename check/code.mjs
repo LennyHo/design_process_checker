@@ -1,11 +1,12 @@
-// node check/code.mjs live|vue [states]   states: only the launch card's other states, the rest stays as saved.
+// node check/code.mjs live|vue [states|html]   states: only the launch card's other states, the rest stays as saved. html: only check/html-live.json.
 // For every value on the Spec check pages: the style exactly as it is written in the code, and how it becomes that value.
 // The style is copied from Chrome, letter by letter. Only the explanation is made here. Writes check/code-live.json and check/code-vue.json.
+// Also each part's own HTML, exactly as Chrome has it: check/html-live.json. Without what is inside it, unless that is only text.
 import { spawn } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { cardParts, launchParts, launchStates, stateParts, stateReady } from './parts.mjs';
+import { cardParts, launchStates, stateParts, stateReady } from './parts.mjs';
 import { simple } from './simple-list.mjs';
 const which = process.argv[2] === 'live' ? 'live' : 'vue', port = which === 'live' ? 9345 : 9346;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -77,7 +78,10 @@ try {
   const visit = (story) => send('Page.navigate', { url: which === 'live' ? 'https://rea-insight.com/' : `http://127.0.0.1:6007/iframe.html?viewMode=story&id=${story}&globals=theme:rea;device:phone` });
   const until = async (test) => { for (let i = 0; i < 60; i++) { await wait(250); if (await run(`!!(${test})`).catch(() => false)) return; if (which === 'live') await run('scrollBy(0, 300)'); } throw new Error(`Not found: ${test.slice(0, 80)}`); };
   const nodeOf = async (key) => (await send('DOM.requestNode', { objectId: (await send('Runtime.evaluate', { expression: `window.__code[${JSON.stringify(key)}]` })).result.objectId })).nodeId;
+  const htmlOnly = process.argv[3] === 'html', html = {};
+  const keep = async (name, look, key) => { (html[name] ??= {})[look] = await run(`(() => { const e = window.__code[${JSON.stringify(key)}]; return e.children.length ? e.outerHTML.slice(0, -(e.innerHTML.length + e.tagName.length + 3)) : e.outerHTML; })()`); };
   const read = async (key, specs) => {
+    if (htmlOnly) return {};
     const nodeId = await nodeOf(key), m = await send('CSS.getMatchedStylesForNode', { nodeId }), out = {};
     const levels = [[...(m.matchedCSSRules ?? []).map((x) => x.rule), ...(m.inlineStyle ? [{ style: m.inlineStyle, selectorList: { text: 'style' } }] : [])], ...(m.inherited ?? []).map((i) => (i.matchedCSSRules ?? []).map((x) => x.rule))];
     const written = (names, deep) => { for (const rules of deep ? levels : levels.slice(0, 1)) for (const wantImportant of [true, false]) for (const rule of [...rules].reverse()) {
@@ -109,7 +113,7 @@ try {
       if (which === 'vue') await visit(c.story);
       const find = which === 'live' ? c.live : `document.querySelector('#storybook-root ${c.selector}')`; await until(find); await wait(500);
       await run(`window.__code = { it: ${find} }; 1`); await send('DOM.getDocument', { depth: 0 });
-      for (const look of Object.keys(measured[name])) { if (look !== 'Normal') await hoverOn('it', true); result[name][look] = await read('it', Object.keys(measured[name][look]).map((s) => [s, s])); }
+      for (const look of Object.keys(measured[name])) { if (look !== 'Normal') await hoverOn('it', true); await keep(name, look, 'it'); result[name][look] = await read('it', Object.keys(measured[name][look]).map((s) => [s, s])); }
       await hoverOn('it', false); continue;
     }
     for (const v of [...c.views].reverse()) {
@@ -119,6 +123,7 @@ try {
         const [part, hover] = look.split(', under the pointer').length > 1 ? [look.split(', under')[0], true] : [look, false];
         if (!(await run(`!!window.__code[${JSON.stringify(part)}]`))) continue;
         if (hover) await hoverOn('root', true);
+        await keep(name, look, part); if (look === 'Card') await keep(name, 'Around the text', 'inner');
         const specs = Object.keys(measured[name][look]), inner = specs.filter((s) => s.startsWith('Inner'));
         result[name][look] = { ...(await read(part, specs.filter((s) => !inner.includes(s)).map((s) => [s, s]))), ...(inner.length && (await read('inner', inner.map((s) => [s, s])))) };
         if (hover) await hoverOn('root', false);
@@ -126,7 +131,7 @@ try {
     }
   }
   const rows = json('check/spec-check.json'), saved = json(`check/states-${which}.json`);
-  const cards = [{ name: 'LaunchCard', story: 'launchcard--default', ready: `[...document.querySelectorAll('p')].some((e) => e.textContent.trim() === 'Lucerne Grand') && document.body.textContent.includes('131 units available')`, parts: launchParts.trim(), specs: Object.fromEntries([...new Set(rows.map((r) => r.part))].map((p) => [p, rows.filter((r) => r.part === p).map((r) => r.spec)])) },
+  const cards = [{ name: 'LaunchCard', story: 'launchcard--default', ready: stateReady('Lucerne Grand'), parts: stateParts('Lucerne Grand'), specs: Object.fromEntries([...new Set(rows.map((r) => r.part))].map((p) => [p, rows.filter((r) => r.part === p).map((r) => r.spec)])) },
     ...launchStates.map((s) => ({ ...s, ready: stateReady(s.title), parts: stateParts(s.title), specs: Object.fromEntries(Object.entries(saved[s.name]).map(([p, v]) => [p, Object.keys(v)])) }))].slice(statesOnly ? 1 : 0);
   for (const c of cards) {
   if (which === 'vue') await visit(c.story);
@@ -135,10 +140,13 @@ try {
   result[c.name] = {};
   for (const part of Object.keys(c.specs)) {
     if (!(await run(`!!window.__code[${JSON.stringify(part)}]`))) { console.log(`${c.name}: ${part} not found`); continue; }
+    await keep(c.name, part, part); if (part === 'card') await keep(c.name, 'inner', 'inner');
     const specs = c.specs[part].filter((s) => short[s]), inner = specs.includes('innerPadding');
     result[c.name][part] = { ...(await read(part, specs.filter((s) => s !== 'innerPadding').map((s) => [s, short[s]]))), ...(inner && (await read('inner', [['innerPadding', 'Padding']]))) };
   }
   }
+  if (which === 'live' && !statesOnly) writeFileSync('check/html-live.json', JSON.stringify(html, null, 1) + '\n');
+  if (htmlOnly) { console.log(`${which}: HTML of ${Object.values(html).flatMap(Object.keys).length} parts`); chrome.kill(); process.exit(0); }
   writeFileSync(`check/code-${which}.json`, JSON.stringify(result, null, 1) + '\n');
   const all = Object.values(result).flatMap((l) => Object.values(l)).flatMap((s) => Object.values(s));
   console.log(`${which}: ${all.length} values, ${all.filter((x) => x.code.length).length} written in the code, ${all.filter((x) => x.code.length && !x.why).length} without an explanation. ${proved - wrong.length} of ${proved} end at Chrome's own value`); for (const w of wrong) console.log('  ' + w);

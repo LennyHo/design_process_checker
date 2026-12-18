@@ -3,7 +3,7 @@
 .ok, .off, .none { display: inline-block; padding: 0 var(--space-6); border-radius: var(--radius-pill); white-space: nowrap; font: var(--typography-caption-strong-font-weight) var(--typography-caption-strong-font-size) / var(--space-20) var(--typography-caption-strong-font-family); }
 .ok { background: var(--color-feedback-positive-subtle); color: var(--color-feedback-positive); }
 .none { background: var(--color-surface-muted); color: var(--color-text-secondary); }
-.off { background: var(--color-feedback-warning-subtle); color: var(--color-feedback-warning); }
+.off { background: var(--color-feedback-negative-subtle); color: var(--color-feedback-negative); }
 .looks { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12); padding: var(--space-16) 0 var(--space-24); }
 .picture { display: block; max-width: 100%; height: auto; margin: var(--space-16) 0; border: var(--border-width-default) solid var(--color-border-default); border-radius: var(--radius-sm); }
 .code { margin: var(--space-16) 0; padding: var(--space-12); background: var(--color-surface-muted); border-radius: var(--radius-sm); overflow-wrap: anywhere; font-family: ui-monospace, Consolas, monospace; font-size: var(--typography-caption-font-size); }
@@ -11,6 +11,11 @@
 .written code { display: block; width: fit-content; overflow-wrap: anywhere; }
 .written span { display: block; margin: var(--space-4) 0; color: var(--color-text-secondary); font-size: var(--typography-caption-font-size); line-height: var(--typography-caption-line-height); overflow-wrap: anywhere; }
 .values { min-width: 900px; }
+/* The live site's code, closed until someone opens it. */
+.live { margin: var(--space-12) 0; font-size: var(--typography-caption-font-size); }
+.live summary { width: fit-content; cursor: pointer; font-weight: 600; }
+.live p, .live span { display: block; margin: var(--space-8) 0 var(--space-4); color: var(--color-text-secondary); font-size: inherit; }
+.live code { display: block; max-height: 240px; padding: var(--space-12); overflow-y: auto; background: var(--color-surface-muted); border-radius: var(--radius-sm); overflow-wrap: anywhere; white-space: pre-wrap; }
 /* Lines from a file, with their line numbers, as in VS Code. */
 .file { margin: var(--space-16) 0; border: var(--border-width-default) solid var(--color-border-default); border-radius: var(--radius-sm); overflow: hidden; }
 .file header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-8); padding: var(--space-8) var(--space-12); background: var(--color-surface-muted); font-size: var(--typography-caption-font-size); overflow-wrap: anywhere; }
@@ -32,10 +37,15 @@ a.button:hover { background: #F2F4F7; border-color: #475467; }
 .states a { margin-top: var(--space-12); }
 /* On a narrow window only the table scrolls sideways, not the page. */
 .scroll { overflow-x: auto; }
-/* One part, photographed on each side. Small, so the three fit next to each other: click to open full size. */
-.parts { min-width: 720px; table-layout: fixed; }
-.parts th { width: 33%; }
+/* One part, photographed on each side. Small, so they fit next to each other: click to open full size. */
+.parts { min-width: 960px; table-layout: fixed; }
+.parts th { width: 26%; }
+.parts th:first-child { width: 22%; }
+/* The box over the live picture. The white line keeps it clear of red parts, and the rest of the card is faded. */
+.where { position: relative; max-width: 200px; overflow: hidden; margin-bottom: var(--space-8); }
+.parts .where img { display: block; max-width: none; margin: 0; border: 0; border-radius: 0; }
+.mark { position: absolute; outline: 2px solid #E4002B; outline-offset: 2px; box-shadow: 0 0 0 2px #fff, 0 0 0 999px rgb(255 255 255 / 55%); pointer-events: none; }
 .parts img { width: 100%; max-width: 200px; margin: 0 0 var(--space-8); }
 .side { display: flex; gap: var(--space-12); }
 .side > div { flex: 0 1 180px; min-width: 0; }
-.side span { display: block; margin-bottom: var(--space-4); font-size: var(--typography-caption-font-size); }
+.side span, .parts td span { display: block; margin-bottom: var(--space-4); font-size: var(--typography-caption-font-size); }

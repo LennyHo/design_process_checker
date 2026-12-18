@@ -3,6 +3,7 @@
  "vueOn": "2026-12-19",
  "figmaOn": "2026-12-18",
  "statesOn": "2026-12-19",
+ "htmlOn": "2026-12-19",
  "figmaStatesOn": "2026-12-19",
  "components": [
   {
@@ -193,6 +194,10 @@
         "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"relative flex flex-col w-full h-full overflow-hidden border rounded-lg shrink-0 group border border-gray-300 button hover:shadow-md bg-white\">",
+      "<div class=\"p-8px flex-grow\">"
      ]
     },
     {
@@ -279,6 +284,9 @@
         "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
        }
       }
+     ],
+     "html": [
+      "<img src=\"https://rea-asset.s3.ap-southeast-1.amazonaws.com/project/02abcd9d-d661-405d-bb68-f121ffd0c632.jpeg\" alt=\"main\" class=\"w-full h-full bg-white object-cover\" loading=\"lazy\" decoding=\"async\">"
      ]
     },
     {
@@ -347,6 +355,9 @@
         "why": "50% means 50% visible, so the map or photo shows through"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-wrap gap-4px flex-grow opacity-50 shrink-0 w-120px group-hover:opacity-100\">"
      ]
     },
     {
@@ -560,6 +571,9 @@
         "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 bg-orange-500 dark:bg-orange-400 text-white dark:text-gray-900\"><!---->New<!----></span>"
      ]
     },
     {
@@ -794,6 +808,9 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Leasehold 99 Years<!----></span>"
      ]
     },
     {
@@ -982,6 +999,9 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Est. 2029<!----></span>"
      ]
     },
     {
@@ -1128,6 +1148,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 line-clamp-1 typo-sm-semibold\">Lucerne Grand</p>"
      ]
     },
     {
@@ -1274,6 +1297,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-500 typo-xs-regular line-clamp-2\">Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong</p>"
      ]
     },
     {
@@ -1420,6 +1446,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"flex items-center text-gray-500 typo-xs-regular gap-4px\">"
      ]
     },
     {
@@ -1461,6 +1490,9 @@
        "figmaLive": true,
        "vueFigma": true
       }
+     ],
+     "html": [
+      "<div class=\"relative inline-flex rounded-sm focus-visible:outline-0 focus-visible:ring-2 focus-visible:ring-primary-500\" data-tooltip=\"\">"
      ]
     },
     {
@@ -1607,6 +1639,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">"
      ]
     },
     {
@@ -1832,6 +1867,9 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[3px] gap-px pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#D92D20;\">"
      ]
     },
     {
@@ -2055,6 +2093,9 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[5px] pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#475467;\">0%</span>"
      ]
     },
     {
@@ -2165,6 +2206,9 @@
         "why": "0 means none"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-row flex-nowrap flex-shrink overflow-hidden bg-gray-200 dark:bg-gray-700 rounded-full h-2\">"
      ]
     },
     {
@@ -2245,6 +2289,9 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<meter min=\"0\" max=\"570\" class=\"appearance-none block w-full bg-none overflow-y-hidden bg-red-500 dark:bg-red-400 rounded-full rounded-s-full rounded-e-none text-red-500 dark:text-red-400 h-2 [&amp;::-webkit-meter-inner-element]:relative [&amp;::-webkit-meter-inner-element]:border-none [&amp;::-webkit-meter-inner-element]:bg-none [&amp;::-webkit-meter-inner-element]:bg-transparent [&amp;::-webkit-meter-inner-element]:h-full [&amp;::-webkit-meter-inner-element]:flex [&amp;::-webkit-meter-inner-element]:items-center [&amp;::-webkit-meter-bar]:border-none [&amp;::-webkit-meter-bar]:bg-none [&amp;::-webkit-meter-bar]:bg-transparent [&amp;::-webkit-meter-bar]:h-full [&amp;::-webkit-meter-optimum-value]:border-none [&amp;::-webkit-meter-optimum-value]:bg-none [&amp;::-webkit-meter-optimum-value]:bg-red-600 bg-red-600 [&amp;::-moz-meter-bar]:border-none [&amp;::-moz-meter-bar]:bg-none [&amp;::-moz-meter-bar]:bg-red-600 bg-red-600 [&amp;::-webkit-meter-optimum-value]:transition-all [&amp;::-moz-meter-bar]:transition-all [&amp;::-webkit-meter-optimum-value]:rounded-full [&amp;::-moz-meter-bar]:rounded-full [&amp;::-webkit-meter-optimum-value]:h-2 [&amp;::-moz-meter-bar]:h-2\" value=\"440\"></meter>"
      ]
     },
     {
@@ -2319,6 +2366,9 @@
         "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
        }
       }
+     ],
+     "html": [
+      "<meter min=\"0\" max=\"570\" class=\"appearance-none block w-full bg-none overflow-y-hidden bg-green-500 dark:bg-green-400 rounded-full rounded-e-full rounded-s-none text-green-500 dark:text-green-400 h-2 [&amp;::-webkit-meter-inner-element]:relative [&amp;::-webkit-meter-inner-element]:border-none [&amp;::-webkit-meter-inner-element]:bg-none [&amp;::-webkit-meter-inner-element]:bg-transparent [&amp;::-webkit-meter-inner-element]:h-full [&amp;::-webkit-meter-inner-element]:flex [&amp;::-webkit-meter-inner-element]:items-center [&amp;::-webkit-meter-bar]:border-none [&amp;::-webkit-meter-bar]:bg-none [&amp;::-webkit-meter-bar]:bg-transparent [&amp;::-webkit-meter-bar]:h-full [&amp;::-webkit-meter-optimum-value]:border-none [&amp;::-webkit-meter-optimum-value]:bg-none [&amp;::-webkit-meter-optimum-value]:bg-green-600 bg-green-600 [&amp;::-moz-meter-bar]:border-none [&amp;::-moz-meter-bar]:bg-none [&amp;::-moz-meter-bar]:bg-green-600 bg-green-600 [&amp;::-webkit-meter-optimum-value]:transition-all [&amp;::-moz-meter-bar]:transition-all [&amp;::-webkit-meter-optimum-value]:rounded-full [&amp;::-moz-meter-bar]:rounded-full [&amp;::-webkit-meter-optimum-value]:h-2 [&amp;::-moz-meter-bar]:h-2\" value=\"130\"></meter>"
      ]
     },
     {
@@ -2465,6 +2515,9 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"text-left text-red-600 typo-xs-semibold\">"
      ]
     },
     {
@@ -2611,6 +2664,9 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"typo-xxs-semibold\"> (440 units sold) </span>"
      ]
     },
     {
@@ -2759,6 +2815,9 @@
         "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-right text-green-600 typo-xxs-semibold\">130 units available</p>"
      ]
     },
     {
@@ -2905,6 +2964,9 @@
         "why": "Already in pixels"
        }
       }
+     ],
+     "html": [
+      "<div class=\"grid grid-cols-2 border border-gray-300 rounded-md gap-x-16px gap-y-4px p-8px bg-gray-50 mt-8px\">"
      ]
     },
     {
@@ -3051,6 +3113,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">13</p>"
      ]
     }
    ],
@@ -3162,7 +3227,6 @@
    "looks": [
     {
      "name": "Card",
-     "layer": "405:1435",
      "rows": [
       {
        "spec": "From left",
@@ -3345,11 +3409,14 @@
         "why": "0 means none"
        }
       }
+     ],
+     "html": [
+      "<div class=\"relative flex flex-col w-full h-full overflow-hidden border rounded-lg shrink-0 group border border-gray-300 button hover:shadow-md bg-white\">",
+      "<div class=\"p-8px flex-grow\">"
      ]
     },
     {
      "name": "Photo",
-     "layer": "I405:1435;358:1390",
      "rows": [
       {
        "spec": "From left",
@@ -3432,11 +3499,13 @@
         "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
        }
       }
+     ],
+     "html": [
+      "<img src=\"https://rea-asset.s3.ap-southeast-1.amazonaws.com/project/00b6fd09-31fe-494a-bc46-a8f99629e333.jpeg\" alt=\"V02_Overall View 06\" class=\"w-full h-full bg-white object-cover\" loading=\"lazy\" decoding=\"async\">"
      ]
     },
     {
      "name": "Tags row",
-     "layer": "I405:1435;358:1391",
      "rows": [
       {
        "spec": "From left",
@@ -3501,11 +3570,13 @@
         "why": "50% means 50% visible, so the map or photo shows through"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-wrap gap-4px flex-grow opacity-50 shrink-0 w-120px group-hover:opacity-100\">"
      ]
     },
     {
      "name": "New tag",
-     "layer": "I405:1435;358:1392",
      "rows": [
       {
        "spec": "From left",
@@ -3715,11 +3786,13 @@
         "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 bg-orange-500 dark:bg-orange-400 text-white dark:text-gray-900\"><!---->New<!----></span>"
      ]
     },
     {
      "name": "Tenure tag",
-     "layer": "I405:1435;358:1394",
      "rows": [
       {
        "spec": "From left",
@@ -3950,11 +4023,13 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Leasehold 99 Years<!----></span>"
      ]
     },
     {
      "name": "Completion tag",
-     "layer": "I405:1435;358:1400",
      "rows": [
       {
        "spec": "From left",
@@ -4140,11 +4215,13 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Est. 2030<!----></span>"
      ]
     },
     {
      "name": "Project name",
-     "layer": "I405:1435;358:1404",
      "rows": [
       {
        "spec": "From left",
@@ -4287,11 +4364,13 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 line-clamp-1 typo-sm-semibold\">Amberwood At Holland</p>"
      ]
     },
     {
      "name": "Address",
-     "layer": "I405:1435;358:1405",
      "rows": [
       {
        "spec": "From left",
@@ -4434,11 +4513,13 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-500 typo-xs-regular line-clamp-2\">Amberwood At Holland, 30 Holland Link • D10 • Bukit Timah • Holland Road</p>"
      ]
     },
     {
      "name": "Sale RealValue label",
-     "layer": "I405:1435;358:1408",
      "rows": [
       {
        "spec": "From left",
@@ -4581,11 +4662,13 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"flex items-center text-gray-500 typo-xs-regular gap-4px\">"
      ]
     },
     {
      "name": "Help icon",
-     "layer": "I405:1435;358:1410",
      "rows": [
       {
        "spec": "From left",
@@ -4623,11 +4706,13 @@
        "figmaLive": true,
        "vueFigma": true
       }
+     ],
+     "html": [
+      "<div class=\"relative inline-flex rounded-sm focus-visible:outline-0 focus-visible:ring-2 focus-visible:ring-primary-500\" data-tooltip=\"\">"
      ]
     },
     {
      "name": "Sale price",
-     "layer": "I405:1435;358:1412",
      "rows": [
       {
        "spec": "From left",
@@ -4770,11 +4855,13 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">"
      ]
     },
     {
      "name": "Green change badge",
-     "layer": "I405:1435;358:1415",
      "rows": [
       {
        "spec": "From left",
@@ -4996,11 +5083,13 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[3px] gap-px pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#039855;\">"
      ]
     },
     {
      "name": "Grey change badge",
-     "layer": "I405:1435;358:1427",
      "rows": [
       {
        "spec": "From left",
@@ -5220,11 +5309,13 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[5px] pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#475467;\">0%</span>"
      ]
     },
     {
      "name": "Sales bar",
-     "layer": "I405:1435;405:1426",
      "rows": [
       {
        "spec": "From left",
@@ -5331,11 +5422,13 @@
         "why": "0 means none"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-row flex-nowrap flex-shrink overflow-hidden bg-gray-200 dark:bg-gray-700 rounded-full h-2\">"
      ]
     },
     {
      "name": "Sold share",
-     "layer": "I405:1435;405:1426;405:1410",
      "rows": [
       {
        "spec": "From left",
@@ -5412,11 +5505,13 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<meter min=\"0\" max=\"212\" class=\"appearance-none block w-full bg-none overflow-y-hidden bg-red-500 dark:bg-red-400 rounded-full rounded-s-full rounded-e-none text-red-500 dark:text-red-400 h-2 [&amp;::-webkit-meter-inner-element]:relative [&amp;::-webkit-meter-inner-element]:border-none [&amp;::-webkit-meter-inner-element]:bg-none [&amp;::-webkit-meter-inner-element]:bg-transparent [&amp;::-webkit-meter-inner-element]:h-full [&amp;::-webkit-meter-inner-element]:flex [&amp;::-webkit-meter-inner-element]:items-center [&amp;::-webkit-meter-bar]:border-none [&amp;::-webkit-meter-bar]:bg-none [&amp;::-webkit-meter-bar]:bg-transparent [&amp;::-webkit-meter-bar]:h-full [&amp;::-webkit-meter-optimum-value]:border-none [&amp;::-webkit-meter-optimum-value]:bg-none [&amp;::-webkit-meter-optimum-value]:bg-red-600 bg-red-600 [&amp;::-moz-meter-bar]:border-none [&amp;::-moz-meter-bar]:bg-none [&amp;::-moz-meter-bar]:bg-red-600 bg-red-600 [&amp;::-webkit-meter-optimum-value]:transition-all [&amp;::-moz-meter-bar]:transition-all [&amp;::-webkit-meter-optimum-value]:rounded-full [&amp;::-moz-meter-bar]:rounded-full [&amp;::-webkit-meter-optimum-value]:h-2 [&amp;::-moz-meter-bar]:h-2\" value=\"37\"></meter>"
      ]
     },
     {
      "name": "Available share",
-     "layer": "I405:1435;405:1426;405:1411",
      "rows": [
       {
        "spec": "From left",
@@ -5487,11 +5582,13 @@
         "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
        }
       }
+     ],
+     "html": [
+      "<meter min=\"0\" max=\"212\" class=\"appearance-none block w-full bg-none overflow-y-hidden bg-green-500 dark:bg-green-400 rounded-full rounded-e-full rounded-s-none text-green-500 dark:text-green-400 h-2 [&amp;::-webkit-meter-inner-element]:relative [&amp;::-webkit-meter-inner-element]:border-none [&amp;::-webkit-meter-inner-element]:bg-none [&amp;::-webkit-meter-inner-element]:bg-transparent [&amp;::-webkit-meter-inner-element]:h-full [&amp;::-webkit-meter-inner-element]:flex [&amp;::-webkit-meter-inner-element]:items-center [&amp;::-webkit-meter-bar]:border-none [&amp;::-webkit-meter-bar]:bg-none [&amp;::-webkit-meter-bar]:bg-transparent [&amp;::-webkit-meter-bar]:h-full [&amp;::-webkit-meter-optimum-value]:border-none [&amp;::-webkit-meter-optimum-value]:bg-none [&amp;::-webkit-meter-optimum-value]:bg-green-600 bg-green-600 [&amp;::-moz-meter-bar]:border-none [&amp;::-moz-meter-bar]:bg-none [&amp;::-moz-meter-bar]:bg-green-600 bg-green-600 [&amp;::-webkit-meter-optimum-value]:transition-all [&amp;::-moz-meter-bar]:transition-all [&amp;::-webkit-meter-optimum-value]:rounded-full [&amp;::-moz-meter-bar]:rounded-full [&amp;::-webkit-meter-optimum-value]:h-2 [&amp;::-moz-meter-bar]:h-2\" value=\"175\"></meter>"
      ]
     },
     {
      "name": "Sold text",
-     "layer": "I405:1435;358:1434",
      "rows": [
       {
        "spec": "From left",
@@ -5634,11 +5731,13 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"text-left text-red-600 typo-xs-semibold\">"
      ]
     },
     {
      "name": "Units sold text",
-     "layer": "I405:1435;358:1436",
      "rows": [
       {
        "spec": "From left",
@@ -5781,11 +5880,13 @@
         "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"typo-xxs-semibold\"> (37 units sold) </span>"
      ]
     },
     {
      "name": "Units available text",
-     "layer": "I405:1435;358:1437",
      "rows": [
       {
        "spec": "From left",
@@ -5930,11 +6031,13 @@
         "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-right text-green-600 typo-xxs-semibold\">175 units available</p>"
      ]
     },
     {
      "name": "Transactions panel",
-     "layer": "I405:1435;358:1438",
      "rows": [
       {
        "spec": "From left",
@@ -6077,11 +6180,13 @@
         "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"grid grid-cols-2 border border-gray-300 rounded-md gap-x-16px gap-y-4px p-8px bg-gray-50 mt-8px\">"
      ]
     },
     {
      "name": "Transactions number",
-     "layer": "I405:1435;358:1444",
      "rows": [
       {
        "spec": "From left",
@@ -6224,6 +6329,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">1</p>"
      ]
     }
    ],
@@ -6300,7 +6408,6 @@
    "looks": [
     {
      "name": "Card",
-     "layer": "405:1502",
      "rows": [
       {
        "spec": "From left",
@@ -6483,11 +6590,14 @@
         "why": "0 means none"
        }
       }
+     ],
+     "html": [
+      "<div class=\"relative flex flex-col w-full h-full overflow-hidden border rounded-lg shrink-0 group border border-gray-300 button hover:shadow-md bg-white\">",
+      "<div class=\"p-8px flex-grow\">"
      ]
     },
     {
      "name": "Photo",
-     "layer": "I405:1502;358:1390",
      "rows": [
       {
        "spec": "From left",
@@ -6570,11 +6680,13 @@
         "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
        }
       }
+     ],
+     "html": [
+      "<img src=\"https://d1ii0q6u3o399z.cloudfront.net/thumbs/800/project/63b57b95-78a9-41d5-901d-bc9220cc5843.jpg.webp\" alt=\"main\" class=\"w-full h-full bg-white object-cover\" loading=\"lazy\" decoding=\"async\">"
      ]
     },
     {
      "name": "Tags row",
-     "layer": "I405:1502;358:1391",
      "rows": [
       {
        "spec": "From left",
@@ -6639,11 +6751,13 @@
         "why": "50% means 50% visible, so the map or photo shows through"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-wrap gap-4px flex-grow opacity-50 shrink-0 w-120px group-hover:opacity-100\">"
      ]
     },
     {
      "name": "New tag",
-     "layer": "I405:1502;358:1392",
      "rows": [
       {
        "spec": "From left",
@@ -6853,11 +6967,13 @@
         "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 bg-orange-500 dark:bg-orange-400 text-white dark:text-gray-900\"><!---->New<!----></span>"
      ]
     },
     {
      "name": "Tenure tag",
-     "layer": "I405:1502;358:1394",
      "rows": [
       {
        "spec": "From left",
@@ -7088,11 +7204,13 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Freehold<!----></span>"
      ]
     },
     {
      "name": "Completion tag",
-     "layer": "I405:1502;358:1400",
      "rows": [
       {
        "spec": "From left",
@@ -7278,11 +7396,13 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->1986<!----></span>"
      ]
     },
     {
      "name": "Project name",
-     "layer": "I405:1502;358:1404",
      "rows": [
       {
        "spec": "From left",
@@ -7425,11 +7545,13 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 line-clamp-1 typo-sm-semibold\">The Serra Residences</p>"
      ]
     },
     {
      "name": "Address",
-     "layer": "I405:1502;358:1405",
      "rows": [
       {
        "spec": "From left",
@@ -7572,11 +7694,13 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-500 typo-xs-regular line-clamp-2\">The Serra Residences, 7 Bassein Road • D11 • Novena • Balestier</p>"
      ]
     },
     {
      "name": "Sale RealValue label",
-     "layer": "I405:1502;358:1408",
      "rows": [
       {
        "spec": "From left",
@@ -7719,11 +7843,13 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"flex items-center text-gray-500 typo-xs-regular gap-4px\">"
      ]
     },
     {
      "name": "Help icon",
-     "layer": "I405:1502;358:1410",
      "rows": [
       {
        "spec": "From left",
@@ -7761,11 +7887,13 @@
        "figmaLive": true,
        "vueFigma": true
       }
+     ],
+     "html": [
+      "<div class=\"relative inline-flex rounded-sm focus-visible:outline-0 focus-visible:ring-2 focus-visible:ring-primary-500\" data-tooltip=\"\">"
      ]
     },
     {
      "name": "Sale price",
-     "layer": "I405:1502;358:1412",
      "rows": [
       {
        "spec": "From left",
@@ -7908,11 +8036,13 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">"
      ]
     },
     {
      "name": "Red change badge",
-     "layer": "I405:1502;358:1415",
      "rows": [
       {
        "spec": "From left",
@@ -8133,11 +8263,13 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[3px] gap-px pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#D92D20;\">"
      ]
     },
     {
      "name": "Grey change badge",
-     "layer": "I405:1502;358:1427",
      "rows": [
       {
        "spec": "From left",
@@ -8357,11 +8489,13 @@
         "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"value-change font-medium rounded text-[11px] leading-[16px] pl-[5px] pr-[5px] h-[18px] text-white inline-flex items-center align-middle whitespace-nowrap\" style=\"background-color:#475467;\">0%</span>"
      ]
     },
     {
      "name": "Transactions panel",
-     "layer": "I405:1502;358:1438",
      "rows": [
       {
        "spec": "From left",
@@ -8504,11 +8638,13 @@
         "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"grid grid-cols-2 border border-gray-300 rounded-md gap-x-16px gap-y-4px p-8px bg-gray-50 mt-8px\">"
      ]
     },
     {
      "name": "Transactions number",
-     "layer": "I405:1502;358:1444",
      "rows": [
       {
        "spec": "From left",
@@ -8651,6 +8787,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 typo-md-bold\">3</p>"
      ]
     }
    ],
@@ -8932,6 +9071,9 @@
         "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
        }
       }
+     ],
+     "html": [
+      "<button data-v-f6fe950f=\"\" type=\"button\" class=\"focus:outline-none disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:cursor-not-allowed aria-disabled:opacity-75 flex-shrink-0 font-medium rounded-md text-sm gap-x-1.5 px-2.5 py-1.5 dark:text-gray-900 dark:bg-primary-400 dark:hover:bg-primary-500 dark:disabled:bg-primary-400 dark:aria-disabled:bg-primary-400 dark:focus-visible:outline-primary-400 shadow-sm text-white bg-secondary-400 hover:bg-secondary-300 disabled:bg-secondary-100 aria-disabled:bg-secondary-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-400 items-center justify-center hidden lg:flex ml-16px min-w-[120px]\">"
      ]
     },
     {
@@ -9000,6 +9142,9 @@
         "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
        }
       }
+     ],
+     "html": [
+      "<button data-v-f6fe950f=\"\" type=\"button\" class=\"focus:outline-none disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:cursor-not-allowed aria-disabled:opacity-75 flex-shrink-0 font-medium rounded-md text-sm gap-x-1.5 px-2.5 py-1.5 dark:text-gray-900 dark:bg-primary-400 dark:hover:bg-primary-500 dark:disabled:bg-primary-400 dark:aria-disabled:bg-primary-400 dark:focus-visible:outline-primary-400 shadow-sm text-white bg-secondary-400 hover:bg-secondary-300 disabled:bg-secondary-100 aria-disabled:bg-secondary-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-400 items-center justify-center hidden lg:flex ml-16px min-w-[120px]\">"
      ]
     }
    ],
@@ -9208,6 +9353,10 @@
         "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"relative flex flex-col w-full h-full overflow-hidden border rounded-lg shrink-0 group border border-gray-300 button hover:shadow-md bg-white\">",
+      "<div class=\"flex-grow p-8px\">"
      ]
     },
     {
@@ -9269,6 +9418,9 @@
         "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
        }
       }
+     ],
+     "html": [
+      "<canvas class=\"maplibregl-canvas\" tabindex=\"-1\" aria-label=\"Map\" role=\"region\" width=\"283\" height=\"160\" style=\"width: 283px; height: 160px;\"></canvas>"
      ]
     },
     {
@@ -9332,6 +9484,9 @@
         "why": "50% means 50% visible, so the map or photo shows through"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-wrap gap-4px flex-grow opacity-50 shrink-0 w-120px group-hover:opacity-100\">"
      ]
     },
     {
@@ -9553,6 +9708,9 @@
         "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Upcoming<!----></span>"
      ]
     },
     {
@@ -9774,6 +9932,9 @@
         "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Jun 2027<!----></span>"
      ]
     },
     {
@@ -9995,6 +10156,9 @@
         "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
        }
       }
+     ],
+     "html": [
+      "<span class=\"inline-flex items-center whitespace-nowrap font-medium rounded text-xs px-1.5 py-0.5 gap-0.5 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 text-gray-900 dark:text-white bg-white dark:bg-gray-900\"><!---->Residential with Commercial<!----></span>"
      ]
     },
     {
@@ -10132,6 +10296,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-800 line-clamp-1 typo-sm-semibold\">Brickland Close</p>"
      ]
     },
     {
@@ -10269,6 +10436,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-500 typo-xs-regular line-clamp-2\">D22 • Tengah • Brickland</p>"
      ]
     },
     {
@@ -10418,6 +10588,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex items-center w-2/5 text-gray-500 shrink-0 typo-xs-regular max-w-200px gap-8px\">Est. Site Area <!----></div>"
      ]
     },
     {
@@ -10555,6 +10728,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex-grow text-gray-800 typo-xs-semibold\">23,300 sqm / 250,799 sqft</div>"
      ]
     },
     {
@@ -10704,6 +10880,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex items-center w-2/5 text-gray-500 shrink-0 typo-xs-regular max-w-200px gap-8px\">Gross Plot Ratio <!----></div>"
      ]
     },
     {
@@ -10841,6 +11020,9 @@
         "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex-grow text-gray-800 typo-xs-semibold\">4</div>"
      ]
     },
     {
@@ -10916,6 +11098,9 @@
         "why": "--color-gls-card-map-empty is #EAECF0 in the design system (semantic.css, line 115)"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex items-center justify-center w-full text-center bg-gray-200 h-[160px]\">"
      ]
     },
     {
@@ -11053,6 +11238,9 @@
         "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
        }
       }
+     ],
+     "html": [
+      "<p class=\"text-gray-500 typo-md-regular\">Not available</p>"
      ]
     },
     {
@@ -11078,6 +11266,9 @@
         "why": "Several shadow variables added together. Chrome works out the value below"
        }
       }
+     ],
+     "html": [
+      "<div class=\"relative flex flex-col w-full h-full overflow-hidden border rounded-lg shrink-0 group border border-gray-300 button hover:shadow-md bg-white\">"
      ]
     },
     {
@@ -11103,6 +11294,9 @@
         "why": "Fully visible"
        }
       }
+     ],
+     "html": [
+      "<div class=\"flex flex-wrap gap-4px flex-grow opacity-50 shrink-0 w-120px group-hover:opacity-100\">"
      ]
     }
    ],

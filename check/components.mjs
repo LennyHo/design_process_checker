@@ -17,7 +17,7 @@ const figma = json('check/figma.json');
 const statesLive = json('check/states-live.json'), statesVue = json('check/states-vue.json');
 for (const s of launchStates) components.push({ name: 'LaunchCard', state: s.state, title: s.title, looks: Object.keys(partNames).filter((part) => statesLive[s.name][part] || statesVue[s.name][part]).map((part) => {
   const live = statesLive[s.name][part] ?? {}, vue = statesVue[s.name][part] ?? {}, fig = figma[s.name] && (figma[s.name].parts[part] ?? {});
-  return { name: part === 'changeDown' && s.state === 'Price Up' ? green : partNames[part], ...(fig && { layer: figma[s.name].ids[part] }), rows: [...new Set([...Object.keys(live), ...Object.keys(vue)])].map((k) => ({ spec: specNames[k], live: live[k], vue: vue[k], ...(fig && { figma: fig[k] }), vueLive: same(live[k], vue[k]), figmaLive: fig ? same(live[k], fig[k]) : null, vueFigma: fig ? same(vue[k], fig[k]) : null })) };
+  return { name: part === 'changeDown' && s.state === 'Price Up' ? green : partNames[part], rows: [...new Set([...Object.keys(live), ...Object.keys(vue)])].map((k) => ({ spec: specNames[k], live: live[k], vue: vue[k], ...(fig && { figma: fig[k] }), vueLive: same(live[k], vue[k]), figmaLive: fig ? same(live[k], fig[k]) : null, vueFigma: fig ? same(vue[k], fig[k]) : null })) };
 }) });
 const simpleLive = json('check/simple-live.json'), simpleVue = json('check/simple-vue.json');
 // Figma: check/figma-read.js, saved as check/figma.json. No values there yet means not built: it waits for the designer's approval in Storybook.
@@ -62,6 +62,13 @@ for (const c of components) for (const l of c.looks) for (const r of l.rows) for
   const from = c.name === 'LaunchCard' ? code[side][c.state === 'Default' ? c.name : `${c.name} ${c.state}`]?.[partOf[l.name]]?.[shortOf[r.spec]] : code[side][c.name][l.name]?.[r.spec];
   if (from?.code.length) r[side + 'Code'] = from;
 }
+// Each part's HTML on the live site, from check/code.mjs.
+const html = json('check/html-live.json');
+for (const c of components) for (const l of c.looks) {
+  const launchCard = c.name === 'LaunchCard', live = html[c.state && c.state !== 'Default' ? `${c.name} ${c.state}` : c.name], part = launchCard ? partOf[l.name] : l.name;
+  l.html = [live[part], ...(l.name === 'Card' ? [live[launchCard ? 'inner' : 'Around the text']] : [])];
+  if (l.html.some((h) => !h)) throw new Error(`${c.name}, ${l.name}: no code found`);
+}
 for (const c of components) if (!c.state || c.state === 'Default') c.token = follow(marked[c.name]);
-writeFileSync('check/components.json', JSON.stringify({ liveOn: day(from + 'live.json'), vueOn: day('check/vue.json'), figmaOn: day(from + 'figma.json'), statesOn: day('check/states-live.json'), figmaStatesOn: figma[launchStates[0].name]?.takenOn, components }, null, 1) + '\n');
+writeFileSync('check/components.json', JSON.stringify({ liveOn: day(from + 'live.json'), vueOn: day('check/vue.json'), figmaOn: day(from + 'figma.json'), statesOn: day('check/states-live.json'), htmlOn: day('check/html-live.json'), figmaStatesOn: figma[launchStates[0].name]?.takenOn, components }, null, 1) + '\n');
 for (const c of components) { const rows = c.looks.flatMap((l) => l.rows), n = (k) => rows[0][k] === null ? (c.state ? 'not measured yet' : 'not built yet') : `${rows.filter((r) => r[k]).length}/${rows.length}`; console.log(`${c.name}${c.state ? `, ${c.state}` : ''}: Vue and live ${n('vueLive')}, Figma and live ${n('figmaLive')}, Vue and Figma ${n('vueFigma')}`); }
