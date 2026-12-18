@@ -1,15 +1,57 @@
 import { Meta } from '@storybook/addon-docs/blocks';
 import * as stories from './LaunchCard.stories';
-import { States } from '../check/ui.mdx';
+import { States, Zoom } from '../check/ui.mdx';
+import phone from '../check/phone.json';
+import styles from '../check/tables.module.css';
 
-<Meta of={stories} name="Spec check" />
+<Meta of={stories} name="Spec check overview" />
 
-# LaunchCard: spec check
+# LaunchCard: spec check overview
 
-The launch card has three states. Each one is compared with a live card that shows it, and has its own document with every value and picture.
+The launch card has three states. Each one is compared with a live card that shows it, and has its own document with every value and picture. Mobile and iPhone Duo have one document together.
 
 <States name="LaunchCard" stories={[stories.Default, stories.PriceUp, stories.NoSalesData]} />
 
+## Other states
+
+Checked on the Default card, on desktop. Loading and error belong to the whole "Recently Launched" section, not to one card. We made them appear by holding back the site's data in our own browser.
+
+<div className={styles.scroll}>
+  <table className={styles.table}>
+    <thead><tr><th scope="col">State</th><th scope="col" style={{ minWidth: 216 }}>Live site</th><th scope="col" style={{ minWidth: 216 }}>Storybook</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+      <tr>
+        <th scope="row">Hover</th>
+        <td><Zoom name="hover-live" width={180} alt="Hover, live site" /></td>
+        <td><Zoom name="hover-vue" width={180} alt="Hover, Storybook" /></td>
+        <td><span className={JSON.stringify(phone.live.hover) === JSON.stringify(phone.vue.hover) ? styles.ok : styles.off}>{JSON.stringify(phone.live.hover) === JSON.stringify(phone.vue.hover) ? '✓ match' : 'differs'}</span><br />The tags turn solid and the card gets a shadow.</td>
+      </tr>
+      <tr>
+        <th scope="row">Keyboard focus</th>
+        <td><Zoom name="focus-live" width={180} alt="Keyboard focus, live site" /></td>
+        <td><Zoom name="focus-vue" width={180} alt="Keyboard focus, Storybook" /></td>
+        <td><span className={phone.live.focus.outline === phone.vue.focus.outline ? styles.ok : styles.off}>{phone.live.focus.outline === phone.vue.focus.outline ? '✓ match' : 'differs'}</span><br />Outline, as thickness | colour | distance from the card.<br />Live: {phone.live.focus.outline}<br />Storybook: {phone.vue.focus.outline}<br />To ask the Tech Lead: on the live site the outline is cut off at the top and bottom.</td>
+      </tr>
+      <tr>
+        <th scope="row">Loading</th>
+        <td><Zoom name="loading-live" width={180} alt="Loading, live site: a spinner and the word Loading" /></td>
+        <td><span className={styles.none}>Not built yet</span></td>
+        <td>A spinner with "Loading..."</td>
+      </tr>
+      <tr>
+        <th scope="row">Error</th>
+        <td><Zoom name="error-live" width={180} alt="Error, live site: Couldn't load the data, with a Try Again button" /></td>
+        <td><span className={styles.none}>Not built yet</span></td>
+        <td>"Couldn't load the data", "Check your connection, then try again." and a "Try Again" button.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+The other states were measured on {phone.day}.
+
 ## Not checked
 
-- Hover, keyboard focus, phone width, loading and error, in every state.
+- Empty: what the section shows when there are no launches.
+- Hover and keyboard focus on Price Up and No Sales Data.
+- Figma has a Hover version of this card, but it has not been compared with the live site yet. Figma has no focus, loading or error design.

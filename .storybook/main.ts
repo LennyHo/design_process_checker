@@ -9,7 +9,7 @@ export default {
   addons: [{ name: '@storybook/addon-docs', options: { mdxPluginOptions: { mdxCompileOptions: { remarkPlugins: [remarkGfm] } } } }],
   framework: '@storybook/vue3-vite',
   // Guide pages first, then the components on the live site.
-  storySorts: [{ method: 'alphabetical', order: ['Start here', 'Spec check', 'Sync status', 'For the Tech Lead', 'GlsCard', 'LaunchCard', 'LoginButton'] }],
+  storySorts: [{ method: 'alphabetical', order: ['Start here', 'Spec check overview', 'Sync status', 'For the Tech Lead', 'GlsCard', 'LaunchCard', 'LoginButton'] }],
   core: { disableTelemetry: true },
   viteFinal: (config) => {
     config.plugins?.push(ui({

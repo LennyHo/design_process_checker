@@ -50,7 +50,7 @@ try {
   await shot('3-vue-card-code.png', await run(`(() => { const r = document.querySelector('.sbdocs-preview').getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, w: r.width, h: r.height }; })()`), 8);
 
   // 4 and 5. The check pages, top part.
-  for (const [n, sid] of [['4-spec-check.png', 'spec-check--docs'], ['5-sync-status.png', 'sync-status--docs']]) {
+  for (const [n, sid] of [['4-spec-check.png', 'spec-check-overview--docs'], ['5-sync-status.png', 'sync-status--docs']]) {
     await open_(`http://localhost:6007/iframe.html?id=${sid}&viewMode=docs`, `!!document.querySelector('table')`);
     await shot(n, { x: 0, y: 0, w: 1000, h: n.startsWith('4') ? 1000 : 900 }, 0);
   }

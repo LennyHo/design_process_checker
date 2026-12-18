@@ -26,7 +26,7 @@ try {
   const shot = async (name, x, y, width, height, scale = 1) => { const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: which === 'page', clip: { x, y, width, height, scale } }); writeFileSync(join(out, name), Buffer.from(r.result.data, 'base64')); console.log('saved', name); };
   if (which === 'page') {
     await size(1100);
-    await send('Page.navigate', { url: 'http://127.0.0.1:6007/iframe.html?id=spec-check--docs&viewMode=docs' });
+    await send('Page.navigate', { url: 'http://127.0.0.1:6007/iframe.html?id=spec-check-overview--docs&viewMode=docs' });
     const at = `(() => { const h = [...document.querySelectorAll('h3')].find((e) => e.textContent.trim() === 'Project name'); if (!h) return null; const t = h.parentElement.querySelector('table'); t.querySelector('tbody tr').style.outline = '3px solid #E4002B'; const a = h.getBoundingClientRect(), b = t.getBoundingClientRect(); return { x: b.x + scrollX, y: a.y + scrollY, w: b.width, h: b.bottom - a.y }; })()`;
     let r; for (let i = 0; i < 60 && !r; i++) { await wait(400); r = await run(at); }
     await wait(800); r = await run(at);

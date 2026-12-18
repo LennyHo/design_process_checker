@@ -1,0 +1,2846 @@
+{
+ "phone": [
+  {
+   "state": "Default",
+   "width": 375,
+   "height": 812,
+   "plan": {
+    "section": [
+     0,
+     0,
+     375,
+     563
+    ],
+    "padding": "16px",
+    "heading": [
+     16,
+     16,
+     148.1,
+     24,
+     "16px",
+     "600",
+     "24px",
+     "rgb(29, 41, 57)"
+    ],
+    "cards": [
+     [
+      16.3,
+      96,
+      289.1,
+      410
+     ],
+     [
+      321.4,
+      96,
+      289.1,
+      410
+     ]
+    ],
+    "buttons": [
+     [
+      16,
+      48,
+      245.8,
+      32,
+      "Condo",
+      "6px"
+     ],
+     [
+      287,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ],
+     [
+      327,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ]
+    ],
+    "more": [
+     [
+      277.8,
+      56,
+      81.2,
+      16,
+      "12px",
+      "rgb(21, 49, 154)"
+     ]
+    ]
+   },
+   "live": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 68,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 61,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 236.5,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 209.3,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 218.3,
+     "y": 307,
+     "w": 61.8,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 134.7,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 316.5,
+     "w": 76.8,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 191.3,
+     "y": 315,
+     "w": 88.9,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "vue": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 68,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 61,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 236.5,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 208.8,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 217.8,
+     "y": 307,
+     "w": 62.3,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 134.2,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 316.5,
+     "w": 76.3,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 193.6,
+     "y": 315,
+     "w": 86.5,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "liveText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,470 PSF -0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (440 units sold)",
+    "soldUnits": "(440 units sold)",
+    "available": "130 units available",
+    "boxValue": "13"
+   },
+   "vueText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,480 PSF -0%",
+    "changeDown": "-0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (439 units sold)",
+    "soldUnits": "(439 units sold)",
+    "available": "131 units available",
+    "boxValue": "13"
+   },
+   "card": 289.1,
+   "tags": 68,
+   "total": 182,
+   "differences": [
+    {
+     "part": "available",
+     "spec": "x",
+     "live": 191.3,
+     "vue": 193.6,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    },
+    {
+     "part": "available",
+     "spec": "w",
+     "live": 88.9,
+     "vue": 86.5,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    }
+   ]
+  },
+  {
+   "state": "Price Up",
+   "width": 375,
+   "height": 812,
+   "plan": {
+    "section": [
+     0,
+     0,
+     375,
+     563
+    ],
+    "padding": "16px",
+    "heading": [
+     16,
+     16,
+     148.1,
+     24,
+     "16px",
+     "600",
+     "24px",
+     "rgb(29, 41, 57)"
+    ],
+    "cards": [
+     [
+      16.4,
+      96,
+      289.1,
+      410
+     ],
+     [
+      321.6,
+      96,
+      289.1,
+      410
+     ]
+    ],
+    "buttons": [
+     [
+      16,
+      48,
+      245.8,
+      32,
+      "Condo",
+      "6px"
+     ],
+     [
+      287,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ],
+     [
+      327,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ]
+    ],
+    "more": [
+     [
+      277.8,
+      56,
+      81.2,
+      16,
+      "12px",
+      "rgb(21, 49, 154)"
+     ]
+    ]
+   },
+   "live": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 68,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 61,
+     "w": 66.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 46.4,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(3, 152, 85)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 236.7,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 47.3,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 56.3,
+     "y": 307,
+     "w": 223.8,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 124.8,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 64.8,
+     "y": 316.5,
+     "w": 69,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 192.4,
+     "y": 315,
+     "w": 87.7,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "vue": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 68,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 61,
+     "w": 66.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 46.4,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(3, 152, 85)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 236.7,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 47.3,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 56.3,
+     "y": 307,
+     "w": 223.8,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 124.8,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 64.8,
+     "y": 316.5,
+     "w": 69,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 192.4,
+     "y": 315,
+     "w": 87.7,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "liveText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionSep 2026Est. 2030",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2030",
+    "name": "Amberwood At Holland",
+    "address": "Amberwood At Holland, 30 Holland Link • D10 • Bukit Timah • Holland Road",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,930 PSF +0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "17% Sold (37 units sold)",
+    "soldUnits": "(37 units sold)",
+    "available": "175 units available",
+    "boxValue": "1"
+   },
+   "vueText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionSep 2026Est. 2030",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2030",
+    "name": "Amberwood At Holland",
+    "address": "Amberwood At Holland, 30 Holland Link • D10 • Bukit Timah • Holland Road",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,930 PSF +0%",
+    "changeDown": "+0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "17% Sold (37 units sold)",
+    "soldUnits": "(37 units sold)",
+    "available": "175 units available",
+    "boxValue": "1"
+   },
+   "card": 289.1,
+   "tags": 68,
+   "total": 182,
+   "differences": []
+  },
+  {
+   "state": "No Sales Data",
+   "width": 375,
+   "height": 812,
+   "plan": {
+    "section": [
+     0,
+     0,
+     375,
+     563
+    ],
+    "padding": "16px",
+    "heading": [
+     16,
+     16,
+     148.1,
+     24,
+     "16px",
+     "600",
+     "24px",
+     "rgb(29, 41, 57)"
+    ],
+    "cards": [
+     [
+      16.1,
+      96,
+      289.1,
+      410
+     ],
+     [
+      321.3,
+      96,
+      289.1,
+      410
+     ]
+    ],
+    "buttons": [
+     [
+      16,
+      48,
+      245.8,
+      32,
+      "Condo",
+      "6px"
+     ],
+     [
+      287,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ],
+     [
+      327,
+      514,
+      32,
+      32,
+      "",
+      "9999px"
+     ]
+    ],
+    "more": [
+     [
+      277.8,
+      56,
+      81.2,
+      16,
+      "12px",
+      "rgb(21, 49, 154)"
+     ]
+    ]
+   },
+   "live": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 62.2,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 37,
+     "w": 39.7,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 50.8,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 235.9,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": "missing",
+    "barSold": "missing",
+    "barLeft": "missing",
+    "sold": "missing",
+    "soldUnits": "missing",
+    "available": "missing",
+    "box": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 334,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "vue": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 289.1,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 287.1,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 263.1,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 62.2,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 13,
+     "y": 37,
+     "w": 39.7,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 271.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 271.1,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 127.6,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 127.6,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 50.8,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 235.9,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": "missing",
+    "barSold": "missing",
+    "barLeft": "missing",
+    "sold": "missing",
+    "soldUnits": "missing",
+    "available": "missing",
+    "box": {
+     "x": 9,
+     "y": 307,
+     "w": 271.1,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 334,
+     "w": 118.6,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "liveText": {
+    "photo": "",
+    "tags": "NewFreeholdCompletedOct 20261986",
+    "tagNew": "New",
+    "tagPlain": "Freehold",
+    "tagLast": "1986",
+    "name": "The Serra Residences",
+    "address": "The Serra Residences, 7 Bassein Road • D11 • Novena • Balestier",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$3,290 PSF -0.1%",
+    "changeNone": "0%",
+    "boxValue": "3"
+   },
+   "vueText": {
+    "photo": "",
+    "tags": "NewFreeholdCompletedOct 20261986",
+    "tagNew": "New",
+    "tagPlain": "Freehold",
+    "tagLast": "1986",
+    "name": "The Serra Residences",
+    "address": "The Serra Residences, 7 Bassein Road • D11 • Novena • Balestier",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$3,290 PSF -0.1%",
+    "changeDown": "-0.1%",
+    "changeNone": "0%",
+    "boxValue": "3"
+   },
+   "card": 289.1,
+   "tags": 44,
+   "total": 138,
+   "differences": []
+  }
+ ],
+ "day": "2026-12-19",
+ "live": {
+  "normal": {
+   "shadow": "",
+   "tags": "0.5",
+   "outline": "none"
+  },
+  "hover": {
+   "shadow": "0px 4px 8px -2px, 0px 2px 4px -2px",
+   "tags": "1",
+   "outline": "none"
+  },
+  "focus": {
+   "shadow": "",
+   "tags": "0.5",
+   "outline": "2px | rgb(22, 65, 255) | 1px"
+  }
+ },
+ "vue": {
+  "normal": {
+   "shadow": "",
+   "tags": "0.5",
+   "outline": "none"
+  },
+  "hover": {
+   "shadow": "0px 4px 8px -2px, 0px 2px 4px -2px",
+   "tags": "1",
+   "outline": "none"
+  },
+  "focus": {
+   "shadow": "",
+   "tags": "0.5",
+   "outline": "2px | rgb(48, 66, 184) | 2px"
+  }
+ },
+ "loading": "Recently Launched Type Condo View More Loading...",
+ "error": "Recently Launched Type Condo View More Couldn't load the data Check your connection, then try again. Try Again",
+ "duo": [
+  {
+   "state": "Default",
+   "screen": "iPhone Duo, outer screen",
+   "width": 466,
+   "height": 678,
+   "plan": {
+    "section": [
+     0,
+     0,
+     466,
+     539
+    ],
+    "padding": "16px",
+    "heading": [
+     16,
+     16,
+     148.1,
+     24,
+     "16px",
+     "600",
+     "24px",
+     "rgb(29, 41, 57)"
+    ],
+    "cards": [
+     [
+      16,
+      96,
+      366.5,
+      386
+     ],
+     [
+      398.5,
+      96,
+      366.5,
+      386
+     ]
+    ],
+    "buttons": [
+     [
+      16,
+      48,
+      336.8,
+      32,
+      "Condo",
+      "6px"
+     ],
+     [
+      378,
+      490,
+      32,
+      32,
+      "",
+      "9999px"
+     ],
+     [
+      418,
+      490,
+      32,
+      32,
+      "",
+      "9999px"
+     ]
+    ],
+    "more": [
+     [
+      368.8,
+      56,
+      81.2,
+      16,
+      "12px",
+      "rgb(21, 49, 154)"
+     ]
+    ]
+   },
+   "live": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 366.5,
+     "h": 386,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 364.5,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 340.5,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 82.5,
+     "y": 37,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 348.5,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 348.5,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 166.3,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 166.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 113.9,
+     "y": 254,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 275.1,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 283,
+     "w": 348.5,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 283,
+     "w": 269,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 278,
+     "y": 283,
+     "w": 79.5,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 291,
+     "w": 134.7,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 292.5,
+     "w": 76.8,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 268.6,
+     "y": 291,
+     "w": 88.9,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 317,
+     "w": 348.5,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 344,
+     "w": 157.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "vue": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 366.5,
+     "h": 386,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 364.5,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 340.5,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 82.5,
+     "y": 37,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 348.5,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 348.5,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 166.3,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 166.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 115.2,
+     "y": 254,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 275.1,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 283,
+     "w": 348.5,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 283,
+     "w": 268.4,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 277.4,
+     "y": 283,
+     "w": 80.1,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 291,
+     "w": 134.2,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 292.5,
+     "w": 76.3,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 271,
+     "y": 291,
+     "w": 86.5,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 317,
+     "w": 348.5,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 344,
+     "w": 157.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "liveText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,470 PSF -0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (440 units sold)",
+    "soldUnits": "(440 units sold)",
+    "available": "130 units available",
+    "boxValue": "13"
+   },
+   "vueText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,480 PSF -0%",
+    "changeDown": "-0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (439 units sold)",
+    "soldUnits": "(439 units sold)",
+    "available": "131 units available",
+    "boxValue": "13"
+   },
+   "card": 366.5,
+   "tags": 44,
+   "total": 182,
+   "differences": [
+    {
+     "part": "changeDown",
+     "spec": "x",
+     "live": 113.9,
+     "vue": 115.2,
+     "vueText": "-0%"
+    },
+    {
+     "part": "available",
+     "spec": "x",
+     "live": 268.6,
+     "vue": 271,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    },
+    {
+     "part": "available",
+     "spec": "w",
+     "live": 88.9,
+     "vue": 86.5,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    }
+   ]
+  },
+  {
+   "state": "Default",
+   "screen": "iPhone Duo, inner screen",
+   "width": 669,
+   "height": 951,
+   "plan": {
+    "section": [
+     0,
+     0,
+     669,
+     531
+    ],
+    "padding": "16px",
+    "heading": [
+     16,
+     20,
+     148.1,
+     24,
+     "16px",
+     "600",
+     "24px",
+     "rgb(29, 41, 57)"
+    ],
+    "cards": [
+     [
+      15.5,
+      64,
+      310.5,
+      410
+     ],
+     [
+      342,
+      64,
+      310.5,
+      410
+     ]
+    ],
+    "buttons": [
+     [
+      435.8,
+      16,
+      120,
+      32,
+      "Condo",
+      "6px"
+     ],
+     [
+      581,
+      482,
+      32,
+      32,
+      "",
+      "9999px"
+     ],
+     [
+      621,
+      482,
+      32,
+      32,
+      "",
+      "9999px"
+     ]
+    ],
+    "more": [
+     [
+      571.8,
+      24,
+      81.2,
+      16,
+      "12px",
+      "rgb(21, 49, 154)"
+     ]
+    ]
+   },
+   "live": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 310.5,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 308.5,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 284.5,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 211.1,
+     "y": 37,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 292.5,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 292.5,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 138.3,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 138.3,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 247.1,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 292.5,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 225.8,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 234.8,
+     "y": 307,
+     "w": 66.7,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 134.7,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 316.5,
+     "w": 76.8,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 212.6,
+     "y": 315,
+     "w": 88.9,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 292.5,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 129.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "vue": {
+    "card": {
+     "x": 0,
+     "y": 0,
+     "w": 310.5,
+     "h": 410,
+     "bg": "rgb(255, 255, 255)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "innerPadding": "8px",
+     "radius": "8px",
+     "padding": "0px"
+    },
+    "photo": {
+     "x": 1,
+     "y": 1,
+     "w": 308.5,
+     "h": 160,
+     "bg": "rgb(255, 255, 255)"
+    },
+    "tags": {
+     "x": 13,
+     "y": 13,
+     "w": 284.5,
+     "h": 44,
+     "opacity": "0.5"
+    },
+    "tagNew": {
+     "x": 13,
+     "y": 13,
+     "w": 37.9,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(255, 159, 29)",
+     "radius": "4px",
+     "padding": "2px 6px"
+    },
+    "tagPlain": {
+     "x": 54.9,
+     "y": 13,
+     "w": 125.1,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "radius": "4px",
+     "padding": "2px 6px",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "tagLast": {
+     "x": 211.1,
+     "y": 37,
+     "w": 66.6,
+     "h": 20,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(16, 24, 40)",
+     "bg": "rgb(255, 255, 255)",
+     "shadow": "rgb(208, 213, 221) 0px 0px 0px 1px inset"
+    },
+    "name": {
+     "x": 9,
+     "y": 169,
+     "w": 292.5,
+     "h": 20,
+     "font": "Inter",
+     "size": "14px",
+     "weight": "600",
+     "line": "20px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "address": {
+     "x": 9,
+     "y": 189,
+     "w": 292.5,
+     "h": 36,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "label": {
+     "x": 9,
+     "y": 233,
+     "w": 138.3,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "400",
+     "line": "18px",
+     "color": "rgb(102, 112, 133)"
+    },
+    "helpIcon": {
+     "x": 96.4,
+     "y": 236,
+     "w": 12,
+     "h": 12
+    },
+    "value": {
+     "x": 9,
+     "y": 251,
+     "w": 138.3,
+     "h": 48,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    },
+    "changeDown": {
+     "x": 9,
+     "y": 278,
+     "w": 44.1,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(217, 45, 32)",
+     "radius": "4px",
+     "padding": "0px 5px 0px 3px"
+    },
+    "changeNone": {
+     "x": 247.1,
+     "y": 256,
+     "w": 28,
+     "h": 18,
+     "font": "Inter",
+     "size": "11px",
+     "weight": "500",
+     "line": "16px",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(71, 84, 103)",
+     "radius": "4px",
+     "padding": "0px 5px"
+    },
+    "bar": {
+     "x": 9,
+     "y": 307,
+     "w": 292.5,
+     "h": 8,
+     "bg": "rgb(234, 236, 240)",
+     "radius": "9999px",
+     "padding": "0px"
+    },
+    "barSold": {
+     "x": 9,
+     "y": 307,
+     "w": 225.3,
+     "h": 8,
+     "bg": "rgb(217, 45, 32)"
+    },
+    "barLeft": {
+     "x": 234.3,
+     "y": 307,
+     "w": 67.2,
+     "h": 8,
+     "bg": "rgb(3, 152, 85)"
+    },
+    "sold": {
+     "x": 9,
+     "y": 315,
+     "w": 134.2,
+     "h": 18,
+     "font": "Inter",
+     "size": "12px",
+     "weight": "600",
+     "line": "18px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "soldUnits": {
+     "x": 66.9,
+     "y": 316.5,
+     "w": 76.3,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(217, 45, 32)"
+    },
+    "available": {
+     "x": 215,
+     "y": 315,
+     "w": 86.5,
+     "h": 15,
+     "font": "Inter",
+     "size": "10px",
+     "weight": "600",
+     "line": "15px",
+     "color": "rgb(3, 152, 85)"
+    },
+    "box": {
+     "x": 9,
+     "y": 341,
+     "w": 292.5,
+     "h": 60,
+     "bg": "rgb(249, 250, 251)",
+     "border": "rgb(208, 213, 221)",
+     "borderWidth": "1px",
+     "radius": "6px",
+     "padding": "8px"
+    },
+    "boxValue": {
+     "x": 18,
+     "y": 368,
+     "w": 129.3,
+     "h": 24,
+     "font": "Inter",
+     "size": "16px",
+     "weight": "700",
+     "line": "24px",
+     "color": "rgb(29, 41, 57)"
+    }
+   },
+   "liveText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,470 PSF -0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (440 units sold)",
+    "soldUnits": "(440 units sold)",
+    "available": "130 units available",
+    "boxValue": "13"
+   },
+   "vueText": {
+    "photo": "",
+    "tags": "NewLeasehold 99 YearsUnder ConstructionOct 2026Est. 2029",
+    "tagNew": "New",
+    "tagPlain": "Leasehold 99 Years",
+    "tagLast": "Est. 2029",
+    "name": "Lucerne Grand",
+    "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
+    "label": "Sale RealValue",
+    "helpIcon": "",
+    "value": "S$2,480 PSF -0%",
+    "changeDown": "-0%",
+    "changeNone": "0%",
+    "bar": "",
+    "barSold": "",
+    "barLeft": "",
+    "sold": "77% Sold (439 units sold)",
+    "soldUnits": "(439 units sold)",
+    "available": "131 units available",
+    "boxValue": "13"
+   },
+   "card": 310.5,
+   "tags": 44,
+   "total": 182,
+   "differences": [
+    {
+     "part": "available",
+     "spec": "x",
+     "live": 212.6,
+     "vue": 215,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    },
+    {
+     "part": "available",
+     "spec": "w",
+     "live": 88.9,
+     "vue": 86.5,
+     "liveText": "130 units available",
+     "vueText": "131 units available"
+    }
+   ]
+  }
+ ]
+}

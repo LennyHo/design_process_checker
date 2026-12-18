@@ -8,7 +8,7 @@
     "precheck": "node tokens.mjs",
     "storybook": "storybook dev -p 6007",
     "build-storybook": "storybook build",
-    "check": "node check/measure-page.mjs \"http://127.0.0.1:6007/iframe.html?id=launchcard--default&viewMode=story\" check/vue.json && node check/spec-check.mjs && node check/simple.mjs && node check/states.mjs vue && node check/code.mjs vue && node check/components.mjs && node check/sync-status.mjs",
+    "check": "node check/measure-page.mjs \"http://127.0.0.1:6007/iframe.html?id=launchcard--default&viewMode=story\" check/vue.json && node check/spec-check.mjs && node check/simple.mjs && node check/states.mjs vue && node check/code.mjs vue && node check/components.mjs && node check/mobile.mjs && node check/sync-status.mjs",
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {

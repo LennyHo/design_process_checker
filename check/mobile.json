@@ -1,0 +1,141 @@
+{
+ "day": "2026-12-19",
+ "rows": [
+  {
+   "state": "Default",
+   "width": 375,
+   "card": 289.1,
+   "vueLive": {
+    "match": 180,
+    "total": 182,
+    "font": 0,
+    "newer": 2,
+    "decide": []
+   },
+   "figmaLive": {
+    "match": 181,
+    "total": 182,
+    "font": 1,
+    "newer": 0,
+    "decide": []
+   },
+   "vueFigma": {
+    "match": 179,
+    "total": 182,
+    "font": 3,
+    "newer": 0,
+    "decide": []
+   }
+  },
+  {
+   "state": "Price Up",
+   "width": 375,
+   "card": 289.1,
+   "vueLive": {
+    "match": 182,
+    "total": 182,
+    "font": 0,
+    "newer": 0,
+    "decide": []
+   },
+   "figmaLive": {
+    "match": 177,
+    "total": 182,
+    "font": 4,
+    "newer": 0,
+    "decide": [
+     "Sold text, width"
+    ]
+   },
+   "vueFigma": {
+    "match": 177,
+    "total": 182,
+    "font": 4,
+    "newer": 0,
+    "decide": [
+     "Sold text, width"
+    ]
+   }
+  },
+  {
+   "state": "No Sales Data",
+   "width": 375,
+   "card": 289.1,
+   "vueLive": {
+    "match": 138,
+    "total": 138,
+    "font": 0,
+    "newer": 0,
+    "decide": []
+   },
+   "figmaLive": {
+    "match": 137,
+    "total": 138,
+    "font": 1,
+    "newer": 0,
+    "decide": []
+   },
+   "vueFigma": {
+    "match": 137,
+    "total": 138,
+    "font": 1,
+    "newer": 0,
+    "decide": []
+   }
+  },
+  {
+   "state": "Default",
+   "screen": "iPhone Duo, outer screen",
+   "width": 466,
+   "card": 366.5,
+   "vueLive": {
+    "match": 179,
+    "total": 182,
+    "font": 0,
+    "newer": 3,
+    "decide": []
+   },
+   "figmaLive": {
+    "match": 180,
+    "total": 182,
+    "font": 1,
+    "newer": 1,
+    "decide": []
+   },
+   "vueFigma": {
+    "match": 179,
+    "total": 182,
+    "font": 3,
+    "newer": 0,
+    "decide": []
+   }
+  },
+  {
+   "state": "Default",
+   "screen": "iPhone Duo, inner screen",
+   "width": 669,
+   "card": 310.5,
+   "vueLive": {
+    "match": 180,
+    "total": 182,
+    "font": 0,
+    "newer": 2,
+    "decide": []
+   },
+   "figmaLive": {
+    "match": 181,
+    "total": 182,
+    "font": 1,
+    "newer": 0,
+    "decide": []
+   },
+   "vueFigma": {
+    "match": 179,
+    "total": 182,
+    "font": 3,
+    "newer": 0,
+    "decide": []
+   }
+  }
+ ]
+}

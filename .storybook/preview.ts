@@ -17,7 +17,7 @@ const preview: Preview = {
   // The same Theme and Device menus as the React Storybook.
   globalTypes: {
     theme: { toolbar: { title: 'Theme', icon: 'paintbrush', dynamicTitle: true, items: [{ value: 'rea', title: 'REA' }] } },
-    device: { toolbar: { title: 'Device', icon: 'mobile', dynamicTitle: true, items: [{ value: 'phone', title: 'Phone' }, { value: 'desktop', title: 'Desktop' }] } },
+    device: { toolbar: { title: 'Device', icon: 'mobile', dynamicTitle: true, items: [{ value: 'phone', title: 'Mobile' }, { value: 'desktop', title: 'Desktop' }] } },
   },
   initialGlobals: { theme: 'rea', device: 'phone' },
   decorators: [
