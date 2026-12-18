@@ -1,0 +1,15 @@
+node_modules
+storybook-static
+.nuxt-ui
+auto-imports.d.ts
+components.d.ts
+.storybook/storybook.lock
+
+# Stays on this laptop: screenshots and code from the live site, and pages that quote the handover. Not for GitHub or Chromatic.
+check/
+src/*.spec-check.mdx
+src/*.state-*.mdx
+src/SpecCheck.mdx
+src/SyncStatus.mdx
+src/StartHere.mdx
+src/ForTheTechLead.mdx

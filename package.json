@@ -1,0 +1,31 @@
+{
+  "name": "nuxt-ui-practice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tokens": "node tokens.mjs",
+    "prestorybook": "node tokens.mjs",
+    "precheck": "node tokens.mjs",
+    "storybook": "storybook dev -p 6007",
+    "build-storybook": "storybook build",
+    "check": "node check/measure-page.mjs \"http://127.0.0.1:6007/iframe.html?id=launchcard--default&viewMode=story\" check/vue.json && node check/spec-check.mjs && node check/simple.mjs && node check/states.mjs vue && node check/code.mjs vue && node check/components.mjs && node check/sync-status.mjs",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.167",
+    "@nuxt/ui": "^4.13.3",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.3"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/vue3-vite": "^11.0.7",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "remark-gfm": "^4.0.1",
+    "storybook": "^11.0.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.3"
+  }
+}

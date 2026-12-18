@@ -1,0 +1,22 @@
+# Publishes the Storybook to Chromatic on every push, so the live link always matches GitHub.
+# Needs one repo secret: CHROMATIC_PROJECT_TOKEN (GitHub repo > Settings > Secrets and variables > Actions).
+name: Chromatic
+
+on: push
+
+jobs:
+  chromatic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # Chromatic needs the git history to compare builds
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: chromaui/action@latest
+        with:
+          projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          exitZeroOnChanges: true # visual changes are for review, not a failed run

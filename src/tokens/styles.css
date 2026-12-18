@@ -1,0 +1,38 @@
+/*
+ * The design system's gradient and effect styles, written as CSS. Hand-written because
+ * Figma keeps them as styles, not variables. Every colour and size here is a token.
+ * Keep in step with design system testing: paint styles "Gradient / Highlight",
+ * "Gradient / Warning", "Gradient / Backdrop" and "Gradient / Glow", effect styles "Glass" and "Card hover" (also listed in figma/foundation.json).
+ */
+:root {
+  /* Gradient / Backdrop: the page colour, a brand glow top left and bottom right, the warning tint top right */
+  --gradient-backdrop:
+    radial-gradient(26rem 18rem at 0% 0%, var(--color-brand-glow), transparent 70%),
+    radial-gradient(22rem 16rem at 100% 10%, var(--color-feedback-warning-subtle), transparent 70%),
+    radial-gradient(26rem 22rem at 100% 90%, var(--color-brand-glow), transparent 70%),
+    var(--color-surface-page);
+
+  /* Gradient / Highlight: brand colour, darker towards the bottom right */
+  --gradient-highlight: linear-gradient(135deg, var(--color-brand-primary), var(--color-brand-primary-pressed));
+
+  /* Gradient / Warning: the warning tint, deeper towards the bottom right. Behind a card that needs checking. */
+  --gradient-warning: linear-gradient(135deg, var(--color-feedback-warning-subtle), var(--color-feedback-warning-subtle-strong));
+
+  /* Gradient / Glow: a brand glow top right on the dark surface. Behind marketing posts. */
+  --gradient-glow:
+    radial-gradient(18rem 14rem at 100% 0%, var(--color-brand-glow-strong), transparent 70%),
+    var(--color-surface-inverse);
+
+  /* Glass: blurs what is behind the layer */
+  --effect-glass: blur(var(--blur-glass));
+
+  /* Card hover: the soft lift of a clickable card */
+  --shadow-card-hover:
+    0 4px 8px -2px color-mix(in srgb, var(--slate-900) 10%, transparent),
+    0 2px 4px -2px color-mix(in srgb, var(--slate-900) 6%, transparent);
+
+  /* Button: the small shadow under the Log in button */
+  --shadow-button:
+    0 1px 3px 0 color-mix(in srgb, var(--slate-900) 10%, transparent),
+    0 1px 2px 0 color-mix(in srgb, var(--slate-900) 6%, transparent);
+}

@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/*
+ * Design system testing is the source of truth. src/tokens is a copy of its token files. Never edit them
+ * here: change the token there, then run npm run tokens. It also runs before Storybook starts.
+ */
+@import "./tokens/primitives.css";
+@import "./tokens/semantic.css";
+@import "./tokens/styles.css";
+
+/* Nuxt UI's own names, each pointing at a design system token. */
+:root {
+  --ui-primary: var(--color-brand-primary);
+  --ui-success: var(--color-feedback-positive);
+  --ui-info: var(--color-feedback-accent);
+  --ui-warning: var(--color-feedback-warning);
+  --ui-error: var(--color-status-error);
+
+  --ui-text-dimmed: var(--color-text-secondary);
+  --ui-text-muted: var(--color-text-secondary);
+  --ui-text-toned: var(--color-text-secondary);
+  --ui-text: var(--color-text-primary);
+  --ui-text-highlighted: var(--color-text-primary);
+  --ui-text-inverted: var(--color-text-on-inverse);
+
+  --ui-bg: var(--color-surface-card);
+  --ui-bg-muted: var(--color-surface-page);
+  --ui-bg-elevated: var(--color-surface-muted);
+  --ui-bg-accented: var(--color-surface-muted);
+  --ui-bg-inverted: var(--color-surface-inverse);
+
+  --ui-border: var(--color-border-default);
+  --ui-border-muted: var(--color-border-default);
+  --ui-border-accented: var(--color-border-strong);
+  --ui-border-inverted: var(--color-surface-inverse);
+}
+
+body {
+  background: var(--color-surface-page);
+  color: var(--color-text-primary);
+  font: var(--typography-body-font-weight) var(--typography-body-font-size) / var(--typography-body-line-height) var(--typography-body-font-family);
+}
+
+/* Text styles used by the cards. */
+@utility type-body {
+  font: var(--typography-body-font-weight) var(--typography-body-font-size) / var(--typography-body-line-height) var(--typography-body-font-family);
+}
+@utility type-body-strong {
+  font: var(--typography-body-strong-font-weight) var(--typography-body-strong-font-size) / var(--typography-body-strong-line-height) var(--typography-body-strong-font-family);
+}
+@utility type-label-small {
+  font: var(--typography-label-small-font-weight) var(--typography-label-small-font-size) / var(--typography-label-small-line-height) var(--typography-label-small-font-family);
+}
+@utility type-caption-small {
+  font: var(--typography-caption-small-font-weight) var(--typography-caption-small-font-size) / var(--typography-caption-small-line-height) var(--typography-caption-small-font-family);
+}
+@utility type-caption-small-strong {
+  font: var(--typography-caption-small-strong-font-weight) var(--typography-caption-small-strong-font-size) / var(--typography-caption-small-strong-line-height) var(--typography-caption-small-strong-font-family);
+}
+@utility type-micro-strong {
+  font: var(--typography-micro-strong-font-weight) var(--typography-micro-strong-font-size) / var(--typography-micro-strong-line-height) var(--typography-micro-strong-font-family);
+}
