@@ -1,0 +1,38 @@
+{
+  "takenOn": "2026-12-19",
+  "foundation": {
+    "linked": true,
+    "tokens": 303,
+    "unknown": [],
+    "figma": null,
+    "figmaTakenOn": "2026-12-18"
+  },
+  "rows": [
+    {
+      "name": "LaunchCard",
+      "uses": "UCard, ChangeBadge, PhotoTag",
+      "tokensExist": true,
+      "onlyTokens": true,
+      "tokenCount": 67,
+      "issues": [
+        "Price Up, Sold text, width: live 124.8, Storybook 124.8, Figma 126"
+      ]
+    },
+    {
+      "name": "GlsCard",
+      "uses": "UCard, PhotoTag",
+      "tokensExist": true,
+      "onlyTokens": true,
+      "tokenCount": 51,
+      "issues": []
+    },
+    {
+      "name": "LoginButton",
+      "uses": "UButton",
+      "tokensExist": true,
+      "onlyTokens": true,
+      "tokenCount": 36,
+      "issues": []
+    }
+  ]
+}

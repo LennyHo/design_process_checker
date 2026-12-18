@@ -1,0 +1,11 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LaunchCard.stories';
+import { Component } from '../check/ui.mdx';
+
+<Meta of={stories} name="Spec check: Default" />
+
+# LaunchCard, Default: spec check
+
+The small tags and the red and grey badges are checked here too, as parts of this card.
+
+<Component name="LaunchCard" state="Default" stories={[stories.Default]} />

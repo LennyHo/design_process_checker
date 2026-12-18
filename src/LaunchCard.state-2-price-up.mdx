@@ -1,0 +1,11 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LaunchCard.stories';
+import { Component } from '../check/ui.mdx';
+
+<Meta of={stories} name="Spec check: Price Up" />
+
+# LaunchCard, Price Up: spec check
+
+The sale price went up, so the badge is green with an arrow up.
+
+<Component name="LaunchCard" state="Price Up" stories={[stories.PriceUp]} story="launchcard--price-up" about="The change badge is green, with an arrow up. Most homes are still available, so the sales bar is mostly green" />

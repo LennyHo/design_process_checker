@@ -1,0 +1,41 @@
+.table { border-collapse: collapse; width: 100%; }
+.table th, .table td { padding: var(--space-8) var(--space-12); border-bottom: var(--border-width-default) solid var(--color-border-default); text-align: start; vertical-align: top; }
+.ok, .off, .none { display: inline-block; padding: 0 var(--space-6); border-radius: var(--radius-pill); white-space: nowrap; font: var(--typography-caption-strong-font-weight) var(--typography-caption-strong-font-size) / var(--space-20) var(--typography-caption-strong-font-family); }
+.ok { background: var(--color-feedback-positive-subtle); color: var(--color-feedback-positive); }
+.none { background: var(--color-surface-muted); color: var(--color-text-secondary); }
+.off { background: var(--color-feedback-warning-subtle); color: var(--color-feedback-warning); }
+.looks { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-12); padding: var(--space-16) 0 var(--space-24); }
+.picture { display: block; max-width: 100%; height: auto; margin: var(--space-16) 0; border: var(--border-width-default) solid var(--color-border-default); border-radius: var(--radius-sm); }
+.code { margin: var(--space-16) 0; padding: var(--space-12); background: var(--color-surface-muted); border-radius: var(--radius-sm); overflow-wrap: anywhere; font-family: ui-monospace, Consolas, monospace; font-size: var(--typography-caption-font-size); }
+/* The code behind a value, what it means, and the value itself. */
+.written code { display: block; width: fit-content; overflow-wrap: anywhere; }
+.written span { display: block; margin: var(--space-4) 0; color: var(--color-text-secondary); font-size: var(--typography-caption-font-size); line-height: var(--typography-caption-line-height); overflow-wrap: anywhere; }
+.values { min-width: 900px; }
+/* Lines from a file, with their line numbers, as in VS Code. */
+.file { margin: var(--space-16) 0; border: var(--border-width-default) solid var(--color-border-default); border-radius: var(--radius-sm); overflow: hidden; }
+.file header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-8); padding: var(--space-8) var(--space-12); background: var(--color-surface-muted); font-size: var(--typography-caption-font-size); overflow-wrap: anywhere; }
+.file div { display: flex; gap: var(--space-16); padding: var(--space-2) var(--space-12); font-family: ui-monospace, Consolas, monospace; font-size: var(--typography-caption-font-size); }
+.file div > span { font-family: ui-monospace, Consolas, monospace !important; }
+.file div > span:first-child { flex: none; width: 3ch; text-align: end; color: var(--color-text-secondary); }
+.file div.hit { box-shadow: inset 0 0 0 2px #E4002B; font-weight: 600; }
+/* Six columns: less space at the sides, so it fits beside the sidebar. */
+.overview th, .overview td { padding-inline: 8px !important; }
+
+/* Links as small buttons, so two links under each other don't read as one. An arrow means it opens outside Storybook. */
+a.button { display: inline-block; padding: 2px 10px; border: 1px solid #98A2B3; border-radius: 6px; background: #fff; color: #344054 !important; font-size: 13px; font-weight: 600; line-height: 20px; text-decoration: none !important; white-space: nowrap; }
+a.button:hover { background: #F2F4F7; border-color: #475467; }
+.buttons { display: flex; gap: 8px; }
+.stack { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+/* The states of one component, side by side. */
+.states { display: flex; flex-wrap: wrap; gap: var(--space-24); }
+.states h3 { margin-top: 0 !important; }
+.states a { margin-top: var(--space-12); }
+/* On a narrow window only the table scrolls sideways, not the page. */
+.scroll { overflow-x: auto; }
+/* One part, photographed on each side. Small, so the three fit next to each other: click to open full size. */
+.parts { min-width: 720px; table-layout: fixed; }
+.parts th { width: 33%; }
+.parts img { width: 100%; max-width: 200px; margin: 0 0 var(--space-8); }
+.side { display: flex; gap: var(--space-12); }
+.side > div { flex: 0 1 180px; min-width: 0; }
+.side span { display: block; margin-bottom: var(--space-4); font-size: var(--typography-caption-font-size); }

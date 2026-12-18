@@ -1,0 +1,184 @@
+{
+ "takenOn": "2026-12-19",
+ "GlsCard": {
+  "Card": {
+   "Width": 285,
+   "Height": 282,
+   "Fill": "rgb(255, 255, 255)",
+   "Border width": "1px",
+   "Border colour": "rgb(208, 213, 221)",
+   "Corner radius": "8px",
+   "Inner padding (around the text)": "8px"
+  },
+  "Map": {
+   "From left": 1,
+   "From top": 1,
+   "Width": 283,
+   "Height": 160
+  },
+  "Tags row": {
+   "From left": 13,
+   "From top": 13,
+   "Width": 259,
+   "Height": 44,
+   "Opacity": "0.5"
+  },
+  "Status tag": {
+   "From left": 13,
+   "From top": 13,
+   "Width": 70.8,
+   "Height": 20,
+   "Fill": "rgb(255, 255, 255)",
+   "Corner radius": "4px",
+   "Padding": "2 6 2 6",
+   "Shadow": "0px 0px 0px 1px inset rgb(208, 213, 221)",
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "500",
+   "Line height": "16px",
+   "Text colour": "rgb(16, 24, 40)"
+  },
+  "Launch date tag": {
+   "From left": 87.8,
+   "From top": 13,
+   "Width": 65.9,
+   "Height": 20,
+   "Fill": "rgb(255, 255, 255)",
+   "Corner radius": "4px",
+   "Padding": "2 6 2 6",
+   "Shadow": "0px 0px 0px 1px inset rgb(208, 213, 221)",
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "500",
+   "Line height": "16px",
+   "Text colour": "rgb(16, 24, 40)"
+  },
+  "Land use tag": {
+   "From left": 13,
+   "From top": 37,
+   "Width": 174.1,
+   "Height": 20,
+   "Fill": "rgb(255, 255, 255)",
+   "Corner radius": "4px",
+   "Padding": "2 6 2 6",
+   "Shadow": "0px 0px 0px 1px inset rgb(208, 213, 221)",
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "500",
+   "Line height": "16px",
+   "Text colour": "rgb(16, 24, 40)"
+  },
+  "Site name": {
+   "From left": 9,
+   "From top": 169,
+   "Width": 267,
+   "Height": 20,
+   "Font": "Inter",
+   "Text size": "14px",
+   "Text weight": "600",
+   "Line height": "20px",
+   "Text colour": "rgb(29, 41, 57)"
+  },
+  "Location": {
+   "From left": 9,
+   "From top": 189,
+   "Width": 267,
+   "Height": 18,
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "400",
+   "Line height": "18px",
+   "Text colour": "rgb(102, 112, 133)"
+  },
+  "Site area label": {
+   "From left": 9,
+   "From top": 215,
+   "Width": 106.8,
+   "Height": 18,
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "400",
+   "Line height": "18px",
+   "Text colour": "rgb(102, 112, 133)"
+  },
+  "Site area": {
+   "From left": 131.8,
+   "From top": 215,
+   "Width": 144.2,
+   "Height": 36,
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "600",
+   "Line height": "18px",
+   "Text colour": "rgb(29, 41, 57)"
+  },
+  "Plot ratio label": {
+   "From left": 9,
+   "From top": 255,
+   "Width": 106.8,
+   "Height": 18,
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "400",
+   "Line height": "18px",
+   "Text colour": "rgb(102, 112, 133)"
+  },
+  "Plot ratio": {
+   "From left": 131.8,
+   "From top": 255,
+   "Width": 144.2,
+   "Height": 18,
+   "Font": "Inter",
+   "Text size": "12px",
+   "Text weight": "600",
+   "Line height": "18px",
+   "Text colour": "rgb(29, 41, 57)"
+  },
+  "No map: grey box": {
+   "From left": 1,
+   "From top": 1,
+   "Width": 283,
+   "Height": 160,
+   "Fill": "rgb(234, 236, 240)"
+  },
+  "No map: text": {
+   "From left": 93.6,
+   "From top": 69,
+   "Width": 97.8,
+   "Height": 24,
+   "Font": "Inter",
+   "Text size": "16px",
+   "Text weight": "400",
+   "Line height": "24px",
+   "Text colour": "rgb(102, 112, 133)"
+  },
+  "Card, under the pointer": {
+   "Shadow": "0px 4px 8px -2px rgb(20, 20, 39) 10%, 0px 2px 4px -2px rgb(17, 17, 34) 6%"
+  },
+  "Tags row, under the pointer": {
+   "Opacity": "1"
+  }
+ },
+ "LoginButton": {
+  "Normal": {
+   "Width": 120,
+   "Height": 32,
+   "Padding": "6 10 6 10",
+   "Text from left": 39.5,
+   "Fill": "rgb(255, 159, 29)",
+   "Corner radius": "6px",
+   "Border width": "0px",
+   "Shadow": "0px 1px 3px 0px rgb(20, 20, 39) 10%, 0px 1px 2px 0px rgb(17, 17, 34) 6%",
+   "Font": "Inter",
+   "Text size": "14px",
+   "Text weight": "500",
+   "Line height": "20px",
+   "Text colour": "rgb(255, 255, 255)"
+  },
+  "Under the pointer": {
+   "Fill": "rgb(255, 187, 74)",
+   "Shadow": "0px 1px 3px 0px rgb(20, 20, 39) 10%, 0px 1px 2px 0px rgb(17, 17, 34) 6%",
+   "Text colour": "rgb(255, 255, 255)"
+  }
+ }
+}

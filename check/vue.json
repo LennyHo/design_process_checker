@@ -1,0 +1,23 @@
+{
+  "card": {"x":0,"y":0,"w":298,"h":410,"bg":"rgb(255, 255, 255)","border":"rgb(208, 213, 221)","borderWidth":"1px","innerPadding":"8px","radius":"8px","padding":"0px"},
+  "photo": {"x":1,"y":1,"w":296,"h":160,"bg":"rgb(255, 255, 255)"},
+  "tags": {"x":13,"y":13,"w":272,"h":44,"opacity":"0.5"},
+  "tagNew": {"x":13,"y":13,"w":37.9,"h":20,"font":"Inter","size":"12px","weight":"500","line":"16px","color":"rgb(255, 255, 255)","bg":"rgb(255, 159, 29)","radius":"4px","padding":"2px 6px"},
+  "tagPlain": {"x":54.9,"y":13,"w":125.1,"h":20,"font":"Inter","size":"12px","weight":"500","line":"16px","color":"rgb(16, 24, 40)","bg":"rgb(255, 255, 255)","radius":"4px","padding":"2px 6px","shadow":"rgb(208, 213, 221) 0px 0px 0px 1px inset"},
+  "tagLast": {"x":211.1,"y":37,"w":66.6,"h":20,"font":"Inter","size":"12px","weight":"500","line":"16px","color":"rgb(16, 24, 40)","bg":"rgb(255, 255, 255)","shadow":"rgb(208, 213, 221) 0px 0px 0px 1px inset"},
+  "name": {"x":9,"y":169,"w":280,"h":20,"font":"Inter","size":"14px","weight":"600","line":"20px","color":"rgb(29, 41, 57)"},
+  "address": {"x":9,"y":189,"w":280,"h":36,"font":"Inter","size":"12px","weight":"400","line":"18px","color":"rgb(102, 112, 133)"},
+  "label": {"x":9,"y":233,"w":132,"h":18,"font":"Inter","size":"12px","weight":"400","line":"18px","color":"rgb(102, 112, 133)"},
+  "helpIcon": {"x":96.4,"y":236,"w":12,"h":12},
+  "value": {"x":9,"y":251,"w":132,"h":48,"font":"Inter","size":"16px","weight":"700","line":"24px","color":"rgb(29, 41, 57)"},
+  "changeDown": {"x":9,"y":277.5,"w":44.1,"h":18,"font":"Inter","size":"11px","weight":"500","line":"16px","color":"rgb(255, 255, 255)","bg":"rgb(217, 45, 32)","radius":"4px","padding":"0px 5px 0px 3px"},
+  "changeNone": {"x":240.9,"y":255.5,"w":28,"h":18,"font":"Inter","size":"11px","weight":"500","line":"16px","color":"rgb(255, 255, 255)","bg":"rgb(71, 84, 103)","radius":"4px","padding":"0px 5px"},
+  "bar": {"x":9,"y":307,"w":280,"h":8,"bg":"rgb(234, 236, 240)","radius":"9999px","padding":"0px"},
+  "barSold": {"x":9,"y":307,"w":215.6,"h":8,"bg":"rgb(217, 45, 32)"},
+  "barLeft": {"x":224.6,"y":307,"w":64.4,"h":8,"bg":"rgb(3, 152, 85)"},
+  "sold": {"x":9,"y":315,"w":134.2,"h":18,"font":"Inter","size":"12px","weight":"600","line":"18px","color":"rgb(217, 45, 32)"},
+  "soldUnits": {"x":66.9,"y":317,"w":76.3,"h":15,"font":"Inter","size":"10px","weight":"600","line":"15px","color":"rgb(217, 45, 32)"},
+  "available": {"x":202.5,"y":315,"w":86.5,"h":15,"font":"Inter","size":"10px","weight":"600","line":"15px","color":"rgb(3, 152, 85)"},
+  "box": {"x":9,"y":341,"w":280,"h":60,"bg":"rgb(249, 250, 251)","border":"rgb(208, 213, 221)","borderWidth":"1px","radius":"6px","padding":"8px"},
+  "boxValue": {"x":18,"y":368,"w":123,"h":24,"font":"Inter","size":"16px","weight":"700","line":"24px","color":"rgb(29, 41, 57)"}
+}

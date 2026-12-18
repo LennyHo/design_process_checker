@@ -1,0 +1,287 @@
+import { Story } from '@storybook/addon-docs/blocks';
+import data from './components.json';
+import launchCard from '../src/LaunchCard.vue?raw';
+import loginButton from '../src/LoginButton.vue?raw';
+import glsCard from '../src/GlsCard.vue?raw';
+import styles from './tables.module.css';
+
+export const FIGMA = 'https://www.figma.com/design/RHXwLm2C1lMHgaaqJ9LSIs/design-system-testing?node-id=';
+export const InFigma = ({ c, children, button }) => c.figma ? <a href={FIGMA + c.figma.node} target="_blank" rel="noreferrer" className={button && styles.button}>{children}</a> : null;
+export const show = (v, spec) => (v === undefined ? 'None' : typeof v === 'number' ? `${v}px`
+  : spec === 'Padding' && /^[\d.]+( [\d.]+){3}$/.test(v) ? (([t, r, b, l]) => `${l === r ? `${l}px left and right` : `${l}px left, ${r}px right`}, ${t}px top and bottom`)(v.split(' '))
+  : v.replace(/rgb\((\d+), (\d+), (\d+)\)/g, (_, ...c) => `#${c.slice(0, 3).map((n) => Number(n).toString(16).padStart(2, '0')).join('').toUpperCase()}`));
+export const Result = ({ ok, fontOnly, none = 'Not built yet' }) => <span className={ok === null || (!ok && fontOnly) ? styles.none : ok ? styles.ok : styles.off}>{ok === null ? none : ok ? '✓ match' : fontOnly ? 'differs, font' : 'differs'}</span>;
+export const Page = ({ to, children, button }) => <a href={`./?path=/docs/${to}`} target="_top" className={button && styles.button}>{children}</a>;
+export const Total = ({ component, side, short }) => {
+  const rows = component.looks.flatMap((l) => l.rows);
+  if (rows[0][side] === null) return <Result ok={null} none={notYet(component)} />;
+  const n = rows.filter((r) => r[side]).length, font = rows.filter((r) => !r[side] && r.fontOnly).length;
+  return n + font < rows.length ? <><Result ok={false} /> {n} of {rows.length}</> : font ? <><Result ok /> {n} of {rows.length}{!short && <><br />{font} {font === 1 ? 'measurement differs' : 'measurements differ'}, only because of the font</>}</> : <><Result ok /> {n} of {rows.length}</>;
+};
+// A component with several states has one Spec check document for each, and an overview.
+export const notYet = (c) => (c.state ? 'Not measured yet' : 'Not built yet');
+export const docOf = (c) => `${c.name.toLowerCase()}--spec-check${c.state ? `-${c.state.toLowerCase().replaceAll(' ', '-')}` : ''}`;
+export const toDecide = (c) => c.differences.filter((d) => !d.fontOnly);
+
+export const Overview = () => (
+  <div className={styles.scroll}><table className={`${styles.table} ${styles.overview}`}>
+    <thead><tr>{['Component', 'Storybook and live', 'Figma and live', 'Figma and Storybook', 'Differences', 'For you to decide'].map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+    <tbody>{data.components.map((c) => (
+      <tr key={docOf(c)}>
+        <th scope="row"><div className={styles.stack}><Page to={docOf(c)} button>{c.name}{c.state && `: ${c.state}`}</Page><InFigma c={c} button>Figma ↗</InFigma></div></th>
+        <td><Total component={c} side="vueLive" short /></td><td><Total component={c} side="figmaLive" short /></td><td><Total component={c} side="vueFigma" short /></td>
+        <td style={{ minWidth: 200 }}>{c.differences.length ? <>
+          {toDecide(c).length === 0 ? `${c.differences.length}, only because of the font:` : `${c.differences.length}:`}
+          <ul style={{ paddingLeft: 16 }}>{c.differences.map((d) => <li key={d.look + d.spec}>{d.look}, {d.spec.toLowerCase()}: {d.vueLive ? gap(d) || 'differs in Figma' : 'differs in Storybook'}</li>)}</ul>
+        </> : c.looks[0].rows[0].figmaLive === null ? 'None in Storybook' : 'None'}</td>
+        <td>{toDecide(c).length ? [...new Set(toDecide(c).map((d) => d.spec))].join(', ') : c.state && c.looks[0].rows[0].figmaLive === null ? 'Nothing in Storybook' : c.looks[0].rows[0].figmaLive === null ? 'Approve it in Storybook, then it goes to Figma' : 'Nothing'}</td>
+      </tr>
+    ))}</tbody>
+  </table></div>
+);
+
+export const gap = (r) => {
+  if (typeof r.live !== 'number' || typeof r.figma !== 'number') return '';
+  const by = Math.round((r.figma - r.live) * 10) / 10;
+  const words = { Width: ['narrower', 'wider'], Height: ['shorter', 'taller'], 'From left': ['further left', 'further right'], 'From top': ['higher', 'lower'] }[r.spec] ?? ['smaller', 'larger'];
+  return by === 0 ? 'None' : `${Math.abs(by)}px ${words[by < 0 ? 0 : 1]} in Figma`;
+};
+export const Value = ({ value, spec, from }) => from ? <div className={styles.written}>{from.code.map((t) => <code key={t}>{t}</code>)}{from.why && <span>{from.why}</span>}<strong>{show(value, spec)}</strong></div> : show(value, spec);
+export const Rows = ({ rows, differences, none }) => (
+  <div className={styles.scroll}><table className={`${styles.table} ${styles.values}`}>
+    <thead><tr>{[differences ? 'What' : 'Spec', 'Live', 'Storybook', 'Figma', 'Storybook and live', 'Figma and live', differences && 'Difference', differences && 'Why'].filter(Boolean).map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+    <tbody>{rows.map((r, i) => (
+      <tr key={i}>
+        <th scope="row">{differences ? `${r.look}: ${r.spec.toLowerCase()}` : r.spec}</th><td><Value value={r.live} spec={r.spec} from={r.liveCode} /></td><td><Value value={r.vue} spec={r.spec} from={r.vueCode} /></td><td>{r.figmaLive === null ? '' : show(r.figma, r.spec)}</td>
+        <td><Result ok={r.vueLive} /></td><td><Result ok={r.figmaLive} fontOnly={r.fontOnly} none={none} /></td>{differences && <><td>{gap(r)}</td><td>{r.why}</td></>}
+      </tr>
+    ))}</tbody>
+  </table></div>
+);
+
+export const pictures = import.meta.glob('./pictures/*.png', { eager: true, query: '?url', import: 'default' });
+export const Picture = ({ name, alt, width, plain }) => <img src={pictures[`./pictures/${name}.png`]} alt={alt} loading="lazy" className={plain ? undefined : styles.picture} style={width && { width, maxWidth: '100%' }} />;
+export const Zoom = ({ name, ...rest }) => <a href={pictures[`./pictures/${name}.png`]} target="_blank" rel="noreferrer" title="Open full size"><Picture name={name} {...rest} /></a>;
+export const closeUps = {
+  LaunchCard: [
+    { name: 'badge', what: 'Red change badge. Look at the % sign', live: 44.125, figma: 43, node: '358-1415' },
+    { name: 'units', what: 'Units available text. Look at the two 1s', live: 86.516, figma: 88, node: '358-1437' },
+  ],
+};
+export const CloseUps = ({ name }) => closeUps[name] ? (
+  <>
+    <h3>See it up close</h3>
+    <p>All are shown 4 times larger, at the same scale.</p>
+    <table className={styles.table}>
+      <thead><tr>{['What', 'Where', 'Width', 'Picture', 'Check it yourself'].map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+      <tbody>{closeUps[name].flatMap((c) => ['live', 'figma'].map((side) => (
+        <tr key={c.name + side} style={{ background: 'none' }}>
+          {side === 'live' && <th scope="rowgroup" rowSpan={2}>{c.what}</th>}
+          <td>{side === 'live' ? 'Live site' : 'Figma'}</td><td>{Math.round(c[side] * 10) / 10}px</td>
+          <td><Picture name={`${side}-close-${c.name}`} width={c[side] * 4} plain alt={`${c.what}, ${side === 'live' ? 'on the live site' : 'in Figma'}`} /></td>
+          <td>{side === 'live' ? sources[name].live.where : <a href={FIGMA + c.node} target="_blank" rel="noreferrer">Open this layer in Figma</a>}</td>
+        </tr>
+      )))}</tbody>
+    </table>
+  </>
+) : null;
+export const Facts = ({ rows }) => <table className={styles.table}><tbody>{rows.map(([what, text]) => <tr key={what}><th scope="row">{what}</th><td>{text}</td></tr>)}</tbody></table>;
+export const site = <a href="https://rea-insight.com/" target="_blank" rel="noreferrer">rea-insight.com</a>;
+export const onCard = <>{site}, home page, the Lucerne Grand card</>;
+
+export const proofs = {
+  // row: the measurement behind the style in the red box. name: its class on the live site.
+  // figma: the layer that uses the same style, its picture in Dev Mode, and the line Dev Mode shows.
+  LaunchCard: { row: ['Card', 'Inner padding (around the text)'], name: 'p-8px', figma: { picture: 'dev-LaunchCard-body', node: '358-1402', variable: 'space/sm', code: 'padding: var(--space-sm);', why: 'The box in the picture shows the number, 8 on every side' } },
+  LoginButton: { row: ['Normal', 'Fill'], name: 'bg-secondary-400', figma: { picture: 'dev-LoginButton-normal', node: '385-1415', variable: 'login-button/fill', code: 'background: var(--color-login-button-fill);', why: 'For a colour, Dev Mode shows the name of the variable. Its value was read from the file' } },
+  GlsCard: { row: ['Card', 'Corner radius'], name: 'rounded-lg', figma: { picture: 'dev-radius-sm', node: '2-488', variable: 'radius/sm', code: 'border-radius: var(--radius-sm);', why: 'The card is not in Figma yet. This is the variable it will use, on the sample square of the Foundation sheet. The box in the picture shows 8 at every corner', value: '8px' } },
+};
+export const SameValue = ({ c }) => {
+  const p = proofs[c.name], [look, spec] = p.row;
+  const r = c.looks.find((l) => l.name === look).rows.find((x) => x.spec === spec);
+  return (
+    <>
+      <p>Each side uses its own name, so the names never match. The value does.</p>
+      <table className={styles.table}>
+        <thead><tr>{['', 'Name in the code', 'Exact code behind that name', 'What it means', 'Final value'].map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+        <tbody>
+          <tr><th scope="row">Live site</th><td><code>{p.name}</code></td><td>{r.liveCode.code.map((t) => <code key={t} style={{ display: 'block' }}>{t}</code>)}</td><td>{r.liveCode.why}</td><td>{show(r.live, spec)}</td></tr>
+          <tr><th scope="row">Storybook</th><td><code>{c.token[0].token}</code></td><td>{c.token.map((t) => <code key={t.token} style={{ display: 'block' }}>{t.token}: {t.value}</code>)}</td><td>The value is written in the design system, in the file below</td><td>{show(r.vue, spec)} <Result ok={r.vueLive} /></td></tr>
+          <tr><th scope="row">Figma</th><td><code>{p.figma.variable}</code></td><td><code>{p.figma.code}</code></td><td>{p.figma.why}</td><td>{p.figma.value ?? show(r.figma, spec)} <Result ok={p.figma.value ? p.figma.value === show(r.live, spec) : r.figmaLive} /></td></tr>
+        </tbody>
+      </table>
+      <p>The line in the design system, in a red box:</p>
+      {c.token.map((t) => (
+        <div className={styles.file} key={t.token}>
+          <header><code>{t.file}, line {t.line}</code><a className={styles.button} href={`vscode://file/${t.file}:${t.line}`}>Open in VS Code</a></header>
+          {t.lines.map((l) => <div key={l.n} className={l.n === t.line ? styles.hit : undefined}><span>{l.n}</span><span>{l.text.trim()}</span></div>)}
+        </div>
+      ))}
+      <p>The same value in three places. Chrome's Computed tab shows it for the live site and Storybook, and Dev Mode shows it for Figma. Click a picture to open it full size.</p>
+      <table className={styles.table}><thead><tr><th scope="col">Live site</th><th scope="col">Storybook</th><th scope="col">Figma Dev Mode</th></tr></thead><tbody><tr style={{ background: 'none' }}>
+        {['live', 'vue'].map((side) => <td key={side}><Zoom name={`computed-${side}-${c.name}`} width={260} alt={`Computed value, ${side === 'live' ? 'on the live site' : 'in Storybook'}`} /></td>)}
+        <td><Zoom name={p.figma.picture} width={220} alt="The same value in Figma Dev Mode" /><a className={styles.button} href={FIGMA + p.figma.node} target="_blank" rel="noreferrer">Open this layer ↗</a></td>
+      </tr></tbody></table>
+    </>
+  );
+};
+
+export const layers = {
+  // Each part's layers in Figma: the picture, the layer in the file, and what it is when there are two.
+  LaunchCard: {
+    'Card': [['card', '358-1389', 'The card'], ['body', '358-1402', 'Around the text']],
+    'Photo': [['photo', '358-1390']],
+    'Tags row': [['tags', '358-1391']],
+    'New tag': [['tagNew', '358-1392', 'The tag'], ['tagNew-text', 'I358-1392;357-1398', 'Its text']],
+    'Tenure tag': [['tagPlain', '358-1394', 'The tag'], ['tagPlain-text', 'I358-1394;357-1396', 'Its text']],
+    'Completion tag': [['tagLast', '358-1400', 'The tag'], ['tagLast-text', 'I358-1400;357-1396', 'Its text']],
+    'Project name': [['name', '358-1404']],
+    'Address': [['address', '358-1405']],
+    'Sale RealValue label': [['label', '358-1409']],
+    'Help icon': [['helpIcon', '358-1410']],
+    'Sale price': [['value', '358-1413']],
+    'Red change badge': [['changeDown', '358-1415', 'The badge'], ['changeDown-text', 'I358-1415;357-1412', 'Its text']],
+    'Grey change badge': [['changeNone', '358-1427', 'The badge'], ['changeNone-text', 'I358-1427;357-1404', 'Its text']],
+    'Sales bar': [['bar', '405-1426']],
+    'Sold share': [['barSold', 'I405-1426;405-1406']],
+    'Available share': [['barLeft', 'I405-1426;405-1407']],
+    'Sold text': [['sold', '358-1435']],
+    'Units sold text': [['soldUnits', '358-1436']],
+    'Units available text': [['available', '358-1437']],
+    'Transactions panel': [['panel', '358-1438']],
+    'Transactions number': [['number', '358-1444']],
+  },
+  LoginButton: {
+    'Normal': [['normal', '385-1415', 'The button'], ['normal-text', '385-1416', 'Its text']],
+    'Under the pointer': [['hover', '385-1417']],
+  },
+};
+export const PartPictures = ({ name, look, state, layer }) => {
+  const other = state && state !== 'Default', id = other ? `${name}-${state.replaceAll(' ', '-')}` : name;
+  const file = look.replace(/[^A-Za-z]+/g, '-');
+  const shots = look === 'Card' ? [[file, 'The card'], ['Card-inner', 'Around the text']] : [[file]];
+  return (
+    <div className={styles.scroll}><table className={`${styles.table} ${styles.parts}`}>
+      <thead><tr><th scope="col">Live site, Chrome Inspect</th><th scope="col">Storybook, Chrome Inspect</th><th scope="col">Figma, Dev Mode</th></tr></thead>
+      <tbody><tr>
+        {['live', 'vue'].map((side) => <td key={side}><div className={styles.side}>{shots.map(([pic, what]) => <div key={pic}>{what && <span>{what}</span>}<Zoom name={`part-${side}-${id}-${pic}`} alt={`${look} in Chrome Inspect, ${side === 'live' ? 'on the live site' : 'in Storybook'}${what ? `: ${what.toLowerCase()}` : ''}`} /></div>)}</div></td>)}
+        <td>{other ? layer ? <><p style={{ marginTop: 0 }}>The same layer as in Default, with this state's content. The numbers are in the table below.</p><a className={styles.button} href={FIGMA + encodeURIComponent(layer.replaceAll(':', '-'))} target="_blank" rel="noreferrer">Open layer ↗</a></> : 'Not measured in this state yet.' : layers[name] ? <div className={styles.side}>{layers[name][look].map(([pic, node, what]) => <div key={pic}>{what && <span>{what}</span>}<Zoom name={`dev-${name}-${pic}`} alt={`${look} in Figma Dev Mode${what ? `: ${what.toLowerCase()}` : ''}`} /><a className={styles.button} href={FIGMA + encodeURIComponent(node)} target="_blank" rel="noreferrer">Open layer ↗</a></div>)}</div> : 'Not built yet. Pictures come after you approve it in Storybook.'}</td>
+      </tr></tbody>
+    </table></div>
+  );
+};
+
+export const sources = {
+  // marked: what the red box shows. line: text to look for in the Vue file, so the line number stays right.
+  LaunchCard: {
+    live: { width: 240, where: onCard, element: '<div class="p-8px flex-grow">', marked: 'p-8px is the space around the text, 8px' },
+    story: 'launchcard--default', file: 'src/LaunchCard.vue', code: launchCard, line: 'sm:p-(--space-sm)', marked: 'p-(--space-sm) is the space around the text, 8px',
+    figmaNote: '. The photo is a drawing on purpose',
+  },
+  GlsCard: {
+    live: { width: 240, where: <>{site}, home page, Upcoming GLS on the right, the Brickland Close card</>, element: '<div class="… border rounded-lg border-gray-300 hover:shadow-md bg-white">', marked: 'rounded-lg is the corner radius, 8px' },
+    story: 'glscard--default', file: 'src/GlsCard.vue', code: glsCard, line: 'rounded-(--radius-sm)', marked: 'rounded-(--radius-sm) is the corner radius, 8px',
+  },
+  LoginButton: {
+    live: { width: 144, where: <>{site}, home page, top right corner</>, element: '<button type="button" class="… bg-secondary-400 hover:bg-secondary-300 …">', marked: 'bg-secondary-400 is the orange fill, #FF9F1D' },
+    story: 'loginbutton--default', file: 'src/LoginButton.vue', code: loginButton, line: 'bg-(--color-login-button-fill)', marked: 'bg-(--color-login-button-fill) is the orange fill, #FF9F1D',
+  },
+};
+export const Sources = ({ name }) => {
+  const s = sources[name];
+  const c = data.components.find((x) => x.name === name);
+  const lines = s.code.split(/\r?\n/);
+  const at = lines.findIndex((l) => l.includes(s.line));
+  return (
+    <>
+      <h3>1. Live website</h3>
+      <p>Click a picture to open it full size.</p>
+      <Facts rows={[
+        ['Where it is on the page', <>{s.live.where}<Zoom name={`live-page-${name}`} width={480} alt={`The live home page with the ${name} in a red box`} /></>],
+        ['Up close', <Zoom name={`live-${name}`} width={s.live.width} alt={`${name} on the live website`} />],
+        ['In Chrome Inspect', <Zoom name={`inspect-live-${name}`} width={720} alt={`Chrome Inspect on the live ${name}`} />],
+        ['Line in the red box', <code>{s.live.element}</code>], ['What it says', s.live.marked],
+      ]} />
+      <p>This is the page as Chrome receives it: right click it, then Inspect. REA’s original Vue files are not visible from outside.</p>
+      <h3>2. Storybook (Vue)</h3>
+      <Picture name={`inspect-vue-${name}`} alt={`Chrome Inspect on the Storybook ${name}`} />
+      <Facts rows={[['Where', <a href={`./?path=/story/${s.story}`} target="_top">This story in Storybook</a>], ['Vue file', <code>{s.file}, line {at + 1}</code>], ['What it says', s.marked]]} />
+      <div className={styles.code}>{`${at + 1}  ${lines[at].trim()}`}</div>
+      <h3>Why the names differ but the value is the same</h3>
+      <SameValue c={c} />
+      <h3>3. Figma</h3>
+      {c.figma ? <>
+        {pictures[`./pictures/figma-${name}.png`] && <Picture name={`figma-${name}`} alt={`${name} in Figma`} width={Math.round(c.looks[0].rows.find((r) => r.spec === 'Width').live * 1.05)} />}
+        <Facts rows={[['Where', <><InFigma c={c}>design system testing</InFigma>, page Components, component {c.figma.name}{s.figmaNote}</>]]} />
+      </> : <p>Not built yet. It is made in Figma after you approve it in Storybook.</p>}
+    </>
+  );
+};
+
+export const StateSources = ({ c, story, about }) => {
+  const id = `${c.name}-${c.state.replaceAll(' ', '-')}`;
+  return (
+    <>
+      <h3>1. Live website</h3>
+      <p>Click a picture to open it full size.</p>
+      <Facts rows={[
+        ['Where it is on the page', <>{site}, home page, the {c.title} card<Zoom name={`live-page-${id}`} width={480} alt={`The live home page with the ${c.title} card in a red box`} /></>],
+        ['Up close', <Zoom name={`live-${id}`} width={240} alt={`The ${c.title} card on the live website`} />],
+        ['What is different in this state', about],
+      ]} />
+      <h3>2. Storybook (Vue)</h3>
+      <Facts rows={[['Where', <a href={`./?path=/story/${story}`} target="_top">This story in Storybook</a>], ['Vue file', <><code>{sources[c.name].file}</code>, the same file as Default</>], ['Code and names', <><Page to={docOf({ ...c, state: 'Default' })}>The Default document</Page> shows the code in Chrome Inspect, and why the names differ but the value is the same</>]]} />
+      <h3>3. Figma</h3>
+      <Picture name={`figma-${id}`} alt={`${c.name}, ${c.state}, in Figma`} width={313} />
+      <Facts rows={[['Where', <><InFigma c={c}>design system testing</InFigma>, page Components, on the {c.figma.name} sheet, example {c.state}</>], ['What it is', <>A copy of the {c.figma.name} component with its own settings switched, so it changes when the component changes</>]]} />
+    </>
+  );
+};
+/** The Spec check overview of a component with several states: the status of each, with a link to its own document. */
+export const States = ({ name, stories }) => {
+  const all = data.components.filter((x) => x.name === name);
+  return (
+    <>
+      <p className={styles.buttons}><Page to="spec-check--docs" button>All components</Page><InFigma c={all[0]} button>Figma ↗</InFigma></p>
+      <h2>Status</h2>
+      <div className={styles.scroll}><table className={`${styles.table} ${styles.overview}`}>
+        <thead><tr>{['State', 'Live card', 'Storybook and live', 'Figma and live', 'Figma and Storybook', 'Differences'].map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+        <tbody>{all.map((c) => (
+          <tr key={c.state}>
+            <th scope="row"><Page to={docOf(c)} button>{c.state}</Page></th><td>{c.title ?? 'Lucerne Grand'}</td>
+            <td><Total component={c} side="vueLive" short /></td><td><Total component={c} side="figmaLive" short /></td><td><Total component={c} side="vueFigma" short /></td>
+            <td>{!c.differences.length ? (c.looks[0].rows[0].figmaLive === null ? 'None in Storybook' : 'None') : toDecide(c).length ? `${toDecide(c).length} to decide` : `${c.differences.length}, only because of the font`}</td>
+          </tr>
+        ))}</tbody>
+      </table></div>
+      <h2>The states</h2>
+      <div className={styles.states}>{all.map((c, i) => <section key={c.state}><h3>{c.state}</h3><Story of={stories[i]} /><Page to={docOf(c)} button>Open its spec check</Page></section>)}</div>
+    </>
+  );
+};
+
+export const Component = ({ name, state, stories, story, about }) => {
+  const c = data.components.find((x) => x.name === name && x.state === state), other = state && state !== 'Default';
+  return (
+    <>
+      <p className={styles.buttons}><Page to="spec-check--docs" button>All components</Page>{state && <Page to={docOf({ name })} button>{name} overview</Page>}{c.figma && <><InFigma c={c} button>Figma ↗</InFigma></>}</p>
+      <div className={styles.looks}>{stories.map((s, i) => <Story key={i} of={s} />)}</div>
+      <h2>Status</h2>
+      <table className={styles.table}><tbody>
+        <tr><th scope="row">Storybook and the live site</th><td><Total component={c} side="vueLive" /></td></tr>
+        <tr><th scope="row">Figma and the live site</th><td><Total component={c} side="figmaLive" /></td></tr>
+        <tr><th scope="row">Figma and Storybook</th><td><Total component={c} side="vueFigma" /></td></tr>
+      </tbody></table>
+      <h2>Differences</h2>
+      {c.differences.length ? <Rows rows={c.differences} differences /> : <p>Nothing.</p>}
+      {!other && <CloseUps name={name} />}
+      <h2>Where each side comes from</h2>
+      {other ? <StateSources c={c} story={story} about={about} /> : <Sources name={name} />}
+      <h2>Every value</h2>
+      <p>In each box: the style exactly as it is written in the code, what it means, and the final value in bold. The live code is copied from Chrome and never changed.</p>
+      <p>A box with only a number has no code behind it. The value comes from the layout, such as how long a text is, so it was measured.</p>
+      <p>Chrome Inspect and Figma Dev Mode show one element at a time: the card's picture says nothing about the text inside it. So every part has its own pictures. Figma shows the name of a variable, and the table under the pictures shows its value.</p>
+      {c.looks.map((l) => <section key={l.name}><h3>{l.name}</h3><PartPictures name={name} look={l.name} state={state} layer={l.layer} /><Rows rows={l.rows} none={notYet(c)} /></section>)}
+    </>
+  );
+};

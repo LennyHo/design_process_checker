@@ -1,0 +1,3075 @@
+{
+ "LoginButton": {
+  "Normal": {
+   "Width": {
+    "code": [
+     "min-width: var(--login-button-min-width)"
+    ],
+    "why": "--login-button-min-width is 120px in the design system (semantic.css, line 159)"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Padding": {
+    "code": [
+     "padding-block: var(--space-6)",
+     "padding-inline: var(--login-button-padding)"
+    ],
+    "why": "--space-6 is 6px in the design system (primitives.css, line 103). --login-button-padding is 10px in the design system (semantic.css, line 158)"
+   },
+   "Text from left": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--color-login-button-fill)"
+    ],
+    "why": "--color-login-button-fill is #FF9F1D in the design system (semantic.css, line 113)"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius: var(--radius-panel)"
+    ],
+    "why": "--radius-panel is 6px in the design system (semantic.css, line 131)"
+   },
+   "Border width": {
+    "code": [
+     "border-width: 0px"
+    ],
+    "why": "0 means none"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "Text size": {
+    "code": [
+     "font-size: var(--typography-button-small-font-size)"
+    ],
+    "why": "--typography-button-small-font-size is 14px in the design system (semantic.css, line 231)"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight: var(--typography-button-small-font-weight)"
+    ],
+    "why": "--typography-button-small-font-weight is 500 in the design system (semantic.css, line 232). 500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height: var(--typography-button-small-line-height)"
+    ],
+    "why": "--typography-button-small-line-height is 20px in the design system (semantic.css, line 233)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   }
+  },
+  "Under the pointer": {
+   "Fill": {
+    "code": [
+     "background-color: var(--color-login-button-fill-hover)"
+    ],
+    "why": "--color-login-button-fill-hover is #FFBB4A in the design system (semantic.css, line 114)"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   }
+  }
+ },
+ "GlsCard": {
+  "No map: grey box": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [
+     "height: var(--size-card-photo)"
+    ],
+    "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--color-gls-card-map-empty)"
+    ],
+    "why": "--color-gls-card-map-empty is #EAECF0 in the design system (semantic.css, line 115)"
+   }
+  },
+  "No map: text": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-body-font-size) …"
+    ],
+    "why": "--typography-body-font-size is 16px in the design system (semantic.css, line 171)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-body-font-weight) …"
+    ],
+    "why": "--typography-body-font-weight is 400 in the design system (semantic.css, line 172). 400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-body-line-height) …"
+    ],
+    "why": "--typography-body-line-height is 24px in the design system (semantic.css, line 173)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "Card": {
+   "Width": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 285px = 285px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--ui-bg)"
+    ],
+    "why": "--ui-bg points at --color-surface-card, which is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "Border width": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Border colour": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius: var(--radius-sm)"
+    ],
+    "why": "--radius-sm is 8px in the design system (semantic.css, line 125)"
+   },
+   "Inner padding (around the text)": {
+    "code": [
+     "padding-top: var(--space-sm)",
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "Map": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 283px = 283px"
+   },
+   "Height": {
+    "code": [
+     "height: var(--size-card-photo)"
+    ],
+    "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
+   }
+  },
+  "Tags row": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Opacity": {
+    "code": [
+     "opacity: 50%"
+    ],
+    "why": "50% means 50% visible, so the map or photo shows through"
+   }
+  },
+  "Status tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "Padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "Text size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   }
+  },
+  "Launch date tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "Padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "Text size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   }
+  },
+  "Land use tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "Padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "Text size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   }
+  },
+  "Site name": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-label-small-font-family) …"
+    ],
+    "why": "--typography-label-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 200)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-label-small-font-size) …"
+    ],
+    "why": "--typography-label-small-font-size is 14px in the design system (semantic.css, line 201)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-label-small-font-weight) …"
+    ],
+    "why": "--typography-label-small-font-weight is 600 in the design system (semantic.css, line 202). 600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-label-small-line-height) …"
+    ],
+    "why": "--typography-label-small-line-height is 20px in the design system (semantic.css, line 203)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "Location": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "Site area label": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width: calc(2 / 5 * 100%)"
+    ],
+    "why": "40% of the room it has. 40% of 267px = 106.8px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "Site area": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-family) …"
+    ],
+    "why": "--typography-caption-small-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 210)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-size) …"
+    ],
+    "why": "--typography-caption-small-strong-font-size is 12px in the design system (semantic.css, line 211)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-weight) …"
+    ],
+    "why": "--typography-caption-small-strong-font-weight is 600 in the design system (semantic.css, line 212). 600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-line-height) …"
+    ],
+    "why": "--typography-caption-small-strong-line-height is 18px in the design system (semantic.css, line 213)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "Plot ratio label": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width: calc(2 / 5 * 100%)"
+    ],
+    "why": "40% of the room it has. 40% of 267px = 106.8px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "Plot ratio": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-family) …"
+    ],
+    "why": "--typography-caption-small-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 210)"
+   },
+   "Text size": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-size) …"
+    ],
+    "why": "--typography-caption-small-strong-font-size is 12px in the design system (semantic.css, line 211)"
+   },
+   "Text weight": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-weight) …"
+    ],
+    "why": "--typography-caption-small-strong-font-weight is 600 in the design system (semantic.css, line 212). 600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-line-height) …"
+    ],
+    "why": "--typography-caption-small-strong-line-height is 18px in the design system (semantic.css, line 213)"
+   },
+   "Text colour": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "Card, under the pointer": {
+   "Shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "Tags row, under the pointer": {
+   "Opacity": {
+    "code": [
+     "opacity: 100%"
+    ],
+    "why": "Fully visible"
+   }
+  }
+ },
+ "LaunchCard": {
+  "card": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--ui-bg)"
+    ],
+    "why": "--ui-bg points at --color-surface-card, which is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-sm)"
+    ],
+    "why": "--radius-sm is 8px in the design system (semantic.css, line 125)"
+   },
+   "padding": {
+    "code": [
+     "padding: 0"
+    ],
+    "why": "0 means none"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "innerPadding": {
+    "code": [
+     "padding-top: var(--space-sm)",
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height: var(--size-card-photo)"
+    ],
+    "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity: 50%"
+    ],
+    "why": "50% means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-tag-new)"
+    ],
+    "why": "--color-launch-card-tag-new is #FF9F1D in the design system (semantic.css, line 106)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-label-small-font-family) …"
+    ],
+    "why": "--typography-label-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 200)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-label-small-font-size) …"
+    ],
+    "why": "--typography-label-small-font-size is 14px in the design system (semantic.css, line 201)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-label-small-font-weight) …"
+    ],
+    "why": "--typography-label-small-font-weight is 600 in the design system (semantic.css, line 202). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-label-small-line-height) …"
+    ],
+    "why": "--typography-label-small-line-height is 20px in the design system (semantic.css, line 203)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-down)"
+    ],
+    "why": "--color-trend-down is #D92D20 in the design system (semantic.css, line 108)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)",
+     "padding-left: var(--change-badge-padding-icon)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-none)"
+    ],
+    "why": "--color-trend-none is #475467 in the design system (semantic.css, line 109)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
+   }
+  },
+  "bar": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-progress)"
+    ],
+    "why": "--size-progress is 8px in the design system (semantic.css, line 143)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-track)"
+    ],
+    "why": "--color-sales-track is #EAECF0 in the design system (semantic.css, line 112)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-full)"
+    ],
+    "why": "--radius-full is 9999px in the design system (semantic.css, line 132). Far bigger than the element, so the ends are fully round"
+   },
+   "padding": {
+    "code": [
+     "padding: 0"
+    ],
+    "why": "0 means none"
+   }
+  },
+  "barSold": {
+   "w": {
+    "code": [
+     "width: 77.0175%"
+    ],
+    "why": "77.0175% of the room it has. 77.0175% of 280px = 215.65px"
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "barLeft": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-available)"
+    ],
+    "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
+   }
+  },
+  "sold": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-family) …"
+    ],
+    "why": "--typography-caption-small-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 210)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-size) …"
+    ],
+    "why": "--typography-caption-small-strong-font-size is 12px in the design system (semantic.css, line 211)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-weight) …"
+    ],
+    "why": "--typography-caption-small-strong-font-weight is 600 in the design system (semantic.css, line 212). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-line-height) …"
+    ],
+    "why": "--typography-caption-small-strong-line-height is 18px in the design system (semantic.css, line 213)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "soldUnits": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-family) …"
+    ],
+    "why": "--typography-micro-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 225)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-size) …"
+    ],
+    "why": "--typography-micro-strong-font-size is 10px in the design system (semantic.css, line 226)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-weight) …"
+    ],
+    "why": "--typography-micro-strong-font-weight is 600 in the design system (semantic.css, line 227). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-micro-strong-line-height) …"
+    ],
+    "why": "--typography-micro-strong-line-height is 15px in the design system (semantic.css, line 228)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "available": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-family) …"
+    ],
+    "why": "--typography-micro-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 225)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-size) …"
+    ],
+    "why": "--typography-micro-strong-font-size is 10px in the design system (semantic.css, line 226)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-weight) …"
+    ],
+    "why": "--typography-micro-strong-font-weight is 600 in the design system (semantic.css, line 227). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-micro-strong-line-height) …"
+    ],
+    "why": "--typography-micro-strong-line-height is 15px in the design system (semantic.css, line 228)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-available)"
+    ],
+    "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-panel)"
+    ],
+    "why": "--color-launch-card-panel is #F9FAFB in the design system (semantic.css, line 104)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-panel)"
+    ],
+    "why": "--radius-panel is 6px in the design system (semantic.css, line 131)"
+   },
+   "padding": {
+    "code": [
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  }
+ },
+ "LaunchCard Price Up": {
+  "card": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--ui-bg)"
+    ],
+    "why": "--ui-bg points at --color-surface-card, which is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-sm)"
+    ],
+    "why": "--radius-sm is 8px in the design system (semantic.css, line 125)"
+   },
+   "padding": {
+    "code": [
+     "padding: 0"
+    ],
+    "why": "0 means none"
+   },
+   "innerPadding": {
+    "code": [
+     "padding-top: var(--space-sm)",
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height: var(--size-card-photo)"
+    ],
+    "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity: 50%"
+    ],
+    "why": "50% means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-tag-new)"
+    ],
+    "why": "--color-launch-card-tag-new is #FF9F1D in the design system (semantic.css, line 106)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-label-small-font-family) …"
+    ],
+    "why": "--typography-label-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 200)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-label-small-font-size) …"
+    ],
+    "why": "--typography-label-small-font-size is 14px in the design system (semantic.css, line 201)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-label-small-font-weight) …"
+    ],
+    "why": "--typography-label-small-font-weight is 600 in the design system (semantic.css, line 202). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-label-small-line-height) …"
+    ],
+    "why": "--typography-label-small-line-height is 20px in the design system (semantic.css, line 203)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-up)"
+    ],
+    "why": "--color-trend-up is #039855 in the design system (semantic.css, line 107)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)",
+     "padding-left: var(--change-badge-padding-icon)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-none)"
+    ],
+    "why": "--color-trend-none is #475467 in the design system (semantic.css, line 109)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
+   }
+  },
+  "bar": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-progress)"
+    ],
+    "why": "--size-progress is 8px in the design system (semantic.css, line 143)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-track)"
+    ],
+    "why": "--color-sales-track is #EAECF0 in the design system (semantic.css, line 112)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-full)"
+    ],
+    "why": "--radius-full is 9999px in the design system (semantic.css, line 132). Far bigger than the element, so the ends are fully round"
+   },
+   "padding": {
+    "code": [
+     "padding: 0"
+    ],
+    "why": "0 means none"
+   }
+  },
+  "barSold": {
+   "w": {
+    "code": [
+     "width: 17.4528%"
+    ],
+    "why": "17.4528% of the room it has. 17.4528% of 280px = 48.87px"
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "barLeft": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-sales-available)"
+    ],
+    "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
+   }
+  },
+  "sold": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-family) …"
+    ],
+    "why": "--typography-caption-small-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 210)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-size) …"
+    ],
+    "why": "--typography-caption-small-strong-font-size is 12px in the design system (semantic.css, line 211)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-font-weight) …"
+    ],
+    "why": "--typography-caption-small-strong-font-weight is 600 in the design system (semantic.css, line 212). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-strong-line-height) …"
+    ],
+    "why": "--typography-caption-small-strong-line-height is 18px in the design system (semantic.css, line 213)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "soldUnits": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-family) …"
+    ],
+    "why": "--typography-micro-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 225)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-size) …"
+    ],
+    "why": "--typography-micro-strong-font-size is 10px in the design system (semantic.css, line 226)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-weight) …"
+    ],
+    "why": "--typography-micro-strong-font-weight is 600 in the design system (semantic.css, line 227). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-micro-strong-line-height) …"
+    ],
+    "why": "--typography-micro-strong-line-height is 15px in the design system (semantic.css, line 228)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-sold)"
+    ],
+    "why": "--color-sales-sold is #D92D20 in the design system (semantic.css, line 110)"
+   }
+  },
+  "available": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-family) …"
+    ],
+    "why": "--typography-micro-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 225)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-size) …"
+    ],
+    "why": "--typography-micro-strong-font-size is 10px in the design system (semantic.css, line 226)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-micro-strong-font-weight) …"
+    ],
+    "why": "--typography-micro-strong-font-weight is 600 in the design system (semantic.css, line 227). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-micro-strong-line-height) …"
+    ],
+    "why": "--typography-micro-strong-line-height is 15px in the design system (semantic.css, line 228)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-sales-available)"
+    ],
+    "why": "--color-sales-available is #039855 in the design system (semantic.css, line 111)"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-panel)"
+    ],
+    "why": "--color-launch-card-panel is #F9FAFB in the design system (semantic.css, line 104)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-panel)"
+    ],
+    "why": "--radius-panel is 6px in the design system (semantic.css, line 131)"
+   },
+   "padding": {
+    "code": [
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  }
+ },
+ "LaunchCard No Sales Data": {
+  "card": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--ui-bg)"
+    ],
+    "why": "--ui-bg points at --color-surface-card, which is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-sm)"
+    ],
+    "why": "--radius-sm is 8px in the design system (semantic.css, line 125)"
+   },
+   "padding": {
+    "code": [
+     "padding: 0"
+    ],
+    "why": "0 means none"
+   },
+   "innerPadding": {
+    "code": [
+     "padding-top: var(--space-sm)",
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width: 100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height: var(--size-card-photo)"
+    ],
+    "why": "--size-card-photo is 160px in the design system (semantic.css, line 145)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity: 50%"
+    ],
+    "why": "50% means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-tag-new)"
+    ],
+    "why": "--color-launch-card-tag-new is #FF9F1D in the design system (semantic.css, line 106)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: var(--space-2)",
+     "padding-inline: var(--space-6)"
+    ],
+    "why": "--space-2 is 2px in the design system (primitives.css, line 101). --space-6 is 6px in the design system (primitives.css, line 103)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-font-family) …"
+    ],
+    "why": "--typography-body-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 170)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-font-size)"
+    ],
+    "why": "--typography-tag-font-size is 12px in the design system (semantic.css, line 216)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-font-weight)"
+    ],
+    "why": "--typography-tag-font-weight is 500 in the design system (semantic.css, line 217). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-line-height)"
+    ],
+    "why": "--typography-tag-line-height is 16px in the design system (semantic.css, line 218)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-tag-text)"
+    ],
+    "why": "--color-launch-card-tag-text is #101828 in the design system (semantic.css, line 105)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-surface-card)"
+    ],
+    "why": "--color-surface-card is #FFFFFF in the design system (semantic.css, line 68)"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-label-small-font-family) …"
+    ],
+    "why": "--typography-label-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 200)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-label-small-font-size) …"
+    ],
+    "why": "--typography-label-small-font-size is 14px in the design system (semantic.css, line 201)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-label-small-font-weight) …"
+    ],
+    "why": "--typography-label-small-font-weight is 600 in the design system (semantic.css, line 202). 600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-label-small-line-height) …"
+    ],
+    "why": "--typography-label-small-line-height is 20px in the design system (semantic.css, line 203)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-caption-small-font-family) …"
+    ],
+    "why": "--typography-caption-small-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 205)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-caption-small-font-size) …"
+    ],
+    "why": "--typography-caption-small-font-size is 12px in the design system (semantic.css, line 206)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-caption-small-font-weight) …"
+    ],
+    "why": "--typography-caption-small-font-weight is 400 in the design system (semantic.css, line 207). 400 means regular"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-caption-small-line-height) …"
+    ],
+    "why": "--typography-caption-small-line-height is 18px in the design system (semantic.css, line 208)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-label)"
+    ],
+    "why": "--color-launch-card-label is #667085 in the design system (semantic.css, line 103)"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-down)"
+    ],
+    "why": "--color-trend-down is #D92D20 in the design system (semantic.css, line 108)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)",
+     "padding-left: var(--change-badge-padding-icon)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156). --change-badge-padding-icon is 3px in the design system (semantic.css, line 157)"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height: var(--size-badge-xs)"
+    ],
+    "why": "--size-badge-xs is 18px in the design system (semantic.css, line 144)"
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font-size: var(--typography-tag-small-font-size)"
+    ],
+    "why": "--typography-tag-small-font-size is 11px in the design system (semantic.css, line 221)"
+   },
+   "weight": {
+    "code": [
+     "font-weight: var(--typography-tag-small-font-weight)"
+    ],
+    "why": "--typography-tag-small-font-weight is 500 in the design system (semantic.css, line 222). 500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height: var(--typography-tag-small-line-height)"
+    ],
+    "why": "--typography-tag-small-line-height is 16px in the design system (semantic.css, line 223)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-text-on-inverse)"
+    ],
+    "why": "--color-text-on-inverse is #FFFFFF in the design system (semantic.css, line 78)"
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-trend-none)"
+    ],
+    "why": "--color-trend-none is #475467 in the design system (semantic.css, line 109)"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-xs)"
+    ],
+    "why": "--radius-xs is 4px in the design system (semantic.css, line 129)"
+   },
+   "padding": {
+    "code": [
+     "padding-block: 0px",
+     "padding-inline: var(--change-badge-padding)"
+    ],
+    "why": "--change-badge-padding is 5px in the design system (semantic.css, line 156)"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color: var(--color-launch-card-panel)"
+    ],
+    "why": "--color-launch-card-panel is #F9FAFB in the design system (semantic.css, line 104)"
+   },
+   "border": {
+    "code": [
+     "border-color: var(--color-launch-card-border)"
+    ],
+    "why": "--color-launch-card-border is #D0D5DD in the design system (semantic.css, line 101)"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width: 1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius: var(--radius-panel)"
+    ],
+    "why": "--radius-panel is 6px in the design system (semantic.css, line 131)"
+   },
+   "padding": {
+    "code": [
+     "padding: var(--space-sm)"
+    ],
+    "why": "--space-sm is 8px in the design system (semantic.css, line 121)"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font: … var(--typography-body-strong-font-family) …"
+    ],
+    "why": "--typography-body-strong-font-family is 'Inter', system-ui, sans-serif in the design system (semantic.css, line 195)"
+   },
+   "size": {
+    "code": [
+     "font: … var(--typography-body-strong-font-size) …"
+    ],
+    "why": "--typography-body-strong-font-size is 16px in the design system (semantic.css, line 196)"
+   },
+   "weight": {
+    "code": [
+     "font: … var(--typography-body-strong-font-weight) …"
+    ],
+    "why": "--typography-body-strong-font-weight is 700 in the design system (semantic.css, line 197). 700 means bold"
+   },
+   "line": {
+    "code": [
+     "font: … var(--typography-body-strong-line-height) …"
+    ],
+    "why": "--typography-body-strong-line-height is 24px in the design system (semantic.css, line 198)"
+   },
+   "color": {
+    "code": [
+     "color: var(--color-launch-card-title)"
+    ],
+    "why": "--color-launch-card-title is #1D2939 in the design system (semantic.css, line 102)"
+   }
+  }
+ }
+}

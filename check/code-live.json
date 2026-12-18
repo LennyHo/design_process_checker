@@ -1,0 +1,3102 @@
+{
+ "LoginButton": {
+  "Normal": {
+   "Width": {
+    "code": [
+     "min-width:120px"
+    ],
+    "why": "It is never smaller than 120px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Padding": {
+    "code": [
+     "padding-top:.375rem",
+     "padding-right:.625rem",
+     "padding-bottom:.375rem",
+     "padding-left:.625rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .375 × 16 = 6px. .625 × 16 = 10px"
+   },
+   "Text from left": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 159 29/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 159, blue 29. Written as a colour code: #FF9F1D"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .375 × 16 = 6px"
+   },
+   "Border width": {
+    "code": [
+     "border-width:0"
+    ],
+    "why": "0 means none"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:.875rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .875 × 16 = 14px"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height:1.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1.25 × 16 = 20px"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   }
+  },
+  "Under the pointer": {
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 187 74/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 187, blue 74. Written as a colour code: #FFBB4A"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   }
+  }
+ },
+ "GlsCard": {
+  "No map: grey box": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 283px = 283px"
+   },
+   "Height": {
+    "code": [
+     "height:160px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(234 236 240/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 234, green 236, blue 240. Written as a colour code: #EAECF0"
+   }
+  },
+  "No map: text": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "Card": {
+   "Width": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 285px = 285px"
+   },
+   "Height": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 282px = 282px"
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "Border width": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Border colour": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "Inner padding (around the text)": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "Map": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width: 283px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Height": {
+    "code": [
+     "height: 160px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "Tags row": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width:120px"
+    ],
+    "why": "Starts at 120px, then the layout makes it 259px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Opacity": {
+    "code": [
+     "opacity:.5"
+    ],
+    "why": ".5 means 50% visible, so the map or photo shows through"
+   }
+  },
+  "Status tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "Padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   }
+  },
+  "Launch date tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "Padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   }
+  },
+  "Land use tag": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Fill": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "Corner radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "Padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "Line height": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   }
+  },
+  "Site name": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:14px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "line-height:20px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "Location": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "Site area label": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width:40%"
+    ],
+    "why": "40% of the room it has. 40% of 267px = 106.8px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "Site area": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "Plot ratio label": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [
+     "width:40%"
+    ],
+    "why": "40% of the room it has. 40% of 267px = 106.8px"
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "Line height": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "Plot ratio": {
+   "From left": {
+    "code": [],
+    "why": ""
+   },
+   "From top": {
+    "code": [],
+    "why": ""
+   },
+   "Width": {
+    "code": [],
+    "why": ""
+   },
+   "Height": {
+    "code": [],
+    "why": ""
+   },
+   "Font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "Text size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "Line height": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "Text colour": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "Card, under the pointer": {
+   "Shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "Tags row, under the pointer": {
+   "Opacity": {
+    "code": [
+     "opacity:1"
+    ],
+    "why": "Fully visible"
+   }
+  }
+ },
+ "LaunchCard": {
+  "card": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "padding": {
+    "code": [],
+    "why": ""
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "innerPadding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 160px = 160px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [
+     "width:120px"
+    ],
+    "why": "Starts at 120px, then the layout makes it 272px"
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity:.5"
+    ],
+    "why": ".5 means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 159 29/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 159, blue 29. Written as a colour code: #FF9F1D"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:14px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:20px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#D92D20"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:3px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#475467"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:5px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "bar": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(234 236 240/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 234, green 236, blue 240. Written as a colour code: #EAECF0"
+   },
+   "radius": {
+    "code": [
+     "border-radius:9999px"
+    ],
+    "why": "Far bigger than the element, so the ends are fully round"
+   },
+   "padding": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "barSold": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 216px = 216px"
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(217 45 32/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "barLeft": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 64px = 64px"
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(3 152 85/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 3, green 152, blue 85. Written as a colour code: #039855"
+   }
+  },
+  "sold": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(217 45 32/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "soldUnits": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:10px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:15px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(217 45 32/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "available": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:10px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:15px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(3 152 85/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 3, green 152, blue 85. Written as a colour code: #039855"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(249 250 251/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 249, green 250, blue 251. Written as a colour code: #F9FAFB"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .375 × 16 = 6px"
+   },
+   "padding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  }
+ },
+ "LaunchCard Price Up": {
+  "card": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "padding": {
+    "code": [],
+    "why": ""
+   },
+   "innerPadding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 160px = 160px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [
+     "width:120px"
+    ],
+    "why": "Starts at 120px, then the layout makes it 272px"
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity:.5"
+    ],
+    "why": ".5 means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 159 29/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 159, blue 29. Written as a colour code: #FF9F1D"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:14px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:20px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#039855"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:3px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#475467"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:5px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "bar": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(234 236 240/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 234, green 236, blue 240. Written as a colour code: #EAECF0"
+   },
+   "radius": {
+    "code": [
+     "border-radius:9999px"
+    ],
+    "why": "Far bigger than the element, so the ends are fully round"
+   },
+   "padding": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "barSold": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 49px = 49px"
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(217 45 32/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "barLeft": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 231px = 231px"
+   },
+   "h": {
+    "code": [
+     "height:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(3 152 85/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 3, green 152, blue 85. Written as a colour code: #039855"
+   }
+  },
+  "sold": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(217 45 32/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "soldUnits": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:10px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:15px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(217 45 32/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 217, green 45, blue 32. Written as a colour code: #D92D20"
+   }
+  },
+  "available": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:10px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:15px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(3 152 85/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 3, green 152, blue 85. Written as a colour code: #039855"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(249 250 251/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 249, green 250, blue 251. Written as a colour code: #F9FAFB"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .375 × 16 = 6px"
+   },
+   "padding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  }
+ },
+ "LaunchCard No Sales Data": {
+  "card": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 298px = 298px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 410px = 410px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.5rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .5 × 16 = 8px"
+   },
+   "padding": {
+    "code": [],
+    "why": ""
+   },
+   "innerPadding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "photo": {
+   "w": {
+    "code": [
+     "width:100%"
+    ],
+    "why": "100% of the room it has. 100% of 296px = 296px"
+   },
+   "h": {
+    "code": [
+     "height:100%"
+    ],
+    "why": "100% of the room it has. 100% of 160px = 160px"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   }
+  },
+  "tags": {
+   "w": {
+    "code": [
+     "width:120px"
+    ],
+    "why": "Starts at 120px, then the layout makes it 272px"
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "opacity": {
+    "code": [
+     "opacity:.5"
+    ],
+    "why": ".5 means 50% visible, so the map or photo shows through"
+   }
+  },
+  "tagNew": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 159 29/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 159, blue 29. Written as a colour code: #FF9F1D"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   }
+  },
+  "tagPlain": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-top:.125rem",
+     "padding-right:.375rem",
+     "padding-bottom:.125rem",
+     "padding-left:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .125 × 16 = 2px. .375 × 16 = 6px"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "tagLast": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:.75rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .75 × 16 = 12px"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:1rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. 1 × 16 = 16px"
+   },
+   "color": {
+    "code": [
+     "color:rgb(16 24 40/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 16, green 24, blue 40. Written as a colour code: #101828"
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(255 255 255/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "shadow": {
+    "code": [
+     "box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)"
+    ],
+    "why": "Several shadow variables added together. Chrome works out the value below"
+   }
+  },
+  "name": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:14px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:600"
+    ],
+    "why": "600 means semi-bold"
+   },
+   "line": {
+    "code": [
+     "line-height:20px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "address": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "label": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:12px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:400"
+    ],
+    "why": "400 means regular"
+   },
+   "line": {
+    "code": [
+     "line-height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(102 112 133/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 102, green 112, blue 133. Written as a colour code: #667085"
+   }
+  },
+  "helpIcon": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   }
+  },
+  "value": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  },
+  "changeDown": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#D92D20"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:3px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "changeNone": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [
+     "height:18px"
+    ],
+    "why": "Already in pixels"
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:11px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:500"
+    ],
+    "why": "500 means medium"
+   },
+   "line": {
+    "code": [
+     "line-height:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(255 255 255/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 255, green 255, blue 255. Written as a colour code: #FFFFFF"
+   },
+   "bg": {
+    "code": [
+     "background-color:#475467"
+    ],
+    "why": "Already a colour code"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.25rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .25 × 16 = 4px"
+   },
+   "padding": {
+    "code": [
+     "padding-right:5px",
+     "padding-left:5px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "box": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "bg": {
+    "code": [
+     "background-color:rgb(249 250 251/var(--tw-bg-opacity,1))"
+    ],
+    "why": "Red 249, green 250, blue 251. Written as a colour code: #F9FAFB"
+   },
+   "border": {
+    "code": [
+     "border-color:rgb(208 213 221/var(--tw-border-opacity,1))"
+    ],
+    "why": "Red 208, green 213, blue 221. Written as a colour code: #D0D5DD"
+   },
+   "borderWidth": {
+    "code": [
+     "border-width:1px"
+    ],
+    "why": "Already in pixels"
+   },
+   "radius": {
+    "code": [
+     "border-radius:.375rem"
+    ],
+    "why": "rem is the page's base text size, 16px here. .375 × 16 = 6px"
+   },
+   "padding": {
+    "code": [
+     "padding:8px"
+    ],
+    "why": "Already in pixels"
+   }
+  },
+  "boxValue": {
+   "w": {
+    "code": [],
+    "why": ""
+   },
+   "h": {
+    "code": [],
+    "why": ""
+   },
+   "font": {
+    "code": [
+     "font-family:Inter,Inter Fallback,sans-serif!important"
+    ],
+    "why": "The first name is the font. The others are only used if it is missing"
+   },
+   "size": {
+    "code": [
+     "font-size:16px"
+    ],
+    "why": "Already in pixels"
+   },
+   "weight": {
+    "code": [
+     "font-weight:700"
+    ],
+    "why": "700 means bold"
+   },
+   "line": {
+    "code": [
+     "line-height:24px"
+    ],
+    "why": "Already in pixels"
+   },
+   "color": {
+    "code": [
+     "color:rgb(29 41 57/var(--tw-text-opacity,1))"
+    ],
+    "why": "Red 29, green 41, blue 57. Written as a colour code: #1D2939"
+   }
+  }
+ }
+}

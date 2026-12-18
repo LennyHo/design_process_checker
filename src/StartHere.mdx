@@ -1,0 +1,114 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Start here" />
+
+# Start here: from the live site to Figma
+
+A practice design system, built with the kind of code the live site uses: Vue, with Nuxt UI 4.13.3 as the base. It is not REA's own design system. The order and the rules below follow the UI handover.
+
+## Which source is right?
+
+When two sources disagree, the higher one wins.
+
+| Order | Source | In this project |
+|---|---|---|
+| 1 | The live application and its code | rea-insight.com, opened in Chrome Inspect |
+| 2 | The component library and design system | This Storybook and its tokens |
+| 3 | Product docs and changelogs | Not used here. At REA they are in Back Office, Docs |
+| 4 | Figma, last. It may be behind the live product | The file "design system testing" |
+
+## How a component gets to Figma
+
+| Step | What happens | Who | Where to see it |
+|---|---|---|---|
+| 1 | Find the component on the live site | You choose, Claude looks | Live site |
+| 2 | Measure it: size, spacing, colour, text | Claude | Spec check, Live column |
+| 3 | Build it here. Reuse a Nuxt UI component and existing tokens first | Claude | The component's own page |
+| 4 | Compare it with the live site | Claude | Spec check |
+| 5 | Approve it | **You** | The component's Spec check page |
+| 6 | Build it in Figma, from this Storybook | Claude | Figma |
+| 7 | Compare Figma with the live site, then publish the library | Claude compares, **you** publish | Spec check, Figma column |
+
+## Something differs. What do I fix?
+
+Always fix the lower one in the order above. Never change a higher one to match a lower one.
+
+| What Spec check says | What to do |
+|---|---|
+| Storybook differs from live | Fix Storybook |
+| Figma differs from live | Fix Figma |
+| Both differ from live | Fix Storybook first, approve it, then fix Figma |
+| Figma is not built yet | Approve the component in Storybook. Then it is built in Figma |
+| Differs, font | Nothing to fix. See the example below |
+| The live site itself looks wrong | Don't fix it quietly. Ask the Tech Lead |
+
+### Example: the launch card, 3 of 182 measurements differ
+
+Three values differ in Figma. They come from two short texts:
+
+| Text | Live and Storybook | Figma | Difference |
+|---|---|---|---|
+| Red badge "-0%", width | 44.1px | 43px | 1.1px narrower |
+| "131 units available", width | 86.5px | 88px | 1.5px wider |
+| "131 units available", from left | 202.5px | 201px | 1.5px further left. It is lined up on the right, so a wider text starts earlier |
+
+The font, text size, weight and padding are the same in all three, so there is no wrong setting to correct. The reason is that Figma has a different version of the Inter font, where some characters have other widths. Measured on 18 December 2026: the % sign is 17% narrower in Figma, and the number 1 is 14% wider. Figma also rounds these text boxes to whole pixels.
+
+You could force the width in Figma by changing the space between the letters. Don't: a developer would read that spacing as part of the design, and the live site does not have it.
+
+## Who decides?
+
+| Decision | In this practice | At REA |
+|---|---|---|
+| Does the copy match, and can it go to Figma? | You | You, and the Tech Lead approves the design |
+| A new component, a new variant or a change to a shared one | You | The Tech Lead, before you build it |
+| A change to requirements or scope | Not used here | The Product Manager |
+
+## What happens after the Tech Lead approves?
+
+It depends on what was approved.
+
+| What was approved | What changes |
+|---|---|
+| "The difference is fine" | Nothing in the design. Write down the decision, so nobody asks again |
+| "Update Figma to match the live site" | Figma only. The product is already right, so developers have nothing to build |
+| A new component or a change to the product | Figma first, then it goes to the developers |
+
+For the last two, the steps are:
+
+| Step | What happens | Who |
+|---|---|---|
+| 1 | Write down what was approved, by whom and when. At REA, in the Jira ticket | You |
+| 2 | Update the component in Figma, using the existing variables and text styles | Claude here. At REA, you |
+| 3 | Run Spec check again, so the page shows the new result | Claude |
+| 4 | Look at it and publish the library | You |
+| 5 | Remove or archive the old version, so nobody uses it by mistake | You |
+| 6 | Only if the product changes: put the final Figma link in the Jira ticket, add notes, then check what the developers built | You, with the Tech Lead and developers |
+| 7 | Only if the product changes: after release, update the product docs and the page's changelog, and make sure Figma matches what was released | You |
+
+At REA, a shared component is used by more than one product. The Jira ticket names every product it affects, and the Tech Lead keeps the teams aligned.
+
+## Where this fits in a Jira ticket
+
+| Step of the workflow | How this Storybook helps you practise it |
+|---|---|
+| 2. Discovery | See how the live component is really built, and what can be reused |
+| 7. Implementation review and QA | Compare the build with the design, value by value |
+| 8. Final validation and release | Make sure Figma matches what was released |
+
+## The pages
+
+- **Spec check:** do the copied components match the live site, in Storybook and in Figma?
+- **Sync status:** does Vue still follow the design system?
+- **For the Tech Lead:** every change to discuss, and the question to ask.
+
+## For developers: how it is linked
+
+| | File | What it does |
+|---|---|---|
+| 1 | `design_testing_2/src/tokens` | Holds every colour, size and text style |
+| 2 | `src/main.css` | Reads those files and points Nuxt UI's colour names at them |
+| 3 | `src/design-system.ts` | Tells Nuxt UI's badge, button and card which tokens to use |
+| 4 | The components | Use those, so no value is typed by hand |
+
+Change a token and both Storybooks follow. After changing `src/design-system.ts`, restart this Storybook.

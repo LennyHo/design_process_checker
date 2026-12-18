@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="For the Tech Lead" />
+
+# Breakdown list for the Tech Lead
+
+What this practice library changes compared with plain Nuxt UI 4, sorted by how the handover says it must be reviewed. Nothing here has been proposed to REA.
+
+**The rule (handover, sections 6, 7.4 and 8):** new components, new variations and any change to a shared component are discussed with the Tech Lead first. The Jira ticket names every product it affects.
+
+## New components
+
+| Component | What it is | Why Nuxt UI's own was not enough | Question to ask |
+|---|---|---|---|
+| ChangeBadge | Part of the launch card. Price change badge: up, down or none | The live badge is 18px high with 11px text. Nuxt UI has 16px and 20px badges, with 8px and 10px text | Does the component library already have this badge? |
+| PhotoTag | Part of the launch card and the GLS card. White or orange tag on a photo or map | The live tag is 20px high with 12px text. Nuxt UI's 20px badge has 10px text | Is it the same badge with a setting, or its own component? |
+| LaunchCard | The "Recently Launched" card | Nuxt UI only has an empty card to fill | Is it shared, or only used on the RealInsight home page? |
+| GlsCard | The "Upcoming GLS" card | Same frame, colours and tags as the launch card, with a map on top and two lines of facts below | Is it its own component, or the launch card with other content? |
+| LoginButton | The orange Log In button at the top right | Nuxt UI's medium button already has the same padding, text size and 6px corners. Only the orange, the 120px minimum width and the small shadow are different | Is it the normal button in the "secondary" colour? |
+
+## Changes that reach everything
+
+| What | Detail | Question to ask |
+|---|---|---|
+| Colour names | Nuxt UI's primary, success, info, warning, error and neutral colours point at the design system's tokens | Which colours does REA give these names? |
+| No "secondary" colour | Taken out, because the design system has no colour for it. The live Log In button does use one: its class is `bg-secondary-400`, #FF9F1D | Is orange the secondary colour in every product? |
+| Odd spacing | 1px, 3px and 5px inside ChangeBadge, copied from the live site | Is it on purpose, or should it move to the normal spacing? |
+| Low contrast | White text on the orange New tag and Log In button is 2.1:1, as on the live site. Normal text needs 4.5:1 | Is this already known? |
+
+## Products affected
+
+To confirm with the Tech Lead for each row. RealInsight, RealAgent Listings and the other products share one component library, so assume a shared change reaches all of them until told otherwise.

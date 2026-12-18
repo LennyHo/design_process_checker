@@ -1,0 +1,15 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LaunchCard.stories';
+import { States } from '../check/ui.mdx';
+
+<Meta of={stories} name="Spec check" />
+
+# LaunchCard: spec check
+
+The launch card has three states. Each one is compared with a live card that shows it, and has its own document with every value and picture.
+
+<States name="LaunchCard" stories={[stories.Default, stories.PriceUp, stories.NoSalesData]} />
+
+## Not checked
+
+- Hover, keyboard focus, phone width, loading and error, in every state.

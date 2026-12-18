@@ -1,0 +1,13 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LoginButton.stories';
+import { Component } from '../check/ui.mdx';
+
+<Meta of={stories} name="Spec check" />
+
+# LoginButton: spec check
+
+<Component name="LoginButton" stories={[stories.Default]} />
+
+## Not checked
+
+Disabled, keyboard focus and phone width. The live page hides this button on narrow screens.

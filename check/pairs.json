@@ -1,0 +1,299 @@
+{
+ "takenOn": "2026-12-17",
+ "results": [
+  {
+   "name": "badge neutral sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge accent sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge success sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge warning sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge danger sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge neutral md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge accent md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge success md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge warning md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "badge danger md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button primary sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button primary md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button primary lg",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button primary md",
+   "state": "hover",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button primary md",
+   "state": "focus",
+   "values": 17,
+   "differences": []
+  },
+  {
+   "name": "button primary disabled",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button secondary sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button secondary md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button secondary lg",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button secondary md",
+   "state": "hover",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button secondary md",
+   "state": "focus",
+   "values": 17,
+   "differences": []
+  },
+  {
+   "name": "button secondary disabled",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button ghost sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button ghost md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button ghost lg",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button ghost md",
+   "state": "hover",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button ghost md",
+   "state": "focus",
+   "values": 17,
+   "differences": []
+  },
+  {
+   "name": "button ghost disabled",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button danger sm",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button danger md",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button danger lg",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button danger md",
+   "state": "hover",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "button danger md",
+   "state": "focus",
+   "values": 17,
+   "differences": []
+  },
+  {
+   "name": "button danger disabled",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "card filled",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "card filled title",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "card filled text",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "card title only",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "card title only title",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "change badge none",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "change badge up",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "change badge down",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "photo tag",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "photo tag new",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "launch card",
+   "state": "hover",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "launch card",
+   "state": "focus",
+   "values": 17,
+   "differences": []
+  },
+  {
+   "name": "launch card no-sales-data",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "launch card price-up",
+   "state": "",
+   "values": 15,
+   "differences": []
+  },
+  {
+   "name": "launch card desktop",
+   "state": "",
+   "values": 15,
+   "differences": []
+  }
+ ]
+}

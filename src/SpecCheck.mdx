@@ -1,0 +1,42 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import data from '../check/components.json';
+import { Overview, Page, Result } from '../check/ui.mdx';
+import styles from '../check/tables.module.css';
+
+<Meta title="Spec check" />
+
+# Spec check: does it match the live website?
+
+Only components that exist on the live website are listed here. Click one to see every value side by side, with pictures of the source: the live website, the Vue code and Figma.
+
+<Overview />
+
+## How to read it
+
+<ol style={{ listStyle: 'decimal' }}>
+  <li><strong>Start with the numbers.</strong> "179 of 182" means 182 measurements were compared and 179 match.</li>
+  <li><strong>Look at Differences.</strong> It lists what is not the same, and by how much.</li>
+  <li><strong>Click the component's name.</strong> Its page shows why each difference happens, with close-up pictures and Figma links. The launch card has one document for each state. The table below explains the labels.</li>
+  <li><strong>See where a value comes from.</strong> On a component's page, each value shows the style exactly as it is in the live code, such as <code>.5rem</code>, and how that becomes 8px. Storybook shows the design system's name for it, and the line where its value is written.</li>
+  <li><strong>Compare the pictures of each part.</strong> Chrome Inspect and Figma Dev Mode show one element at a time, so every part (the card, each tag, each text) has its own picture from the live site, Storybook and Figma.</li>
+</ol>
+
+<table className={styles.table}>
+  <thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">What to do</th></tr></thead>
+  <tbody>
+    <tr><td><Result ok /></td><td>The same. A size or position may be up to 1px off. Colours, fonts and text sizes must be exactly the same</td><td>Nothing</td></tr>
+    <tr><td><Result ok={false} fontOnly /></td><td>The measurement is different, but the design is the same. Figma has a different version of the Inter font, so some letters have another width</td><td>Nothing. Explain it if someone asks</td></tr>
+    <tr><td><Result ok={false} /></td><td>The design itself is different</td><td>Fix the source that is lower in the order below</td></tr>
+    <tr><td><Result ok={null} /></td><td>The component is not in Figma yet</td><td>Approve it in Storybook first</td></tr>
+  </tbody>
+</table>
+
+**Which source is right?** The higher one: 1. the live application, 2. this Storybook and its tokens, 3. product docs, 4. Figma, last.
+
+<Page to="start-here--docs">Start here</Page> shows the whole process, and what happens after the Tech Lead approves.
+
+## When it was measured
+
+<ul><li>Live site: {data.liveOn}, and the launch card's other states {data.statesOn}</li><li>Storybook: {data.vueOn}</li><li>Figma: {data.figmaOn}, and the launch card's other states {data.figmaStatesOn}</li></ul>
+
+These are saved measurements, not a live link. `npm run check` measures Storybook again. The live site and its code, Figma and the pictures are only taken again when someone asks for it.

@@ -1,0 +1,49 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import data from '../check/components.json';
+import sync from '../check/sync-status.json';
+import { Page, Total } from '../check/ui.mdx';
+import styles from '../check/tables.module.css';
+
+<Meta title="Sync status" />
+
+export const Verdict = ({ ok, yes = '✓ agree', no = '✗ differs', none = 'Not measured' }) => <span className={ok === null ? styles.none : ok ? styles.ok : styles.off}>{ok === null ? none : ok ? yes : no}</span>;
+export const f = sync.foundation;
+export const issues = sync.rows.flatMap((r) => r.issues.map((i) => `${r.name}: ${i}`)).concat(f.unknown.map((t) => `Foundation: ${t} is not in the design system`));
+
+# Sync status: does Vue still follow the design system?
+
+Last checked {sync.takenOn}. The design system's token files are the source of truth. Vue uses a copy of those files, made again each time Storybook starts (or with `npm run tokens`), so a token change reaches every component here.
+
+## Foundation
+
+<table className={styles.table}>
+  <thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Vue's copy of the token files is the same as the design system ({f.tokens} tokens)</th><td><Verdict ok={f.linked} yes="✓ the same" no="✗ out of date" /></td></tr>
+    <tr><th scope="row">Every token Nuxt UI's colours point at exists</th><td><Verdict ok={!f.unknown.length} /></td></tr>
+    <tr><th scope="row">The tokens match Figma (Figma read {f.figmaTakenOn})</th><td><Verdict ok={f.figma} none="Tokens changed since, not checked" /></td></tr>
+  </tbody>
+</table>
+
+## Components
+
+<table className={styles.table}>
+  <thead><tr>{['Component', 'Built from', 'Its tokens exist', 'Nothing typed by hand', 'Vue matches the live site', 'Vue matches Figma'].map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+  <tbody>{sync.rows.map((r) => (
+    <tr key={r.name}>
+      <th scope="row">{r.name}</th><td>{r.uses}</td><td><Verdict ok={r.tokensExist} /></td><td><Verdict ok={r.onlyTokens} /></td>
+      {['vueLive', 'vueFigma'].map((side) => <td key={side}><Total component={data.components.find((c) => c.name === r.name)} side={side} /></td>)}
+    </tr>
+  ))}</tbody>
+</table>
+
+## What needs fixing
+
+<>{issues.length ? <ul>{issues.map((i) => <li key={i}>{i}</li>)}</ul> : <p>Nothing.</p>}</>
+
+## What this page can't tell you
+
+- The last two columns come from <Page to="spec-check--docs">Spec check</Page>, which shows every value. Each component's page there also lists what was not checked.
+- Property names are not compared. Vue uses Nuxt UI's names (color, variant), and Figma has its own.
+- The results are from the last check, not live. Start this Storybook and run `npm run check` to check again.
+- It compares with your practice design system, not with REA's.

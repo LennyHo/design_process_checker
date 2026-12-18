@@ -1,0 +1,1640 @@
+[
+ {
+  "part": "card",
+  "spec": "x",
+  "live": 0,
+  "vue": 0,
+  "figma": 0,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "y",
+  "live": 0,
+  "vue": 0,
+  "figma": 0,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "w",
+  "live": 298,
+  "vue": 298,
+  "figma": 298,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "h",
+  "live": 410,
+  "vue": 410,
+  "figma": 410,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "bg",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "border",
+  "live": "rgb(208, 213, 221)",
+  "vue": "rgb(208, 213, 221)",
+  "figma": "rgb(208, 213, 221)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "radius",
+  "live": "8px",
+  "vue": "8px",
+  "figma": "8px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "padding",
+  "live": "0px",
+  "vue": "0px",
+  "figma": "0px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "borderWidth",
+  "live": "1px",
+  "vue": "1px",
+  "figma": "1px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "card",
+  "spec": "innerPadding",
+  "live": "8px",
+  "vue": "8px",
+  "figma": "8px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "photo",
+  "spec": "x",
+  "live": 1,
+  "vue": 1,
+  "figma": 1,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "photo",
+  "spec": "y",
+  "live": 1,
+  "vue": 1,
+  "figma": 1,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "photo",
+  "spec": "w",
+  "live": 296,
+  "vue": 296,
+  "figma": 296,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "photo",
+  "spec": "h",
+  "live": 160,
+  "vue": 160,
+  "figma": 160,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "photo",
+  "spec": "bg",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tags",
+  "spec": "x",
+  "live": 13,
+  "vue": 13,
+  "figma": 13,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tags",
+  "spec": "y",
+  "live": 13,
+  "vue": 13,
+  "figma": 13,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tags",
+  "spec": "w",
+  "live": 272,
+  "vue": 272,
+  "figma": 272,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tags",
+  "spec": "h",
+  "live": 44,
+  "vue": 44,
+  "figma": 44,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tags",
+  "spec": "opacity",
+  "live": "0.5",
+  "vue": "0.5",
+  "figma": "0.5",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "x",
+  "live": 13,
+  "vue": 13,
+  "figma": 13,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "y",
+  "live": 13,
+  "vue": 13,
+  "figma": 13,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "w",
+  "live": 37.9,
+  "vue": 37.9,
+  "figma": 38,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "h",
+  "live": 20,
+  "vue": 20,
+  "figma": 20,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "weight",
+  "live": "500",
+  "vue": "500",
+  "figma": "500",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "line",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "color",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "bg",
+  "live": "rgb(255, 159, 29)",
+  "vue": "rgb(255, 159, 29)",
+  "figma": "rgb(255, 159, 29)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "radius",
+  "live": "4px",
+  "vue": "4px",
+  "figma": "4px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagNew",
+  "spec": "padding",
+  "live": "2px 6px",
+  "vue": "2px 6px",
+  "figma": "2px 6px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "x",
+  "live": 54.9,
+  "vue": 54.9,
+  "figma": 55,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "y",
+  "live": 13,
+  "vue": 13,
+  "figma": 13,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "w",
+  "live": 125.1,
+  "vue": 125.1,
+  "figma": 125,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "h",
+  "live": 20,
+  "vue": 20,
+  "figma": 20,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "weight",
+  "live": "500",
+  "vue": "500",
+  "figma": "500",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "line",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "color",
+  "live": "rgb(16, 24, 40)",
+  "vue": "rgb(16, 24, 40)",
+  "figma": "rgb(16, 24, 40)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "bg",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "radius",
+  "live": "4px",
+  "vue": "4px",
+  "figma": "4px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "padding",
+  "live": "2px 6px",
+  "vue": "2px 6px",
+  "figma": "2px 6px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagPlain",
+  "spec": "shadow",
+  "live": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "vue": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "figma": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "x",
+  "live": 211.1,
+  "vue": 211.1,
+  "figma": 212,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "y",
+  "live": 37,
+  "vue": 37,
+  "figma": 37,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "w",
+  "live": 66.6,
+  "vue": 66.6,
+  "figma": 67,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "h",
+  "live": 20,
+  "vue": 20,
+  "figma": 20,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "weight",
+  "live": "500",
+  "vue": "500",
+  "figma": "500",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "line",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "color",
+  "live": "rgb(16, 24, 40)",
+  "vue": "rgb(16, 24, 40)",
+  "figma": "rgb(16, 24, 40)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "bg",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "tagLast",
+  "spec": "shadow",
+  "live": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "vue": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "figma": "rgb(208, 213, 221) 0px 0px 0px 1px inset",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "y",
+  "live": 169,
+  "vue": 169,
+  "figma": 169,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "w",
+  "live": 280,
+  "vue": 280,
+  "figma": 280,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "h",
+  "live": 20,
+  "vue": 20,
+  "figma": 20,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "size",
+  "live": "14px",
+  "vue": "14px",
+  "figma": "14px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "weight",
+  "live": "600",
+  "vue": "600",
+  "figma": "600",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "line",
+  "live": "20px",
+  "vue": "20px",
+  "figma": "20px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "name",
+  "spec": "color",
+  "live": "rgb(29, 41, 57)",
+  "vue": "rgb(29, 41, 57)",
+  "figma": "rgb(29, 41, 57)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "y",
+  "live": 189,
+  "vue": 189,
+  "figma": 189,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "w",
+  "live": 280,
+  "vue": 280,
+  "figma": 280,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "h",
+  "live": 36,
+  "vue": 36,
+  "figma": 36,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "weight",
+  "live": "400",
+  "vue": "400",
+  "figma": "400",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "line",
+  "live": "18px",
+  "vue": "18px",
+  "figma": "18px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "address",
+  "spec": "color",
+  "live": "rgb(102, 112, 133)",
+  "vue": "rgb(102, 112, 133)",
+  "figma": "rgb(102, 112, 133)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "y",
+  "live": 233,
+  "vue": 233,
+  "figma": 233,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "w",
+  "live": 132,
+  "vue": 132,
+  "figma": 132,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "h",
+  "live": 18,
+  "vue": 18,
+  "figma": 18,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "weight",
+  "live": "400",
+  "vue": "400",
+  "figma": "400",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "line",
+  "live": "18px",
+  "vue": "18px",
+  "figma": "18px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "label",
+  "spec": "color",
+  "live": "rgb(102, 112, 133)",
+  "vue": "rgb(102, 112, 133)",
+  "figma": "rgb(102, 112, 133)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "helpIcon",
+  "spec": "x",
+  "live": 96.4,
+  "vue": 96.4,
+  "figma": 96,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "helpIcon",
+  "spec": "y",
+  "live": 236,
+  "vue": 236,
+  "figma": 236,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "helpIcon",
+  "spec": "w",
+  "live": 12,
+  "vue": 12,
+  "figma": 12,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "helpIcon",
+  "spec": "h",
+  "live": 12,
+  "vue": 12,
+  "figma": 12,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "y",
+  "live": 251,
+  "vue": 251,
+  "figma": 251,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "w",
+  "live": 132,
+  "vue": 132,
+  "figma": 132,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "h",
+  "live": 48,
+  "vue": 48,
+  "figma": 48,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "size",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "weight",
+  "live": "700",
+  "vue": "700",
+  "figma": "700",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "line",
+  "live": "24px",
+  "vue": "24px",
+  "figma": "24px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "value",
+  "spec": "color",
+  "live": "rgb(29, 41, 57)",
+  "vue": "rgb(29, 41, 57)",
+  "figma": "rgb(29, 41, 57)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "y",
+  "live": 277.5,
+  "vue": 277.5,
+  "figma": 277,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "w",
+  "live": 44.1,
+  "vue": 44.1,
+  "figma": 43,
+  "vueOk": true,
+  "figmaOk": false
+ },
+ {
+  "part": "changeDown",
+  "spec": "h",
+  "live": 18,
+  "vue": 18,
+  "figma": 18,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "size",
+  "live": "11px",
+  "vue": "11px",
+  "figma": "11px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "weight",
+  "live": "500",
+  "vue": "500",
+  "figma": "500",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "line",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "color",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "bg",
+  "live": "rgb(217, 45, 32)",
+  "vue": "rgb(217, 45, 32)",
+  "figma": "rgb(217, 45, 32)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "radius",
+  "live": "4px",
+  "vue": "4px",
+  "figma": "4px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeDown",
+  "spec": "padding",
+  "live": "0px 5px 0px 3px",
+  "vue": "0px 5px 0px 3px",
+  "figma": "0px 5px 0px 3px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "x",
+  "live": 240.9,
+  "vue": 240.9,
+  "figma": 241,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "y",
+  "live": 255.5,
+  "vue": 255.5,
+  "figma": 255,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "w",
+  "live": 28,
+  "vue": 28,
+  "figma": 27,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "h",
+  "live": 18,
+  "vue": 18,
+  "figma": 18,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "size",
+  "live": "11px",
+  "vue": "11px",
+  "figma": "11px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "weight",
+  "live": "500",
+  "vue": "500",
+  "figma": "500",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "line",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "color",
+  "live": "rgb(255, 255, 255)",
+  "vue": "rgb(255, 255, 255)",
+  "figma": "rgb(255, 255, 255)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "bg",
+  "live": "rgb(71, 84, 103)",
+  "vue": "rgb(71, 84, 103)",
+  "figma": "rgb(71, 84, 103)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "radius",
+  "live": "4px",
+  "vue": "4px",
+  "figma": "4px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "changeNone",
+  "spec": "padding",
+  "live": "0px 5px",
+  "vue": "0px 5px",
+  "figma": "0px 5px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "y",
+  "live": 307,
+  "vue": 307,
+  "figma": 307,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "w",
+  "live": 280,
+  "vue": 280,
+  "figma": 280,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "h",
+  "live": 8,
+  "vue": 8,
+  "figma": 8,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "bg",
+  "live": "rgb(234, 236, 240)",
+  "vue": "rgb(234, 236, 240)",
+  "figma": "rgb(234, 236, 240)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "radius",
+  "live": "9999px",
+  "vue": "9999px",
+  "figma": "9999px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "bar",
+  "spec": "padding",
+  "live": "0px",
+  "vue": "0px",
+  "figma": "0px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barSold",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barSold",
+  "spec": "y",
+  "live": 307,
+  "vue": 307,
+  "figma": 307,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barSold",
+  "spec": "w",
+  "live": 215.6,
+  "vue": 215.6,
+  "figma": 216,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barSold",
+  "spec": "h",
+  "live": 8,
+  "vue": 8,
+  "figma": 8,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barSold",
+  "spec": "bg",
+  "live": "rgb(217, 45, 32)",
+  "vue": "rgb(217, 45, 32)",
+  "figma": "rgb(217, 45, 32)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barLeft",
+  "spec": "x",
+  "live": 224.6,
+  "vue": 224.6,
+  "figma": 225,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barLeft",
+  "spec": "y",
+  "live": 307,
+  "vue": 307,
+  "figma": 307,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barLeft",
+  "spec": "w",
+  "live": 64.3,
+  "vue": 64.4,
+  "figma": 64,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barLeft",
+  "spec": "h",
+  "live": 8,
+  "vue": 8,
+  "figma": 8,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "barLeft",
+  "spec": "bg",
+  "live": "rgb(3, 152, 85)",
+  "vue": "rgb(3, 152, 85)",
+  "figma": "rgb(3, 152, 85)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "y",
+  "live": 315,
+  "vue": 315,
+  "figma": 315,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "w",
+  "live": 134.2,
+  "vue": 134.2,
+  "figma": 135,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "h",
+  "live": 18,
+  "vue": 18,
+  "figma": 18,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "size",
+  "live": "12px",
+  "vue": "12px",
+  "figma": "12px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "weight",
+  "live": "600",
+  "vue": "600",
+  "figma": "600",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "line",
+  "live": "18px",
+  "vue": "18px",
+  "figma": "18px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "sold",
+  "spec": "color",
+  "live": "rgb(217, 45, 32)",
+  "vue": "rgb(217, 45, 32)",
+  "figma": "rgb(217, 45, 32)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "x",
+  "live": 66.9,
+  "vue": 66.9,
+  "figma": 67,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "y",
+  "live": 317,
+  "vue": 317,
+  "figma": 317,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "w",
+  "live": 76.3,
+  "vue": 76.3,
+  "figma": 77,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "h",
+  "live": 15,
+  "vue": 15,
+  "figma": 15,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "size",
+  "live": "10px",
+  "vue": "10px",
+  "figma": "10px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "weight",
+  "live": "600",
+  "vue": "600",
+  "figma": "600",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "line",
+  "live": "15px",
+  "vue": "15px",
+  "figma": "15px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "soldUnits",
+  "spec": "color",
+  "live": "rgb(217, 45, 32)",
+  "vue": "rgb(217, 45, 32)",
+  "figma": "rgb(217, 45, 32)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "x",
+  "live": 202.5,
+  "vue": 202.5,
+  "figma": 201,
+  "vueOk": true,
+  "figmaOk": false
+ },
+ {
+  "part": "available",
+  "spec": "y",
+  "live": 315,
+  "vue": 315,
+  "figma": 315,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "w",
+  "live": 86.5,
+  "vue": 86.5,
+  "figma": 88,
+  "vueOk": true,
+  "figmaOk": false
+ },
+ {
+  "part": "available",
+  "spec": "h",
+  "live": 15,
+  "vue": 15,
+  "figma": 15,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "size",
+  "live": "10px",
+  "vue": "10px",
+  "figma": "10px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "weight",
+  "live": "600",
+  "vue": "600",
+  "figma": "600",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "line",
+  "live": "15px",
+  "vue": "15px",
+  "figma": "15px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "available",
+  "spec": "color",
+  "live": "rgb(3, 152, 85)",
+  "vue": "rgb(3, 152, 85)",
+  "figma": "rgb(3, 152, 85)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "x",
+  "live": 9,
+  "vue": 9,
+  "figma": 9,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "y",
+  "live": 341,
+  "vue": 341,
+  "figma": 341,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "w",
+  "live": 280,
+  "vue": 280,
+  "figma": 280,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "h",
+  "live": 60,
+  "vue": 60,
+  "figma": 60,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "bg",
+  "live": "rgb(249, 250, 251)",
+  "vue": "rgb(249, 250, 251)",
+  "figma": "rgb(249, 250, 251)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "border",
+  "live": "rgb(208, 213, 221)",
+  "vue": "rgb(208, 213, 221)",
+  "figma": "rgb(208, 213, 221)",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "radius",
+  "live": "6px",
+  "vue": "6px",
+  "figma": "6px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "padding",
+  "live": "8px",
+  "vue": "8px",
+  "figma": "8px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "box",
+  "spec": "borderWidth",
+  "live": "1px",
+  "vue": "1px",
+  "figma": "1px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "x",
+  "live": 18,
+  "vue": 18,
+  "figma": 18,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "y",
+  "live": 368,
+  "vue": 368,
+  "figma": 368,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "w",
+  "live": 123,
+  "vue": 123,
+  "figma": 123,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "h",
+  "live": 24,
+  "vue": 24,
+  "figma": 24,
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "font",
+  "live": "Inter",
+  "vue": "Inter",
+  "figma": "Inter",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "size",
+  "live": "16px",
+  "vue": "16px",
+  "figma": "16px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "weight",
+  "live": "700",
+  "vue": "700",
+  "figma": "700",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "line",
+  "live": "24px",
+  "vue": "24px",
+  "figma": "24px",
+  "vueOk": true,
+  "figmaOk": true
+ },
+ {
+  "part": "boxValue",
+  "spec": "color",
+  "live": "rgb(29, 41, 57)",
+  "vue": "rgb(29, 41, 57)",
+  "figma": "rgb(29, 41, 57)",
+  "vueOk": true,
+  "figmaOk": true
+ }
+]
