@@ -1,0 +1,282 @@
+[
+ {
+  "phase": 1,
+  "name": "Ticket assignment and briefing",
+  "who": "Product Manager, Tech Lead, Designer",
+  "outcome": "A clear understanding of the task, its scope and the expected result.",
+  "items": [
+   {
+    "id": "ticket",
+    "asks": "Review the Jira ticket: requirements, objectives, scope, priority and deadline"
+   },
+   {
+    "id": "outcome",
+    "asks": "Understand the requested outcome"
+   },
+   {
+    "id": "related",
+    "asks": "Review related existing functionality"
+   },
+   {
+    "id": "unclear",
+    "asks": "Identify what is missing or unclear, and clarify it with the Tech Lead before starting"
+   }
+  ]
+ },
+ {
+  "phase": 2,
+  "name": "Requirement analysis and discovery",
+  "who": "Designer, Tech Lead",
+  "outcome": "An agreed understanding of the requirements, what exists today and a potential solution.",
+  "items": [
+   {
+    "id": "current",
+    "asks": "Review the current implementation"
+   },
+   {
+    "id": "journey",
+    "asks": "Understand the existing user journey"
+   },
+   {
+    "id": "docs",
+    "asks": "Check the product documentation"
+   },
+   {
+    "id": "components",
+    "asks": "Review existing components and patterns"
+   },
+   {
+    "id": "edges",
+    "asks": "Identify dependencies and edge cases"
+   },
+   {
+    "id": "improve",
+    "asks": "Identify opportunities for improvement"
+   },
+   {
+    "id": "products",
+    "asks": "Consider how it affects other products"
+   },
+   {
+    "id": "context",
+    "asks": "Get the Tech Lead's context: architecture, limitations, chances to reuse and simplify"
+   }
+  ]
+ },
+ {
+  "phase": 3,
+  "name": "Initial concepts and user flow",
+  "who": "Designer, Tech Lead",
+  "outcome": "A first user flow and design direction, agreed with the Tech Lead.",
+  "items": [
+   {
+    "id": "flow",
+    "asks": "User journey and navigation"
+   },
+   {
+    "id": "structure",
+    "asks": "Screen structure and information hierarchy"
+   },
+   {
+    "id": "interactions",
+    "asks": "Main interactions and expected functionality"
+   },
+   {
+    "id": "alternatives",
+    "asks": "Alternative approaches, where appropriate"
+   },
+   {
+    "id": "reuse",
+    "asks": "Reuse of existing components"
+   },
+   {
+    "id": "pm",
+    "asks": "Consult the Product Manager if business logic, requirements or scope change"
+   }
+  ]
+ },
+ {
+  "phase": 4,
+  "name": "Tech Lead design review",
+  "who": "Designer, Tech Lead",
+  "outcome": "A validated direction and user flow that can be built.",
+  "items": [
+   {
+    "id": "functionality",
+    "asks": "Functionality: reaches the intended outcome, with a clear journey and logical interactions"
+   },
+   {
+    "id": "feasibility",
+    "asks": "Technical feasibility: existing architecture, dependencies, new functionality or backend changes"
+   },
+   {
+    "id": "consistency",
+    "asks": "Design consistency: design system, reuse, no unnecessary variations, fits other products"
+   },
+   {
+    "id": "complexity",
+    "asks": "Implementation complexity: no unnecessary work, and effects on other pages or products"
+   },
+   {
+    "id": "feedback",
+    "asks": "Include the feedback until the solution is agreed"
+   }
+  ]
+ },
+ {
+  "phase": 5,
+  "name": "Final UI design and approval",
+  "who": "Designer, Tech Lead",
+  "outcome": "A complete, reviewed design that is ready to build.",
+  "items": [
+   {
+    "id": "screens",
+    "asks": "All required screens, desktop and mobile where applicable, and the supported breakpoints"
+   },
+   {
+    "id": "navigation",
+    "asks": "Navigation and transitions"
+   },
+   {
+    "id": "scenarios",
+    "asks": "Content and data scenarios: long and missing values, different amounts of data"
+   },
+   {
+    "id": "interactions",
+    "asks": "Interactions: links, dropdowns, tabs, modals, forms, search, sorting, filtering, pagination, expand and collapse, feedback"
+   },
+   {
+    "id": "states",
+    "asks": "UI states: default, hover and focus, active and selected, disabled"
+   },
+   {
+    "id": "system",
+    "asks": "UI states: loading, empty, error, success, locked"
+   },
+   {
+    "id": "text",
+    "asks": "Labels, placeholders, helper text and validation messages"
+   },
+   {
+    "id": "country",
+    "asks": "Currency, number and date formats, and differences by country"
+   },
+   {
+    "id": "components",
+    "asks": "Reused and new components, variants, properties and consistency with the design system"
+   },
+   {
+    "id": "review",
+    "asks": "The Tech Lead reviews the complete Figma design"
+   }
+  ]
+ },
+ {
+  "phase": 6,
+  "name": "Development handover",
+  "who": "Designer, Tech Lead, Developers",
+  "outcome": "Developers can build it without relying on assumptions.",
+  "items": [
+   {
+    "id": "link",
+    "asks": "Attach the final Figma link to the Jira ticket"
+   },
+   {
+    "id": "organised",
+    "asks": "Figma pages and frames are organised"
+   },
+   {
+    "id": "access",
+    "asks": "Developers can use Figma Dev Mode"
+   },
+   {
+    "id": "notes",
+    "asks": "Notes for interactions that aren't obvious"
+   },
+   {
+    "id": "behaviour",
+    "asks": "Explain the expected functionality and important user flows"
+   },
+   {
+    "id": "new",
+    "asks": "Point out new components and variations"
+   },
+   {
+    "id": "responsive",
+    "asks": "Explain responsive behaviour and edge cases"
+   },
+   {
+    "id": "dependencies",
+    "asks": "Identify technical considerations and dependencies"
+   }
+  ]
+ },
+ {
+  "phase": 7,
+  "name": "Implementation review and QA",
+  "who": "Designer, Tech Lead, Developers, QA",
+  "outcome": "A build that matches the approved design and behaves as expected.",
+  "items": [
+   {
+    "id": "look",
+    "asks": "Designer: layout, alignment, text styles, spacing, sizes, colours and components against the approved Figma design"
+   },
+   {
+    "id": "responsive",
+    "asks": "Designer: responsive behaviour on the relevant screen sizes"
+   },
+   {
+    "id": "states",
+    "asks": "Designer: interactive states, visual consistency and user experience"
+   },
+   {
+    "id": "data",
+    "asks": "Supported countries and different data scenarios"
+   },
+   {
+    "id": "differences",
+    "asks": "Write down discrepancies and share them with the developers"
+   },
+   {
+    "id": "technical",
+    "asks": "Tech Lead: quality, technical consistency, reuse and effects on other products"
+   },
+   {
+    "id": "qa",
+    "asks": "QA: functional issues"
+   }
+  ]
+ },
+ {
+  "phase": 8,
+  "name": "Final validation and release",
+  "who": "Tech Lead, Designer, QA, and the Product Manager when required",
+  "outcome": "A released feature with up to date documentation.",
+  "items": [
+   {
+    "id": "test",
+    "asks": "Final validation in the test environment"
+   },
+   {
+    "id": "issues",
+    "asks": "Open issues are solved or written down"
+   },
+   {
+    "id": "match",
+    "asks": "The build is consistent with the approved design"
+   },
+   {
+    "id": "ready",
+    "asks": "QA confirms functional readiness, and the Tech Lead coordinates technical readiness"
+   },
+   {
+    "id": "docs",
+    "asks": "After release: update the product documentation and the page's changelog"
+   },
+   {
+    "id": "figma",
+    "asks": "After release: Figma shows what was released, including agreed changes"
+   }
+  ]
+ }
+]

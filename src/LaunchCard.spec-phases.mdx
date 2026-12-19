@@ -1,0 +1,18 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LaunchCard.stories';
+import { Page } from '../check/ui.mdx';
+import { Phases } from '../check/phases.mdx';
+import answers from './LaunchCard.phases.json';
+import styles from '../check/tables.module.css';
+
+<Meta of={stories} name="Eight phases" />
+
+# LaunchCard: the eight phases
+
+**A practice round.** This shows how far the launch card is in each phase of the UI handover. Nothing here has been reviewed or approved by REA. "Done in practice" means there is proof in this Storybook or in Figma, not that the work is ready to build.
+
+<p className={styles.buttons}><Page to="launchcard--spec-check-overview" button>LaunchCard overview</Page></p>
+
+<Phases answers={answers} />
+
+Filled in on 2026-12-20.

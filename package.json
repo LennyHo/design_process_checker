@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@storybook/addon-docs": "^11.0.7",
+    "@storybook/addon-mcp": "^11.0.7",
     "@storybook/vue3-vite": "^11.0.7",
     "@vitejs/plugin-vue": "^6.1.1",
     "remark-gfm": "^4.0.1",

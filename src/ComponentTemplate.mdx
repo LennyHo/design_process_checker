@@ -1,0 +1,49 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { Phases, Status } from '../check/phases.mdx';
+import styles from '../check/tables.module.css';
+
+<Meta title="Component template" />
+
+# Component template: the eight phases
+
+Use this for every new component, from the ticket to the release. The phase names, their order and what they ask for follow the UI handover, section 5, in shorter words. If this page and the handover ever differ, the handover is right.
+
+Not every line applies to every component. A small change needs less than a new component.
+
+## How to use it
+
+1. Copy `src/LaunchCard.phases.json`, name it after your component, and clear the answers.
+2. Copy `src/LaunchCard.spec-phases.mdx`, and change the component's name in it.
+3. Set `round` to `practice` or `real`.
+4. Fill in one line at a time. A line without an answer shows "Not filled in".
+
+One answer looks like this:
+
+```json
+"states": {
+  "applies": "Yes",
+  "status": "todo",
+  "links": [["Spec check", "docs/launchcard--spec-check-overview"]],
+  "note": "Focus is not in Figma yet."
+}
+```
+
+## What the statuses mean
+
+| Write | Shows | Use it when |
+|---|---|---|
+| `done` | <Status value="done" round="practice" /> or <Status value="done" round="real" /> | There is a link or other proof |
+| `todo` | <Status value="todo" /> | It applies and is not finished |
+| `unknown` | <Status value="unknown" /> | Nobody has confirmed it. Write who to ask. Never guess |
+| `na` | <Status value="na" /> | It doesn't apply. Write why |
+| `practice` | <Status value="practice" /> | A review or approval that only real work needs |
+
+These statuses are our own way of keeping track. The handover doesn't ask for them.
+
+## Practice and real work
+
+- **Practice findings** go in the tables. They never count as an approval.
+- **Approvals on real work** go in the line under each table: who approved, when, and a link. In the file, add `"approval"` to that phase. Leave it out until it has really happened.
+- In practice, a missing Tech Lead approval doesn't stop you. On real work, the review in phase 4 is mandatory.
+
+<Phases />

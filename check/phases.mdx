@@ -1,0 +1,31 @@
+import phases from './phases.json';
+import { FIGMA } from './ui.mdx';
+import styles from './tables.module.css';
+
+export const labels = { done: 'Done', todo: 'To do', unknown: 'Unknown', na: 'Not applicable', practice: 'Practice, no sign-off needed' };
+// A practice round can never show a plain "Done", so nobody reads it as finished on real work.
+export const Status = ({ value, round }) => <span className={value === 'done' ? styles.ok : styles.none} style={{ whiteSpace: 'normal', borderRadius: 'var(--radius-sm)' }}>{value === 'done' && round !== 'real' ? 'Done in practice' : labels[value] ?? 'Not filled in'}</span>;
+// Where a link goes: figma:1-2 to a place in the Figma file, https to a website, anything else to a page in this Storybook, such as docs/start-here--docs.
+export const Evidence = ({ links = [] }) => links.length === 0 ? 'None' : links.map(([text, to]) => {
+  const out = to.startsWith('figma:') ? FIGMA + to.slice(6) : to.startsWith('http') ? to : null;
+  return <div key={text}><a href={out ?? `./?path=/${to}`} target={out ? '_blank' : '_top'} rel="noreferrer">{text}{out && ' ↗'}</a></div>;
+});
+// All eight phases. Without answers it is the empty template.
+export const Phases = ({ answers = {} }) => phases.map((p) => {
+  const mine = answers[p.phase] ?? {}, known = p.items.map((i) => i.id), wrong = Object.keys(mine).filter((k) => k !== 'approval' && !known.includes(k));
+  if (wrong.length) throw new Error(`Phase ${p.phase} has no item called ${wrong.join(', ')}. See check/phases.json`);
+  return (
+    <section key={p.phase} id={`phase-${p.phase}`}>
+      <h2>{`Phase ${p.phase}: ${p.name}`}</h2>
+      <p>{`Involved: ${p.who}. Expected outcome: ${p.outcome}`}</p>
+      <div className={styles.scroll}><table className={`${styles.table} ${styles.overview}`} style={{ minWidth: 820, tableLayout: 'fixed' }}>
+        <thead><tr>{[['What the handover asks', '30%'], ['Applies?', '10%'], ['Status', '17%'], ['Links or evidence', '18%'], ['Decision or note', '25%']].map(([h, width]) => <th scope="col" key={h} style={{ width }}>{h}</th>)}</tr></thead>
+        <tbody>{p.items.map((i) => {
+          const a = mine[i.id] ?? {};
+          return <tr key={i.id}><td>{i.asks}</td><td>{a.applies ?? ''}</td><td><Status value={a.status} round={answers.round} /></td><td>{a.status && <Evidence links={a.links} />}</td><td>{a.note ?? ''}</td></tr>;
+        })}</tbody>
+      </table></div>
+      <p><strong>Approval on real work:</strong> {mine.approval ?? (answers.round === 'practice' ? 'None. This is a practice round.' : 'Not recorded')}</p>
+    </section>
+  );
+});

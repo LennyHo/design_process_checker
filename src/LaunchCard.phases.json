@@ -1,0 +1,449 @@
+{
+ "round": "practice",
+ "1": {
+  "ticket": {
+   "applies": "No",
+   "status": "na",
+   "note": "A practice component has no Jira ticket."
+  },
+  "outcome": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ]
+   ],
+   "note": "Copy the live Recently Launched card, to practise checking a component."
+  },
+  "related": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "rea-insight.com",
+     "https://rea-insight.com/"
+    ]
+   ],
+   "note": "The live card is the starting point."
+  },
+  "unclear": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "The questions are written down, but nobody at REA has been asked."
+  }
+ },
+ "2": {
+  "current": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ]
+   ],
+   "note": "The live card was measured on the public site."
+  },
+  "journey": {
+   "applies": "Yes",
+   "status": "todo",
+   "note": "Seen: the card opens its project page in a new tab. The rest of the journey has not been studied."
+  },
+  "docs": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "note": "No access to the product documentation yet."
+  },
+  "components": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "Nuxt UI was checked. REA's own component library has not been seen."
+  },
+  "edges": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Spec check: No Sales Data",
+     "docs/launchcard--spec-check-no-sales-data"
+    ]
+   ],
+   "note": "Found: a project with no sales data. Dependencies are unknown."
+  },
+  "improve": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "Some oddities are written down as questions, not as proposals."
+  },
+  "products": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "Not known whether other products use this card. Ask the Tech Lead."
+  },
+  "context": {
+   "applies": "Yes",
+   "status": "unknown",
+   "note": "Not asked yet. Nothing is known about the architecture or the data behind the card."
+  }
+ },
+ "3": {
+  "flow": {
+   "applies": "No",
+   "status": "na",
+   "note": "The card copies what is live. No new flow is proposed."
+  },
+  "structure": {
+   "applies": "No",
+   "status": "na",
+   "note": "The order of the information is copied from the live card."
+  },
+  "interactions": {
+   "applies": "No",
+   "status": "na",
+   "note": "No new interaction is proposed. Existing ones are in phase 5."
+  },
+  "alternatives": {
+   "applies": "No",
+   "status": "na",
+   "note": "A copy has no alternatives to compare."
+  },
+  "reuse": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "Built on Nuxt UI's card, with two small parts of its own: ChangeBadge and PhotoTag."
+  },
+  "pm": {
+   "applies": "No",
+   "status": "na",
+   "note": "No requirement, rule or scope changes."
+  }
+ },
+ "4": {
+  "functionality": {
+   "applies": "Yes",
+   "status": "practice",
+   "note": "No review has taken place."
+  },
+  "feasibility": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "note": "No backend need or dependency has been confirmed, so none is listed."
+  },
+  "consistency": {
+   "applies": "Yes",
+   "status": "practice",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ]
+   ],
+   "note": "Compared with the live site only. REA's design system file has not been seen."
+  },
+  "complexity": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "note": "Only the Tech Lead can answer this."
+  },
+  "feedback": {
+   "applies": "Yes",
+   "status": "practice",
+   "note": "There is no feedback yet."
+  }
+ },
+ "5": {
+  "screens": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ],
+    [
+     "Spec check: Mobile",
+     "docs/launchcard--spec-check-mobile"
+    ],
+    [
+     "Figma: mobile and iPhone Duo",
+     "figma:422-1518"
+    ]
+   ],
+   "note": "Checked at 1280px and 375px, and the Default card at 466px and 669px. The supported breakpoints are unknown."
+  },
+  "navigation": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Figma: mobile and iPhone Duo",
+     "figma:422-1518"
+    ]
+   ],
+   "note": "The title row, menu, View More link and arrows around the cards are grey boxes in Figma."
+  },
+  "scenarios": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Spec check: Price Up",
+     "docs/launchcard--spec-check-price-up"
+    ],
+    [
+     "Spec check: No Sales Data",
+     "docs/launchcard--spec-check-no-sales-data"
+    ]
+   ],
+   "note": "Three types exist: Default, Price Up and No Sales Data. A very long name and a missing photo are not checked."
+  },
+  "interactions": {
+   "applies": "Yes",
+   "status": "todo",
+   "note": "The card is one link. The arrows and the menu belong to the section around it, and are not described yet."
+  },
+  "states": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ]
+   ],
+   "note": "Hover and focus in Storybook match the live site on the Default card. In Figma, hover is not compared and focus is missing. No active, selected or disabled state was seen."
+  },
+  "system": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ],
+    [
+     "Loading and error demo",
+     "story/sections-recently-launched-state--demo"
+    ]
+   ],
+   "note": "These belong to the section, not the card. Loading and error have a demo that is not compared with the live site. Empty was not found yet. No success or locked state was seen here."
+  },
+  "text": {
+   "applies": "Yes",
+   "status": "todo",
+   "note": "The labels are copied from the live card. It has no placeholders or validation. The text has not been reviewed."
+  },
+  "country": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "note": "Only Singapore was seen. Ask which countries show this card."
+  },
+  "components": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ],
+    [
+     "Figma: desktop",
+     "figma:358-1381"
+    ]
+   ],
+   "note": "New parts and changes are listed, with a question for each."
+  },
+  "review": {
+   "applies": "Yes",
+   "status": "practice",
+   "note": "The designer looked at it in practice. The Tech Lead has not reviewed it."
+  }
+ },
+ "6": {
+  "link": {
+   "applies": "No",
+   "status": "na",
+   "note": "There is no Jira ticket."
+  },
+  "organised": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Figma: desktop",
+     "figma:358-1381"
+    ],
+    [
+     "Figma: mobile and iPhone Duo",
+     "figma:422-1518"
+    ]
+   ],
+   "note": "The card has its own sheets. Drafts and final versions have not been checked across the file."
+  },
+  "access": {
+   "applies": "No",
+   "status": "na",
+   "note": "No developers are involved in this practice."
+  },
+  "notes": {
+   "applies": "Yes",
+   "status": "todo",
+   "note": "Not written yet. Good practice to do by hand."
+  },
+  "behaviour": {
+   "applies": "Yes",
+   "status": "todo",
+   "note": "Not written yet."
+  },
+  "new": {
+   "applies": "Yes",
+   "status": "done",
+   "links": [
+    [
+     "For the Tech Lead",
+     "docs/for-the-tech-lead--docs"
+    ]
+   ],
+   "note": "Listed for the Tech Lead."
+  },
+  "responsive": {
+   "applies": "Yes",
+   "status": "todo",
+   "links": [
+    [
+     "Figma: mobile and iPhone Duo",
+     "figma:422-1518"
+    ],
+    [
+     "Spec check: Mobile",
+     "docs/launchcard--spec-check-mobile"
+    ]
+   ],
+   "note": "The screens are drawn. The explanation for developers is not written."
+  },
+  "dependencies": {
+   "applies": "Unknown",
+   "status": "unknown",
+   "note": "None confirmed. Ask the Tech Lead."
+  }
+ },
+ "7": {
+  "look": {
+   "applies": "No",
+   "status": "na",
+   "links": [
+    [
+     "Spec check overview",
+     "docs/launchcard--spec-check-overview"
+    ]
+   ],
+   "note": "No developers have built this. The related practice check compares Storybook and Figma with the live site, which is not the same as reviewing a build."
+  },
+  "responsive": {
+   "applies": "No",
+   "status": "na",
+   "links": [
+    [
+     "Spec check: Mobile",
+     "docs/launchcard--spec-check-mobile"
+    ]
+   ],
+   "note": "No build to review."
+  },
+  "states": {
+   "applies": "No",
+   "status": "na",
+   "note": "No build to review."
+  },
+  "data": {
+   "applies": "No",
+   "status": "na",
+   "note": "No build to review."
+  },
+  "differences": {
+   "applies": "No",
+   "status": "na",
+   "links": [
+    [
+     "Spec check: Price Up",
+     "docs/launchcard--spec-check-price-up"
+    ]
+   ],
+   "note": "No build to review. Differences between Figma and the live site are on the spec check pages."
+  },
+  "technical": {
+   "applies": "No",
+   "status": "na",
+   "note": "No build to review."
+  },
+  "qa": {
+   "applies": "No",
+   "status": "na",
+   "note": "No build to test."
+  }
+ },
+ "8": {
+  "test": {
+   "applies": "No",
+   "status": "na",
+   "note": "Nothing is being released."
+  },
+  "issues": {
+   "applies": "No",
+   "status": "na",
+   "note": "Nothing is being released. Open practice items are the To do and Unknown lines above."
+  },
+  "match": {
+   "applies": "No",
+   "status": "na",
+   "note": "There is no build and no approved design."
+  },
+  "ready": {
+   "applies": "No",
+   "status": "na",
+   "note": "Nothing is being released."
+  },
+  "docs": {
+   "applies": "No",
+   "status": "na",
+   "note": "Nothing is being released."
+  },
+  "figma": {
+   "applies": "No",
+   "status": "na",
+   "note": "Nothing is being released."
+  }
+ }
+}
