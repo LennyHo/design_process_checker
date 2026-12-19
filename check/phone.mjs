@@ -41,7 +41,7 @@ const card = async (s, options) => {
   return p;
 };
 const texts = `Object.fromEntries(Object.entries(__parts).filter(([k, e]) => e && (k === 'value' || !e.querySelector('p, img'))).map(([k, e]) => [k, e.textContent.replace(/\\s+/g, ' ').trim()]))`; // e.g. { name: 'Lucerne Grand' }
-const look = `(() => { const c = getComputedStyle(__card), a = getComputedStyle(__card.closest('a')), shadow = c.boxShadow.split(/,(?![^(]*\\))/).map((x) => x.trim()).filter((x) => !/ 0px 0px 0px 0px$/.test(x) && x !== 'none').map((x) => x.match(/(-?[\\d.]+px ?){4}$/)?.[0]).join(', '); return { shadow, tags: getComputedStyle(__parts.tags).opacity, outline: a.outlineStyle === 'none' ? 'none' : [a.outlineWidth, a.outlineColor, a.outlineOffset].join(' | ') }; })()`;
+const look = `(() => { const c = getComputedStyle(__card), a = getComputedStyle(__card.closest('a')), shadow = c.boxShadow.split(/,(?![^(]*\\))/).map((x) => x.trim()).filter((x) => !/ 0px 0px 0px 0px$/.test(x) && x !== 'none').map((x) => x.match(/(-?[\\d.]+px ?){4}$/)?.[0]).join(', '); return { shadow, tags: getComputedStyle(__parts.tags).opacity, outline: a.outlineStyle === 'none' ? 'none' : [a.outlineWidth, a.outlineColor, a.outlineOffset, a.borderRadius === '0px' ? 'square corners' : 'round corners'].join(' | ') }; })()`;
 const same = (a, b) => (typeof a === 'number' && typeof b === 'number' ? Math.abs(a - b) <= 1 : a === b);
 const mobile = { width: 375, height: 812 };
 // iPhone Duo in points: the outer screen is 1398 x 2034 pixels and the inner one 2007 x 2853 as drawn, both at 3 pixels to a point.

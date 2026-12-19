@@ -19,6 +19,7 @@
   --color-text-primary: var(--neutral-900); /* Main text. */
   --color-text-secondary: var(--neutral-600); /* Supporting text. */
   --color-text-on-inverse: var(--neutral-0); /* Text and icons on surface/inverse. */
+  --color-border-focus: var(--orange-600); /* Outline around the part you reach with the Tab key. */
   --color-border-default: var(--neutral-200); /* Card and control borders. */
   --color-border-strong: var(--neutral-400); /* Unselected control outlines and the off track of a toggle. */
   --color-border-glass: #FFFFFFE6; /* Edge of a glass card: card colour at 90%. */
@@ -76,6 +77,7 @@
   --color-text-primary: var(--navy-900); /* Main text. */
   --color-text-secondary: var(--navy-600); /* Supporting text. */
   --color-text-on-inverse: var(--neutral-0); /* Text and icons on surface/inverse. */
+  --color-border-focus: var(--cobalt-600); /* Outline around the part you reach with the Tab key. Matches the live site. */
   --color-border-default: var(--navy-300); /* Card and control borders. */
   --color-border-strong: var(--navy-500); /* Unselected control outlines and the off track of a toggle. */
   --color-border-glass: #FFFFFFE6; /* Edge of a glass card: card colour at 90%. */
@@ -152,6 +154,7 @@
   --layout-gutter: var(--space-16); /* Space between grid columns. */
   --layout-max-width: 1280px; /* Widest the page content gets. */
   --layout-breakpoint: 0px; /* Window width where this size starts. Code types it into media queries. */
+  --focus-offset: 1px; /* Space between a part and its focus outline. Matches the live site. */
   --change-badge-gap: 1px; /* Arrow to text in a change badge. Odd on purpose: matches the live site. */
   --change-badge-padding: 5px; /* Sides of a change badge next to text. Odd on purpose: matches the live site. */
   --change-badge-padding-icon: 3px; /* Side of a change badge next to the arrow. Odd on purpose: matches the live site. */
@@ -270,6 +273,7 @@
   --layout-gutter: var(--space-32); /* Space between grid columns. */
   --layout-max-width: 1280px; /* Widest the page content gets. */
   --layout-breakpoint: 1136px; /* Window width where this size starts. Code types it into media queries. */
+  --focus-offset: 1px; /* Space between a part and its focus outline. Matches the live site. */
   --change-badge-gap: 1px; /* Arrow to text in a change badge. Odd on purpose: matches the live site. */
   --change-badge-padding: 5px; /* Sides of a change badge next to text. Odd on purpose: matches the live site. */
   --change-badge-padding-icon: 3px; /* Side of a change badge next to the arrow. Odd on purpose: matches the live site. */

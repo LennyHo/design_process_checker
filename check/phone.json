@@ -28,12 +28,6 @@
       96,
       289.1,
       410
-     ],
-     [
-      321.4,
-      96,
-      289.1,
-      410
      ]
     ],
     "buttons": [
@@ -195,14 +189,14 @@
     "changeDown": {
      "x": 9,
      "y": 278,
-     "w": 44.1,
+     "w": 46.4,
      "h": 18,
      "font": "Inter",
      "size": "11px",
      "weight": "500",
      "line": "16px",
      "color": "rgb(255, 255, 255)",
-     "bg": "rgb(217, 45, 32)",
+     "bg": "rgb(3, 152, 85)",
      "radius": "4px",
      "padding": "0px 5px 0px 3px"
     },
@@ -535,7 +529,7 @@
     "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
     "label": "Sale RealValue",
     "helpIcon": "",
-    "value": "S$2,470 PSF -0%",
+    "value": "S$2,470 PSF +0%",
     "changeNone": "0%",
     "bar": "",
     "barSold": "",
@@ -570,6 +564,20 @@
    "tags": 68,
    "total": 182,
    "differences": [
+    {
+     "part": "changeDown",
+     "spec": "w",
+     "live": 46.4,
+     "vue": 44.1,
+     "vueText": "-0%"
+    },
+    {
+     "part": "changeDown",
+     "spec": "bg",
+     "live": "rgb(3, 152, 85)",
+     "vue": "rgb(217, 45, 32)",
+     "vueText": "-0%"
+    },
     {
      "part": "available",
      "spec": "x",
@@ -795,7 +803,7 @@
      "padding": "0px 5px 0px 3px"
     },
     "changeNone": {
-     "x": 236.7,
+     "x": 236.4,
      "y": 256,
      "w": 28,
      "h": 18,
@@ -1123,7 +1131,7 @@
     "address": "Amberwood At Holland, 30 Holland Link • D10 • Bukit Timah • Holland Road",
     "label": "Sale RealValue",
     "helpIcon": "",
-    "value": "S$2,930 PSF +0%",
+    "value": "S$2,920 PSF +0%",
     "changeNone": "0%",
     "bar": "",
     "barSold": "",
@@ -1354,7 +1362,7 @@
     "changeDown": {
      "x": 9,
      "y": 278,
-     "w": 50.8,
+     "w": 53.9,
      "h": 18,
      "font": "Inter",
      "size": "11px",
@@ -1366,7 +1374,7 @@
      "padding": "0px 5px 0px 3px"
     },
     "changeNone": {
-     "x": 235.9,
+     "x": 236.9,
      "y": 256,
      "w": 28,
      "h": 18,
@@ -1594,7 +1602,7 @@
     "address": "The Serra Residences, 7 Bassein Road • D11 • Novena • Balestier",
     "label": "Sale RealValue",
     "helpIcon": "",
-    "value": "S$3,290 PSF -0.1%",
+    "value": "S$3,280 PSF -0.2%",
     "changeNone": "0%",
     "boxValue": "3"
    },
@@ -1616,7 +1624,15 @@
    "card": 289.1,
    "tags": 44,
    "total": 138,
-   "differences": []
+   "differences": [
+    {
+     "part": "changeDown",
+     "spec": "w",
+     "live": 53.9,
+     "vue": 50.8,
+     "vueText": "-0.1%"
+    }
+   ]
   }
  ],
  "day": "2026-12-19",
@@ -1634,7 +1650,7 @@
   "focus": {
    "shadow": "",
    "tags": "0.5",
-   "outline": "2px | rgb(22, 65, 255) | 1px"
+   "outline": "2px | rgb(22, 65, 255) | 1px | square corners"
   }
  },
  "vue": {
@@ -1651,7 +1667,7 @@
   "focus": {
    "shadow": "",
    "tags": "0.5",
-   "outline": "2px | rgb(48, 66, 184) | 2px"
+   "outline": "2px | rgb(22, 65, 255) | 1px | square corners"
   }
  },
  "loading": "Recently Launched Type Condo View More Loading...",
@@ -1853,14 +1869,14 @@
     "changeDown": {
      "x": 113.9,
      "y": 254,
-     "w": 44.1,
+     "w": 46.4,
      "h": 18,
      "font": "Inter",
      "size": "11px",
      "weight": "500",
      "line": "16px",
      "color": "rgb(255, 255, 255)",
-     "bg": "rgb(217, 45, 32)",
+     "bg": "rgb(3, 152, 85)",
      "radius": "4px",
      "padding": "0px 5px 0px 3px"
     },
@@ -2193,7 +2209,7 @@
     "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
     "label": "Sale RealValue",
     "helpIcon": "",
-    "value": "S$2,470 PSF -0%",
+    "value": "S$2,470 PSF +0%",
     "changeNone": "0%",
     "bar": "",
     "barSold": "",
@@ -2233,6 +2249,20 @@
      "spec": "x",
      "live": 113.9,
      "vue": 115.2,
+     "vueText": "-0%"
+    },
+    {
+     "part": "changeDown",
+     "spec": "w",
+     "live": 46.4,
+     "vue": 44.1,
+     "vueText": "-0%"
+    },
+    {
+     "part": "changeDown",
+     "spec": "bg",
+     "live": "rgb(3, 152, 85)",
+     "vue": "rgb(217, 45, 32)",
      "vueText": "-0%"
     },
     {
@@ -2449,14 +2479,14 @@
     "changeDown": {
      "x": 9,
      "y": 278,
-     "w": 44.1,
+     "w": 46.4,
      "h": 18,
      "font": "Inter",
      "size": "11px",
      "weight": "500",
      "line": "16px",
      "color": "rgb(255, 255, 255)",
-     "bg": "rgb(217, 45, 32)",
+     "bg": "rgb(3, 152, 85)",
      "radius": "4px",
      "padding": "0px 5px 0px 3px"
     },
@@ -2789,7 +2819,7 @@
     "address": "Lucerne Grand, 30 Lakeside Drive • D22 • Jurong West • Taman Jurong",
     "label": "Sale RealValue",
     "helpIcon": "",
-    "value": "S$2,470 PSF -0%",
+    "value": "S$2,470 PSF +0%",
     "changeNone": "0%",
     "bar": "",
     "barSold": "",
@@ -2824,6 +2854,20 @@
    "tags": 44,
    "total": 182,
    "differences": [
+    {
+     "part": "changeDown",
+     "spec": "w",
+     "live": 46.4,
+     "vue": 44.1,
+     "vueText": "-0%"
+    },
+    {
+     "part": "changeDown",
+     "spec": "bg",
+     "live": "rgb(3, 152, 85)",
+     "vue": "rgb(217, 45, 32)",
+     "vueText": "-0%"
+    },
     {
      "part": "available",
      "spec": "x",

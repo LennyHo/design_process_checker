@@ -29,7 +29,7 @@ export const desktopSize = 'Desktop, 1280px wide', mobileSize = 'Mobile, 375px w
 export const Mobile = ({ component, side = 'vueLive', width = 375 }) => {
   const r = component.name === 'LaunchCard' && mobile.rows.find((x) => x.state === (component.state ?? 'Default') && x.width === width)?.[side];
   if (!r) return <Result ok={null} none={component.name === 'LoginButton' ? 'Not shown on mobile' : 'Not checked yet'} />;
-  const why = [r.font && `${r.font} only because of the font`, r.newer && `${r.newer} only because the live site shows newer sales numbers`, r.decide.length && `${r.decide.length} to decide: ${r.decide.join('; ')}`].filter(Boolean);
+  const why = [r.font && `${r.font} only because of the font`, r.newer && `${r.newer} only because the live site shows newer numbers`, r.decide.length && `${r.decide.length} to decide: ${r.decide.join('; ')}`].filter(Boolean);
   return <><Result ok={!r.decide.length} /> {r.match} of {r.total}{why.map((w) => <div key={w}>{w}</div>)}</>;
 };
 // A component with several states has one Spec check document for each, and an overview.

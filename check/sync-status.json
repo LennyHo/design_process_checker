@@ -2,7 +2,7 @@
   "takenOn": "2026-12-19",
   "foundation": {
     "linked": true,
-    "tokens": 303,
+    "tokens": 306,
     "unknown": [],
     "figma": null,
     "figmaTakenOn": "2026-12-18"
@@ -13,7 +13,7 @@
       "uses": "UCard, ChangeBadge, PhotoTag",
       "tokensExist": true,
       "onlyTokens": true,
-      "tokenCount": 67,
+      "tokenCount": 68,
       "issues": [
         "Price Up, Sold text, width: live 124.8, Storybook 124.8, Figma 126"
       ]

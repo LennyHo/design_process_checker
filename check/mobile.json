@@ -6,17 +6,17 @@
    "width": 375,
    "card": 289.1,
    "vueLive": {
+    "match": 178,
+    "total": 182,
+    "font": 0,
+    "newer": 4,
+    "decide": []
+   },
+   "figmaLive": {
     "match": 180,
     "total": 182,
     "font": 0,
     "newer": 2,
-    "decide": []
-   },
-   "figmaLive": {
-    "match": 181,
-    "total": 182,
-    "font": 1,
-    "newer": 0,
     "decide": []
    },
    "vueFigma": {
@@ -62,17 +62,17 @@
    "width": 375,
    "card": 289.1,
    "vueLive": {
-    "match": 138,
+    "match": 137,
     "total": 138,
     "font": 0,
-    "newer": 0,
+    "newer": 1,
     "decide": []
    },
    "figmaLive": {
-    "match": 137,
+    "match": 136,
     "total": 138,
     "font": 1,
-    "newer": 0,
+    "newer": 1,
     "decide": []
    },
    "vueFigma": {
@@ -89,17 +89,17 @@
    "width": 466,
    "card": 366.5,
    "vueLive": {
+    "match": 177,
+    "total": 182,
+    "font": 0,
+    "newer": 5,
+    "decide": []
+   },
+   "figmaLive": {
     "match": 179,
     "total": 182,
     "font": 0,
     "newer": 3,
-    "decide": []
-   },
-   "figmaLive": {
-    "match": 180,
-    "total": 182,
-    "font": 1,
-    "newer": 1,
     "decide": []
    },
    "vueFigma": {
@@ -116,17 +116,17 @@
    "width": 669,
    "card": 310.5,
    "vueLive": {
+    "match": 178,
+    "total": 182,
+    "font": 0,
+    "newer": 4,
+    "decide": []
+   },
+   "figmaLive": {
     "match": 180,
     "total": 182,
     "font": 0,
     "newer": 2,
-    "decide": []
-   },
-   "figmaLive": {
-    "match": 181,
-    "total": 182,
-    "font": 1,
-    "newer": 0,
     "decide": []
    },
    "vueFigma": {
