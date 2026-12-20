@@ -145,9 +145,9 @@ Update it with the feedback until the direction is agreed. Then start step 2. Pr
 ## Step 2: Is it consistent?
 **Check in this order [H].** Don't start with Figma: it may be behind the real product.
 
-1. **Live product and its current code.** Open the live screen first. Find the same element, or the closest similar one.
+1. **Live product and its current code.** Open the live screen first. Find the same element, or the closest similar one. Use production or staging for this. Use dev only to look at unreleased work, and never bring Figma in line with dev (3.1).
 2. **Component library and design system.** Find the matching component, variant and values. The company's own Storybook, if it has one, belongs here.
-3. **Product documentation and changelogs.** Look for a reason, or a recent change.
+3. **Product documentation and changelogs.** Look for a reason, or a recent change. RealInsight and RealAgent Listings: **Back Office, Docs**. REA website and PropSage: in their code repositories (3.3).
 4. **Figma.** Useful for history and earlier decisions. Not proof of what is current.
 
 The live product and the component library are the source of truth for what exists today.
@@ -250,6 +250,8 @@ The rows above only show the format. Never copy them into a design as rules. If 
 
 Another product? **Ask** which views it needs.
 
+- [ ] [H] Every screen in the flow is listed and designed (Phase 5). One component on one screen? Write **Doesn't apply**
+- [ ] [H] It is clear how people move between screens, how they go back, and what transition they see (Phase 5)
 - [ ] [H] Every screen size this product supports. Write the widths. Not known means **Ask**
 - [ ] [H] Rearranged for small screens, not only made smaller
 - [ ] [+] Works by touch: nothing important appears only on hover
@@ -280,6 +282,8 @@ Only when there is a build to look at (Phase 7). Compare it with the **approved 
 - [ ] Interactive states: the ones chosen in step 4
 - [ ] Screen sizes: the ones chosen in step 7
 - [ ] Country differences and different content, where supported
+- [ ] Visual consistency: the build looks like it belongs with the rest of the product
+- [ ] User experience: the designer went through the whole flow as a user, and it is clear and easy to use
 - [ ] Discrepancies are written down and shared with the developers
 
 [+] Write each difference like this, with a screenshot of both sides:
