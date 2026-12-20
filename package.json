@@ -9,6 +9,7 @@
     "storybook": "storybook dev -p 6007",
     "build-storybook": "storybook build",
     "check": "node check/measure-page.mjs \"http://127.0.0.1:6007/iframe.html?id=launchcard--default&viewMode=story\" check/vue.json && node check/spec-check.mjs && node check/simple.mjs && node check/states.mjs vue && node check/code.mjs vue && node check/components.mjs && node check/mobile.mjs && node check/sync-status.mjs",
+    "test": "vitest run",
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
@@ -21,12 +22,16 @@
   "devDependencies": {
     "@storybook/addon-docs": "^11.0.7",
     "@storybook/addon-mcp": "^11.0.7",
+    "@storybook/addon-vitest": "^11.0.7",
     "@storybook/vue3-vite": "^11.0.7",
     "@vitejs/plugin-vue": "^6.1.1",
+    "@vitest/browser-playwright": "^5.1.2",
+    "playwright": "^1.66.1",
     "remark-gfm": "^4.0.1",
     "storybook": "^11.0.7",
     "typescript": "^6.0.3",
     "vite": "^8.4.4",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.4.3"
   }
 }

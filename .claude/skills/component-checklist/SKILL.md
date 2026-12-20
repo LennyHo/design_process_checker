@@ -1,6 +1,6 @@
 ---
 name: component-checklist
-description: Works through a component design with the designer, one step at a time, from "do we need this?" to checking the finished build. Covers reuse, consistency, content types, UI states, interactions, interface text, screen sizes, dependencies, handover notes and build review. Use when the designer starts, reviews or finishes a component, asks which states or types it needs, asks what is missing before a design review, or compares a build with the approved design.
+description: Works through a component design with the designer, one step at a time, from "do we need this?" to checking the finished build and tidying up after release. Covers reuse, consistency, content types, UI states, interactions, interface text, screen sizes, dependencies, handover notes, build review and release. Use when the designer starts, reviews or finishes a component, asks which states or types it needs, asks what is missing before a design review, compares a build with the approved design, or has just released something and needs to update the docs, changelog and Figma.
 ---
 
 # Component checklist
@@ -47,7 +47,7 @@ Never present a **[+]** item to the designer or the Tech Lead as a requirement.
 
 | Change | Steps | Review on real work (handover, section 6) |
 |---|---|---|
-| **Small:** a minor visual change that follows an approved pattern | 2, and only the parts of the others it touches. Step 9 once it is built | Lighter review. The Tech Lead can still see it in the ticket and Figma |
+| **Small:** a minor visual change that follows an approved pattern | 2, and only the parts of the others it touches. Steps 9 and 10 once it is built | Lighter review. The Tech Lead can still see it in the ticket and Figma |
 | **Larger:** a new component or variant, a shared component, a new flow, or a complex interaction | All | The Tech Lead must review it |
 
 Not sure which one? Treat it as larger, or ask.
@@ -70,8 +70,9 @@ Use the Storybook MCP tools if they are connected. If not, run the same tool in 
 | Stories that use a component file | `stories-find-by-component` | `npx storybook tools stories find-by-component` |
 | A direct link to a story | `stories-preview` | `npx storybook tools stories preview` |
 | A page that shows chosen stories together | `review-create` | `npx storybook tools review create` |
+| Whether the stories open without errors | `test-run`, only if story tests are set up | `npx storybook tools test run` |
 
-The last two need Storybook to be running. Add `--help` to a command to see what it needs.
+`stories preview` and `review create` need Storybook to be running. Add `--help` to a command to see what it needs.
 
 | Step | What to look up |
 |---|---|
@@ -91,6 +92,7 @@ The last two need Storybook to be running. Add `--help` to a command to see what
 
 - Take IDs only from the list. Never guess one.
 - Say what you found in plain words. Don't show the designer code unless they ask.
+- A passing test means the story works in Storybook. It doesn't check that it looks right.
 - A story proves that something exists in Storybook. It doesn't prove that it matches the live product or Figma, or that anyone approved it.
 - A missing story means "not in Storybook". It may still exist in the live product or another library.
 - No Storybook, or a tool fails? Say so, and ask the designer for a link or a screenshot.
@@ -102,7 +104,7 @@ Look up what you can, then ask for what is still missing:
 - What does the ticket ask for? Text or screenshot.
 - Is there a live version or a library version to look at?
 - Is this a practice round or real work? A small or a larger change?
-- Are we designing, or checking a finished build? For a finished build, go to step 9.
+- Are we designing, or checking a finished build? For a finished build, go to step 9. Already in the test environment or released? Go to step 10.
 
 If the goal is unclear, stop. Write the question for the Tech Lead or Product Manager first.
 
@@ -290,6 +292,27 @@ Only when there is a build to look at (Phase 7). Compare it with the **approved 
 - If you couldn't check a state or size, write "Not checked".
 - [H] An agreed change is updated in Figma and in the ticket (section 9). Until someone agrees, it stays a difference.
 
+## Step 10: Is it released and up to date?
+Only when the build has passed step 9 (Phase 8). Practice round: write "Doesn't apply, nothing is released".
+
+**Before release [H]**
+- [ ] Final check done in the test environment
+- [ ] Open issues are solved or written down
+- [ ] The build still matches the approved design
+- [ ] QA confirmed that it works. QA answers this, not you
+- [ ] The Tech Lead confirmed that it is technically ready
+- [ ] The Product Manager knows it is done, and made any release decision that is needed
+
+**After release [H]**
+- [ ] Product documentation is updated
+- [ ] The change is in the page's changelog
+- [ ] Figma has every approved change that was made during the build
+- [ ] Figma matches what was released. Compare it with the live product
+
+[+] Do the last four soon after release. If they are skipped, Figma falls behind the live product again.
+
+Never mark a release, a QA check or an approval as done without proof.
+
 ## Finish
 Give a short summary the designer can show the Tech Lead:
 
@@ -320,6 +343,13 @@ Give a short summary the designer can show the Tech Lead:
 ## Build differences
 | Where | Approved design | Build | What to do |
 |---|---|---|---|
+
+## After release
+| What | Status | Link |
+|---|---|---|
+| Product docs | | |
+| Changelog | | |
+| Figma | | |
 
 ## Questions
 - Tech Lead:

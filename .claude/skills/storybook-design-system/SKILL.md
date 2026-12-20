@@ -17,7 +17,21 @@ Find these out from the project. Ask, in one message, only for what you can't fi
 4. **Figma**: the file, and who publishes the library.
 5. **Where files may go**: whether the company allows this tool on its code and screens, and where Storybook may be published. Until that is answered, keep everything on this computer.
 
-Read Storybook's own instructions too, if the version has them: `npx storybook skills component-docs`, `write-stories` and `test-stories`. Where the company's process or coding rules differ from this skill, follow the company's.
+Read Storybook's own instructions too, if the version has them: `npx storybook skills component-docs`, `write-stories`, `test-stories` and `ui-review`. Where the company's process or coding rules differ from this skill, follow the company's.
+
+## Look things up in Storybook
+
+Use the Storybook MCP tools if they are connected. If not, run `npx storybook tools <command>` in the project's folder. Add `--help` to see what a command needs.
+
+| When | MCP tool | Command |
+|---|---|---|
+| Before building: does it already exist? | `docs-list`, then `docs-show` | `docs list`, `docs show --id <id>` |
+| Listing states: which stories exist? | `docs-show`, `docs-show-story` | `docs show-story --storyId <id>` |
+| After a change: what else is affected? | `stories-changed`, `stories-find-by-component` | `stories changed`, `stories find-by-component` |
+| After a change: do the stories still open? | `test-run`, if story tests are set up | `test run` |
+| Showing the designer | `stories-preview`, `review-create`. Storybook must be running | `stories preview`, `review create` |
+
+Take IDs only from the list. These tools show what is in Storybook. They don't measure anything, and a passing test doesn't mean it matches the live product: steps 2 to 4 below do that. Never install anything without asking.
 
 ## Rules
 
@@ -67,8 +81,24 @@ One **Spec check overview** for all components, one for each component, and one 
 - Take totals from the saved measurements. Don't type them by hand.
 - Write in plain words, and explain a technical term the first time.
 
+## Pictures from all three places
+
+Every part needs a picture from the live product, from Storybook and from Figma Dev Mode.
+
+1. **Live product and Storybook**: use one script for both, so a difference comes from the design and not from the script.
+2. **Figma**: use the browser where the designer is already signed in. Don't ask for a second login. If Figma does ask for one, stop and let the designer sign in. Select the layer, then photograph the whole Dev Mode panel, not only the design. Only select layers: change nothing in the file.
+3. **Look at each Figma picture**: is it the right layer, and is the whole panel in it?
+
+If the project has `check/figma-pictures.mjs`:
+- `node check/figma-pictures.mjs` lists the missing pictures of all three.
+- `node check/figma-pictures.mjs take` prints each step for the missing Figma ones, and `save` puts a picture in the right place.
+- A new component: add its layers to `check/figma-layers.mjs` first.
+
+Without that script, make the same list yourself. Not in Figma yet? Write "Not built yet".
+
 ## Before saying it's done
 
+- Check that no picture is missing from the live product, Storybook or Figma. This is easy to forget for Figma.
 - Open every page you changed and look at it. A type check doesn't read `.mdx` files.
 - No broken pictures or links, and the page doesn't scroll sideways.
 - Run the measurements again after the last change.
