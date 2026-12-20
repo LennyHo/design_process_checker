@@ -197,7 +197,7 @@ export const States = ({ name, stories }) => {
           </tr>
         ))}</tbody>
       </table></div>
-      <p><Page to="launchcard--spec-check-mobile" button>Open the mobile spec check</Page></p></>}
+      <p className={styles.buttons}><Page to="launchcard--spec-check-mobile" button>Open the mobile spec check</Page><Page to="launchcard--spec-check-iphone-duo" button>Open the iPhone Duo spec check</Page></p></>}
       <h2>The states</h2>
       <div className={styles.states}>{all.map((c, i) => <section key={c.state}><h3>{c.state}</h3><Story of={stories[i]} /><Page to={docOf(c)} button>Open its spec check</Page></section>)}</div>
     </>

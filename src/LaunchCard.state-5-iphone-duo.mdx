@@ -1,0 +1,76 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import * as stories from './LaunchCard.stories';
+import { InFigma, Mobile, Page, Zoom } from '../check/ui.mdx';
+import mobile from '../check/mobile.json';
+import phone from '../check/phone.json';
+import styles from '../check/tables.module.css';
+
+<Meta of={stories} name="Spec check: iPhone Duo" />
+
+# LaunchCard, iPhone Duo: spec check
+
+The iPhone Duo folds, so it has two screens. This page checks the launch card on both: the live site, Storybook and Figma next to each other.
+
+<p className={styles.buttons}><Page to="launchcard--spec-check-overview" button>LaunchCard overview</Page><Page to="launchcard--spec-check-mobile" button>Mobile spec check</Page><InFigma c={{ figma: { node: '422-1518' } }} button>Figma ↗</InFigma></p>
+
+## The two screens on the live site
+
+<div className={styles.scroll}>
+  <table className={styles.table}>
+    <thead><tr><th scope="col">Closed: outer screen, 466px wide</th><th scope="col">Open: inner screen, 669px wide</th></tr></thead>
+    <tbody><tr>
+      <td><Zoom name="phone-page-466" width={300} alt="The live home page on the outer screen of the iPhone Duo: one whole card, with the next one peeking in" /></td>
+      <td><Zoom name="phone-page-669" width={420} alt="The live home page on the inner screen of the iPhone Duo, with two cards next to each other" /></td>
+    </tr></tbody>
+  </table>
+</div>
+
+## What changes when it opens
+
+<div className={styles.scroll}>
+  <table className={styles.table}>
+    <thead><tr><th scope="col">What</th><th scope="col">Closed, 466px</th><th scope="col">Open, 669px</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Cards you can see</th><td>One, and part of the next</td><td>Two whole cards</td></tr>
+      <tr><th scope="row">Menu and View More</th><td>Below the title</td><td>On the same line as the title</td></tr>
+      <tr><th scope="row">Card width</th>{phone.duo.map((d) => <td key={d.width}>{d.live.card.w}px</td>)}</tr>
+      <tr><th scope="row">Card height</th>{phone.duo.map((d) => <td key={d.width}>{d.live.card.h}px</td>)}</tr>
+      <tr><th scope="row">Sale change badge</th><td>Next to the price</td><td>Below the price</td></tr>
+    </tbody>
+  </table>
+</div>
+
+The card is narrower on the bigger screen, because two cards share it. The sale badge then no longer fits next to the price and moves down, which makes the card {phone.duo[1].live.card.h - phone.duo[0].live.card.h}px taller. Text sizes stay the same.
+
+## The card on both screens
+
+<div className={styles.scroll}>
+  <table className={styles.table}>
+    <thead><tr><th scope="col">Screen</th>{['Live site', 'Storybook', 'Figma'].map((h) => <th scope="col" key={h} style={{ minWidth: 216 }}>{h}</th>)}<th scope="col">Result</th></tr></thead>
+    <tbody>{mobile.rows.filter((r) => r.screen).map((r) => (
+      <tr key={r.width}>
+        <th scope="row">{r.width === 466 ? 'Outer, closed' : 'Inner, open'}<br />Card {r.card}px wide</th>
+        <td><Zoom name={`phone-live-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, live site`} /></td>
+        <td><Zoom name={`phone-vue-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, Storybook`} /></td>
+        <td><Zoom name={`figma-mobile-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, Figma`} /></td>
+        <td>Storybook and live:<br /><Mobile component={{ name: 'LaunchCard', state: r.state }} width={r.width} /><div>Figma and live:</div><Mobile component={{ name: 'LaunchCard', state: r.state }} side="figmaLive" width={r.width} /></td>
+      </tr>
+    ))}</tbody>
+  </table>
+</div>
+
+## To ask the Tech Lead
+
+- Are 466px and 669px the right widths to design for?
+- Does RealInsight need the iPhone Duo, or only RealAgent Listings and the RealAgent App?
+- Should what someone was looking at stay in place when they open or close the phone?
+
+## Not checked
+
+- Price Up and No Sales Data on the iPhone Duo.
+- The phone turned sideways, or half folded.
+- The moment it opens or closes.
+- A real iPhone Duo. This used Chrome's screen sizes. The widths come from a website about the phone, not from Apple.
+- The title row, menu and arrows around the cards. They are grey boxes in Figma because Storybook doesn't have them yet.
+
+Measured on {mobile.day}.

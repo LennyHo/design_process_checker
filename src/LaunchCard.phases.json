@@ -197,6 +197,10 @@
      "docs/launchcard--spec-check-mobile"
     ],
     [
+     "Spec check: iPhone Duo",
+     "docs/launchcard--spec-check-iphone-duo"
+    ],
+    [
      "Figma: mobile and iPhone Duo",
      "figma:422-1518"
     ]
@@ -349,6 +353,10 @@
     [
      "Spec check: Mobile",
      "docs/launchcard--spec-check-mobile"
+    ],
+    [
+     "Spec check: iPhone Duo",
+     "docs/launchcard--spec-check-iphone-duo"
     ]
    ],
    "note": "The screens are drawn. The explanation for developers is not written."
@@ -378,6 +386,10 @@
     [
      "Spec check: Mobile",
      "docs/launchcard--spec-check-mobile"
+    ],
+    [
+     "Spec check: iPhone Duo",
+     "docs/launchcard--spec-check-iphone-duo"
     ]
    ],
    "note": "No build to review."

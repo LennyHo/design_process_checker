@@ -8,7 +8,7 @@ import styles from '../check/tables.module.css';
 
 # LaunchCard, Mobile: spec check
 
-The launch card on mobile and on the iPhone Duo: the live site, Storybook and Figma next to each other. It is the same component as on desktop.
+The launch card on mobile: the live site, Storybook and Figma next to each other. It is the same component as on desktop.
 
 <p className={styles.buttons}><Page to="launchcard--spec-check-overview" button>LaunchCard overview</Page><InFigma c={{ figma: { node: '422-1518' } }} button>Figma ↗</InFigma></p>
 
@@ -35,38 +35,19 @@ Three cards on a screen 375px wide, which is one common mobile size. The card is
 
 ## iPhone Duo
 
-The iPhone Duo has two screens. Closed, the outer one is 466px wide. Open, the inner one is 669px wide. The live site changes its layout in between: on the inner screen the menu moves next to the title, and two whole cards fit.
+It has its own page, with both screens.
 
-<div className={styles.states}>
-  <Zoom name="phone-page-466" width={300} alt="The live home page on the outer screen of the iPhone Duo" />
-  <Zoom name="phone-page-669" width={420} alt="The live home page on the inner screen of the iPhone Duo, with two cards next to each other" />
-</div>
-
-<div className={styles.scroll}>
-  <table className={styles.table}>
-    <thead><tr><th scope="col">Screen</th>{['Live site', 'Storybook', 'Figma'].map((h) => <th scope="col" key={h} style={{ minWidth: 216 }}>{h}</th>)}<th scope="col">Result</th></tr></thead>
-    <tbody>{mobile.rows.filter((r) => r.screen).map((r) => (
-      <tr key={r.width}>
-        <th scope="row">{r.width === 466 ? 'Outer, closed' : 'Inner, open'}<br />Card {r.card}px wide</th>
-        <td><Zoom name={`phone-live-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, live site`} /></td>
-        <td><Zoom name={`phone-vue-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, Storybook`} /></td>
-        <td><Zoom name={`figma-mobile-duo-${r.width}`} width={180} alt={`${r.state}, ${r.width}px screen, Figma`} /></td>
-        <td>Storybook and live:<br /><Mobile component={{ name: 'LaunchCard', state: r.state }} width={r.width} /><div>Figma and live:</div><Mobile component={{ name: 'LaunchCard', state: r.state }} side="figmaLive" width={r.width} /></td>
-      </tr>
-    ))}</tbody>
-  </table>
-</div>
+<p><Page to="launchcard--spec-check-iphone-duo" button>Open the iPhone Duo spec check</Page></p>
 
 ## To ask the Tech Lead
 
 - The tags on the photo are half see-through until you hover. A touch screen has no hover, so they stay that way. Is that intended?
-- Which screen widths do we design for, and does RealInsight need the iPhone Duo?
+- Which mobile widths do we design for?
 
 ## Not checked
 
 - Other mobile widths, such as small Androids and large iPhones.
-- Price Up and No Sales Data on the iPhone Duo.
-- A real iPhone, iPhone Duo or Android. This used Chrome's screen sizes. The iPhone Duo widths come from a website about it, not from Apple, so confirm them with the Tech Lead.
+- A real iPhone or Android. This used Chrome's screen sizes.
 - The title row, menu and arrows around the cards. They are grey boxes in Figma because Storybook doesn't have them yet.
 
 Measured on {mobile.day}.
