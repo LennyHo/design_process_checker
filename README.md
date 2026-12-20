@@ -71,6 +71,19 @@ The measuring scripts (`npm run check`) only work on the original laptop. The sa
 
 To see if a screenshot is missing from the live site, Storybook or Figma, run `node check/figma-pictures.mjs`. This works on any laptop. To take the missing Figma ones, ask Claude: "Take the missing Figma pictures". It uses the Chrome where you are signed in to Figma.
 
+### Keep Figma tidy: Final, Drafts and Archive
+
+Ask Claude in plain words. It runs `check/figma-versions.mjs` through the Figma MCP.
+
+| Say | What happens |
+|---|---|
+| "Set up Final, Drafts and Archive" | Adds the three pages to the Figma file |
+| "Start a draft of this" and a link to the frame | Copies the frame to Drafts. The original stays |
+| "Start a new draft of [name]" | Starts the next version from the final one |
+| "Make [name] final" | Moves the draft to Final. The old version goes to Archive with a before and after |
+
+Claude asks who approved it, and why it replaces the old one. On a team file, ask the Tech Lead before adding pages.
+
 ## What's inside
 
 | Where | What it is |

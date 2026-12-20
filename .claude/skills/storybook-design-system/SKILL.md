@@ -96,6 +96,16 @@ If the project has `check/figma-pictures.mjs`:
 
 Without that script, make the same list yourself. Not in Figma yet? Write "Not built yet".
 
+## Final, Drafts and Archive in Figma
+
+Use this when the designer wants to start a draft, make a design final or keep an old version. If the project has `check/figma-versions.mjs`, run it without arguments to see the commands. It prints code: run that code with the Figma MCP (`use_figma`), after loading the `figma-use` skill.
+
+- Run `list` first. Before `final`, save a version of the file, so it can be restored.
+- Never fill in `approved=` or `why=` yourself. Ask the designer. In a practice round, write "Practice, no sign-off needed".
+- Main components stay on their own page. Only frames that use them go into Drafts and Final.
+- On a team file, follow the team's own structure. Ask the designer whether the Tech Lead agreed before running `setup`.
+- Look at the result, and give the designer the link.
+
 ## Before saying it's done
 
 - Check that no picture is missing from the live product, Storybook or Figma. This is easy to forget for Figma.
